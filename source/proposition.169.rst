@@ -10,11 +10,13 @@ Reliability of Closed Term Systems
    structure of its closure and the consistency of its levels
    of detail, but not every term can be defined within the
    system, and the level of detail can change with any unit
-   of text, down to a single sentence. The solution is to
-   introduce the terms the system cannot define as foundation
-   terms in a dedicated place, and to bind the level of
-   detail to the document types that constitute the system,
-   each of which becomes a closed term system, too.
+   of text, down to a single sentence.
+
+   The solution is to introduce the terms the system cannot
+   define as foundation terms in a dedicated place, and to
+   bind the level of detail to the document types that
+   constitute the system, each of which becomes a closed
+   term system, too.
 
 Capabilities
 ============================================================
@@ -27,7 +29,7 @@ Capabilities
    track switches between levels within the document.
 3. While writing a document of a more specific type, I can use
    the terms defined in the type above it as
-   :term:`expected terms <Expected Term (conv. 274)>`,
+   :term:`expected terms <Expected Term [conv. 274]>`,
    without having to define them again.
 4. While extending a closed term system, I can verify each
    document type as a closed term system of its own, without
@@ -53,7 +55,10 @@ Assumptions
 |h.ref|
 ============================================================
 
-- :ref:`writing-precisely.perspective.394`
+:ref:`writing-precisely.perspective.394`
+
+.. rubric:: Trust
+
 - :ref:`writing-precisely.convention.274`
 
 |h.page-info|

@@ -15,210 +15,836 @@ Definitions
 ============================================================
 
 .. glossary::
+   :sorted:
 
    Action [pr. 715]
-      ~ is the part of a capability, introduced by "I can",
-      that names what the solution makes possible.
+
+      |is| a part of a capability, introduced by "I can"
+
+      |contributes| capability: by naming what the solution
+      makes possible
+
+      .. seealso::
+
+         - :term:`Capability [pr. 715]`
+
 
    Answer [pr. 715]
-      ~ is the section of a case study that answers its
-      questions, divided into topics and no further.
+
+      |is| a section of a case study
+
+      |contributes| case statement: by answering its
+      questions
+
+      |includes| topics
+
+      |obeys| must be divided into topics, and the topics no
+      further
+
+      .. seealso::
+
+         - :term:`Case Statement [pr. 715]`
+         - :term:`Case Study [conv. 433]`
+         - :term:`Question [pr. 715]`
+         - :term:`Topic [pr. 715]`
+
 
    Assumptions [pr. 715]
-      ~ is the section of a proposition that supports the
-      proposition statement through requirements,
-      permissions, restrictions and premises.
+
+      |is| a section of a proposition
+
+      |contributes| proposition statement: by supporting it
+      through requirements, permissions, restrictions and
+      premises
+
+      .. seealso::
+
+         - :term:`Permission [pr. 715]`
+         - :term:`Premise [pr. 715]`
+         - :term:`Proposition [conv. 433]`
+         - :term:`Proposition Statement [pr. 715]`
+         - :term:`Requirement [pr. 715]`
+         - :term:`Restriction [pr. 715]`
+
 
    Basis [pr. 715]
-      ~ is a document whose tier another document reads as
-      its catalog of expected terms.
+
+      |is| a document whose tier another document reads as
+      its catalog of expected terms
+
+      |obeys| must be listed under Basis in the references
+      of the document that reads it
+
+      .. seealso::
+
+         - :term:`Document [conv. 433]`
+         - :term:`Expected Term [conv. 274]`
+         - :term:`References [pr. 715]`
+         - :term:`Tier [conv. 433]`
+
 
    Capabilities [pr. 715]
-      ~ is the section of a proposition that lists what its
-      solution makes possible, one capability per element.
+
+      |is| a section of a proposition
+
+      |contributes| proposition statement: by listing what
+      its solution makes possible
+
+      |includes| capabilities
+
+      |obeys| must hold one capability per element
+
+      .. seealso::
+
+         - :term:`Capability [pr. 715]`
+         - :term:`Proposition [conv. 433]`
+         - :term:`Proposition Statement [pr. 715]`
+
 
    Capability [pr. 715]
-      ~ is an element of the capabilities that states one
-      thing the solution makes possible through a situation,
-      an action and a relief.
+
+      |is| an element of the capabilities
+
+      |contributes| capabilities: by stating one thing the
+      solution makes possible
+
+      |includes|
+
+         - situation
+         - action
+         - relief
+
+      .. seealso::
+
+         - :term:`Action [pr. 715]`
+         - :term:`Capabilities [pr. 715]`
+         - :term:`Relief [pr. 715]`
+         - :term:`Situation [pr. 715]`
+
 
    Case Statement [pr. 715]
-      ~ is the statement of a case study that consists of an
-      optional prerequisite and one or more questions.
+
+      |is| the statement of a case study
+
+      |includes| questions
+
+      |obeys|
+
+         - must hold one or more questions
+         - may begin with a prerequisite
+
+      .. seealso::
+
+         - :term:`Case Study [conv. 433]`
+         - :term:`Prerequisite [pr. 715]`
+         - :term:`Question [pr. 715]`
+
 
    Contributes [pr. 715]
-      ~ is the facet, introduced by ``|contributes|``, that
-      declares a relation between the term and another term
-      of the same system: how the term contributes to it,
-      written as "term: by …". See
-      :ref:`writing-precisely.perspective.672` for what a
+
+      |is| a facet, introduced by ``|contributes|``
+
+      |contributes| entry: by declaring how the term
+      contributes to another term of the same system,
+      written as "term: by …"
+
+      See :ref:`writing-precisely.perspective.672` for what a
       contribution is.
 
+      .. seealso::
+
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet [pr. 715]`
+         - :term:`Guard [pr. 715]`
+
+
    Definitions [pr. 715]
-      ~ is the section of a convention or a practice that
-      lists its entries.
+
+      |is| a section of a convention or a practice
+
+      |includes| entries
+
+      .. seealso::
+
+         - :term:`Convention [conv. 433]`
+         - :term:`Entry [pr. 715]`
+         - :term:`Practice [conv. 433]`
+
 
    Dependency [pr. 715]
-      ~ is a term that a definition relies on to explain its
-      own, identified in the definition by a pointer to the
-      term's entry.
+
+      |is| a term that a definition relies on to explain its
+      own
+
+      |obeys| must be identified in the definition by a
+      pointer to the term's entry
+
+      .. seealso::
+
+         - :term:`Entry [pr. 715]`
+         - :term:`Reliance [pr. 715]`
+         - :term:`See Also [pr. 715]`
+         - :term:`Term [conv. 274]`
+
 
    Do [pr. 715]
-      ~ is the part of a method, introduced by ``|do|``, that
-      lists its steps in order.
+
+      |is| a part of a method, introduced by ``|do|``
+
+      |includes| steps
+
+      |obeys| must list its steps in order
+
+      .. seealso::
+
+         - :term:`Guard [pr. 715]`
+         - :term:`Method [pr. 715]`
+         - :term:`Step [pr. 715]`
+
 
    Entry [pr. 715]
-      ~ is an element of the definitions that pairs a term
-      with its definition, given as facets.
+
+      |is| an element of the definitions
+
+      |contributes| definitions: by pairing a term with its
+      definition, given as facets
+
+      |includes|
+
+         - term
+         - facets
+
+      |obeys| may carry, before its see also facet, notes in
+      ``important`` blocks and examples in ``admonition``
+      blocks
+
+      .. seealso::
+
+         - :term:`Definitions [pr. 715]`
+         - :term:`Facet [pr. 715]`
+         - :term:`See Also [pr. 715]`
+         - :term:`Term [conv. 274]`
+
+
+   Example [pr. 715]
+
+      |is| an element of the examples
+
+      |contributes| practice: by showing its terms at work in
+      one complete instance
+
+      |obeys|
+
+         - must be introduced by a rubric that names what it
+           shows
+         - must give the instance first, then explain it in
+           the terms of the practice and its basis
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Examples [pr. 715]`
+         - :term:`Practice [conv. 433]`
+
+
+   Examples [pr. 715]
+
+      |is| a section of a practice, between its definitions
+      and its methods
+
+      |includes| examples
+
+      |obeys| may be left out
+
+      .. seealso::
+
+         - :term:`Definitions [pr. 715]`
+         - :term:`Example [pr. 715]`
+         - :term:`Methods [pr. 715]`
+         - :term:`Practice [conv. 433]`
+
 
    Facet [pr. 715]
-      ~ is a part of an entry, introduced by a guard, that
-      states one kind of information about the term. An entry
-      holds only the facets that apply to its term, in this
-      order: is, contributes, includes, obeys, see also.
+
+      |is| a part of an entry, introduced by a guard
+
+      |contributes| entry: by stating one kind of information
+      about the term
+
+      |obeys|
+
+         - must appear only where it applies to the term
+         - must follow the order is, contributes, includes,
+           obeys, see also
+
+      .. seealso::
+
+         - :term:`Contributes [pr. 715]`
+         - :term:`Entry [pr. 715]`
+         - :term:`Guard [pr. 715]`
+         - :term:`Includes [pr. 715]`
+         - :term:`Is [pr. 715]`
+         - :term:`Obeys [pr. 715]`
+         - :term:`See Also [pr. 715]`
+
 
    Finding [pr. 715]
-      ~ is an element of the findings that gives a verdict on
-      one element of the basis and points to the topic of
-      the answer that supports it.
+
+      |is| an element of the findings
+
+      |contributes| case study: by giving a verdict on one
+      element of the basis
+
+      |obeys| must point to the topic of the answer that
+      supports it
+
+      .. seealso::
+
+         - :term:`Answer [pr. 715]`
+         - :term:`Basis [pr. 715]`
+         - :term:`Findings [pr. 715]`
+         - :term:`Topic [pr. 715]`
+         - :term:`Verdict [pr. 715]`
+
 
    Findings [pr. 715]
-      ~ is the section of a case study that lists its
-      findings.
+
+      |is| a section of a case study
+
+      |includes| findings
+
+      .. seealso::
+
+         - :term:`Case Study [conv. 433]`
+         - :term:`Finding [pr. 715]`
+
 
    Guard [pr. 715]
-      ~ is a marker in the source of a document, written as a
-      substitution such as ``|is|``, that introduces a facet
-      of an entry or a part of a method. It renders in
-      capitals, followed by a colon.
+
+      |is| a marker in the source of a document, written as
+      a substitution such as ``|is|``
+
+      |contributes|
+
+         - entry: by introducing one of its facets
+         - method: by introducing one of its parts
+
+      |obeys| must render in capitals, followed by a colon
+
+      .. seealso::
+
+         - :term:`Do [pr. 715]`
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet [pr. 715]`
+         - :term:`Impel [pr. 715]`
+         - :term:`Method [pr. 715]`
+
 
    Impel [pr. 715]
-      ~ is the part of a method, introduced by ``|impel|``,
-      that lists the procedures the method enables.
+
+      |is| a part of a method, introduced by ``|impel|``
+
+      |contributes| method: by listing the procedures it
+      enables
+
+      |obeys| may be left out when the method enables no
+      procedure
+
+      .. seealso::
+
+         - :term:`Do [pr. 715]`
+         - :term:`Guard [pr. 715]`
+         - :term:`Method [pr. 715]`
+
 
    Includes [pr. 715]
-      ~ is the facet, introduced by ``|includes|``, that lists
-      the defined terms without which the term cannot be
-      initialized.
+
+      |is| a facet, introduced by ``|includes|``
+
+      |contributes| entry: by listing the defined terms
+      without which the term cannot be initialized
+
+      .. seealso::
+
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet [pr. 715]`
+         - :term:`Guard [pr. 715]`
+
 
    Is [pr. 715]
-      ~ is the facet, introduced by ``|is|``, that names what
-      kind of thing the term is in practical terms, not in
-      the terms of a strict definition.
+
+      |is| a facet, introduced by ``|is|``
+
+      |contributes| entry: by naming what kind of thing the
+      term is in practical terms, not in the terms of a
+      strict definition
+
+      .. seealso::
+
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet [pr. 715]`
+         - :term:`Guard [pr. 715]`
+
+
+   Method [pr. 715]
+
+      |is| an element of the methods
+
+      |contributes| document: by naming an action on a term
+      and stating how it is performed
+
+      |includes| do
+
+      |obeys|
+
+         - must be named "Term: Action", after the term it
+           acts on and the action it describes
+         - may carry an impel part after its do part
+
+      .. seealso::
+
+         - :term:`Do [pr. 715]`
+         - :term:`Impel [pr. 715]`
+         - :term:`Methods [pr. 715]`
+         - :term:`Term [conv. 274]`
+
+
+   Methods [pr. 715]
+
+      |is| a section of a convention or a practice
+
+      |includes| methods
+
+      |obeys| must be present in a practice, and may be left
+      out of a convention
+
+      .. seealso::
+
+         - :term:`Convention [conv. 433]`
+         - :term:`Method [pr. 715]`
+         - :term:`Practice [conv. 433]`
+
+
+   Notation [pr. 715]
+
+      |is| a document whose notation another document uses to
+      write spellings, without reading its tier as a catalog
+
+      |obeys| must be listed under Notation in the references
+      of the document that uses it
+
+      .. seealso::
+
+         - :term:`Document [conv. 433]`
+         - :term:`References [pr. 715]`
+         - :term:`Tier [conv. 433]`
+         - :term:`Used By [pr. 715]`
+
 
    Obeys [pr. 715]
-      ~ is the facet, introduced by ``|obeys|``, that lists
-      the requirements the term must satisfy, each beginning
-      with "must", "must not" or "may".
+
+      |is| a facet, introduced by ``|obeys|``
+
+      |contributes| entry: by listing the rules the term must
+      satisfy
+
+      |obeys| must begin each rule with "must", "must not" or
+      "may"
+
+      .. seealso::
+
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet [pr. 715]`
+         - :term:`Guard [pr. 715]`
+
 
    Opportunity Statement [pr. 715]
-      ~ is a proposition statement that asks whether a
-      capability is possible, as a question that the
-      solution must answer, and then gives the solution in
-      general form. It criticizes nothing: what motivates
-      the question stays in the origin.
+
+      |is| a proposition statement
+
+      |contributes| proposition: by asking whether a
+      capability is possible, as a question that the solution
+      must answer, and then giving the solution in general
+      form
+
+      |obeys| must criticize nothing: what motivates the
+      question stays in the origin
+
+      .. seealso::
+
+         - :term:`Capability [pr. 715]`
+         - :term:`Origin [pr. 715]`
+         - :term:`Proposition [conv. 433]`
+         - :term:`Proposition Statement [pr. 715]`
+
 
    Origin [pr. 715]
-      ~ is the perspective that a proposition is based on.
+
+      |is| the perspective that a proposition is based on
+
+      |obeys|
+
+         - must be listed in the references of the
+           proposition as a link without a rubric, ahead of
+           any rubric
+         - must not be copied into the proposition
+
+      .. important::
+
+         A perspective is not a document type of the order
+         and has no tier, but it is part of the system: a
+         proposition cannot be based on an idea that no
+         perspective has captured.
+
+      .. seealso::
+
+         - :term:`Order [conv. 433]`
+         - :term:`Proposition [conv. 433]`
+         - :term:`References [pr. 715]`
+         - :term:`Tier [conv. 433]`
+
 
    Outlook [pr. 715]
-      ~ is the section of a case study that records what the
-      case suggests beyond its lattice, without verdicts.
+
+      |is| a section of a case study
+
+      |contributes| case study: by recording what the case
+      suggests beyond its lattice
+
+      |obeys|
+
+         - must hold no verdicts
+         - may be left out when the case suggests nothing
+           beyond its lattice
+
+      .. seealso::
+
+         - :term:`Case Study [conv. 433]`
+         - :term:`Verdict [pr. 715]`
+
 
    Permission [pr. 715]
-      ~ is an assumption that states what may be done but is
-      not required.
+
+      |is| an assumption
+
+      |contributes| proposition statement: by stating what
+      may be done but is not required
+
+      |obeys| must be written with "may"
+
+      .. seealso::
+
+         - :term:`Assumptions [pr. 715]`
+
 
    Premise [pr. 715]
-      ~ is an assumption that states what is or cannot be,
-      whatever anyone does.
+
+      |is| an assumption
+
+      |contributes| proposition statement: by stating what
+      is or cannot be, whatever anyone does
+
+      |obeys| must be written with "is" or "cannot"
+
+      .. seealso::
+
+         - :term:`Assumptions [pr. 715]`
+
 
    Prerequisite [pr. 715]
-      ~ is a general rule or observation that the reader
-      needs before the questions of a case statement make
-      sense.
+
+      |is| a general rule or observation
+
+      |contributes| case statement: by giving the reader what
+      its questions need to make sense
+
+      |obeys| must be shared by all questions of its case
+      statement
+
+      .. seealso::
+
+         - :term:`Case Statement [pr. 715]`
+         - :term:`Question [pr. 715]`
+
 
    Problem Statement [pr. 715]
-      ~ is a proposition statement that names a desired
-      outcome, the obstacle that prevents it, and the
-      solution in general form.
+
+      |is| a proposition statement
+
+      |contributes| proposition: by naming a desired outcome,
+      the obstacle that prevents it, and the solution in
+      general form
+
+      .. seealso::
+
+         - :term:`Proposition [conv. 433]`
+         - :term:`Proposition Statement [pr. 715]`
+
 
    Proposition Statement [pr. 715]
-      ~ is the statement of a proposition that frames its
-      solution: either a problem statement or an opportunity
-      statement.
+
+      |is| the statement of a proposition, one of the
+      following:
+
+         - problem statement
+         - opportunity statement
+
+      |contributes| proposition: by framing its solution
+
+      |obeys| must be exactly one in each proposition
+
+      .. seealso::
+
+         - :term:`Opportunity Statement [pr. 715]`
+         - :term:`Problem Statement [pr. 715]`
+         - :term:`Proposition [conv. 433]`
+
 
    Purpose [pr. 715]
-      ~ is the statement of a convention or a practice that
-      names what the document defines.
+
+      |is| the statement of a convention or a practice
+
+      |contributes| document: by naming what it defines
+
+      .. seealso::
+
+         - :term:`Convention [conv. 433]`
+         - :term:`Practice [conv. 433]`
+
 
    Question [pr. 715]
-      ~ is an element of a case statement that asks how an
-      agent performs the action of a capability. All
-      questions of one case statement share its
-      prerequisite.
+
+      |is| an element of a case statement
+
+      |contributes| case study: by asking how an agent
+      performs the action of a capability
+
+      |obeys| must share the prerequisite of its case
+      statement with all other questions of it
+
+      .. seealso::
+
+         - :term:`Action [pr. 715]`
+         - :term:`Capability [pr. 715]`
+         - :term:`Case Statement [pr. 715]`
+         - :term:`Prerequisite [pr. 715]`
+
 
    References [pr. 715]
-      ~ is the section of a document that lists its basis,
-      its origin and the documents it trusts.
+
+      |is| a section of a document
+
+      |contributes| document: by listing the documents it
+      relates to
+
+      |obeys|
+
+         - must list the origin of a proposition as a link
+           without a rubric
+         - must list every other document under the rubric
+           of its kind, in the order Basis, Trust, Notation,
+           Used by
+         - may leave out a rubric that lists no document
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Notation [pr. 715]`
+         - :term:`Origin [pr. 715]`
+         - :term:`Trust [pr. 715]`
+         - :term:`Used By [pr. 715]`
+
 
    Reliance [pr. 715]
-      ~ is the set of dependencies of one definition.
+
+      |is| the set of dependencies of one definition
+
+      .. seealso::
+
+         - :term:`Dependency [pr. 715]`
+
 
    Relief [pr. 715]
-      ~ is the part of a capability, introduced by "without
-      having to", that names the burden the action removes.
+
+      |is| a part of a capability, introduced by "without
+      having to"
+
+      |contributes| capability: by naming the burden the
+      action removes
+
+      |obeys| must name a burden that the action removes, not
+      a benefit it adds
+
+      .. seealso::
+
+         - :term:`Action [pr. 715]`
+         - :term:`Capability [pr. 715]`
+
 
    Requirement [pr. 715]
-      ~ is an assumption that states what must be done.
+
+      |is| an assumption
+
+      |contributes| proposition statement: by stating what
+      must be done
+
+      |obeys| must be written with "must"
+
+      .. seealso::
+
+         - :term:`Assumptions [pr. 715]`
+
 
    Restriction [pr. 715]
-      ~ is an assumption that states what must not be done.
+
+      |is| an assumption
+
+      |contributes| proposition statement: by stating what
+      must not be done
+
+      |obeys| must be written with "must not"
+
+      .. seealso::
+
+         - :term:`Assumptions [pr. 715]`
+
 
    See Also [pr. 715]
-      ~ is the facet, written as a ``seealso`` block, that
-      points to the entries of the other terms mentioned in
-      the definition.
+
+      |is| a facet, written as a ``seealso`` block
+
+      |contributes| entry: by pointing to the entries of the
+      other terms mentioned in the definition
+
+      |obeys| must close the entry
+
+      .. seealso::
+
+         - :term:`Dependency [pr. 715]`
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet [pr. 715]`
+
 
    Situation [pr. 715]
-      ~ is the part of a capability, introduced by "While",
-      that names when the action takes place.
+
+      |is| a part of a capability, introduced by "While"
+
+      |contributes| capability: by naming when the action
+      takes place
+
+      .. seealso::
+
+         - :term:`Action [pr. 715]`
+         - :term:`Capability [pr. 715]`
+
 
    Step [pr. 715]
-      ~ is an element of a do part, written as "term:
-      action", that names the term the step acts on and the
-      action the method performs on it.
+
+      |is| an element of a do part, written as "term:
+      action"
+
+      |contributes| method: by naming the term the step acts
+      on and the action the method performs on it
+
+      .. seealso::
+
+         - :term:`Do [pr. 715]`
+         - :term:`Method [pr. 715]`
+         - :term:`Step Reference [pr. 715]`
+
 
    Step Reference [pr. 715]
-      ~ is a name that a step gives its result, written as
-      "-- as {name}" at the end of the step, so that a later
-      step can use the result as {name}.
+
+      |is| a name that a step gives its result, written as
+      "-- as {name}" at the end of the step
+
+      |contributes| step: by letting a later step use the
+      result as {name}
+
+      .. seealso::
+
+         - :term:`Step [pr. 715]`
+
 
    Term Lattice [pr. 715]
-      ~ is an implementation of an order that prescribes the
-      sections of each of its document types and the semantic
-      load of each section.
+
+      |is| an implementation of an order
+
+      |contributes| order: by prescribing the sections of
+      each of its document types and the semantic load of
+      each section
+
+      .. seealso::
+
+         - :term:`Document Type [conv. 433]`
+         - :term:`Order [conv. 433]`
+
 
    Topic [pr. 715]
-      ~ is a part of the answer that serves at least one
-      question of the case statement.
+
+      |is| a part of the answer
+
+      |obeys| must serve at least one question of the case
+      statement
+
+      .. seealso::
+
+         - :term:`Answer [pr. 715]`
+         - :term:`Case Statement [pr. 715]`
+         - :term:`Question [pr. 715]`
+
 
    Trust [pr. 715]
-      ~ is a document whose definitions another document
+
+      |is| a document whose definitions another document
       accepts for the terms it uses, without reading its tier
-      as a catalog.
+      as a catalog
+
+      |obeys| must be listed under Trust in the references of
+      the document that accepts it
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`References [pr. 715]`
+         - :term:`Tier [conv. 433]`
+
+
+   Used By [pr. 715]
+
+      |is| a document that relies on another document without
+      reading it as its basis
+
+      |obeys| may be listed under Used by in the references
+      of the document it relies on
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Notation [pr. 715]`
+         - :term:`References [pr. 715]`
+
 
    Verdict [pr. 715]
-   
-      ~ is the result of applying one element of the basis
-      to the case: it holds, it fails, it leaves a gap, or it
-      remains open.
 
-      .. note::
+      |is| the result of applying one element of the basis to
+      the case, one of the following:
+
+         - holds
+         - fails
+         - gap
+         - open
+
+      .. important::
 
          A gap means the basis lacks a term or rule the case
          needs. Open means the case raises a question the
          basis cannot settle either way.
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Finding [pr. 715]`
 
 
 Methods
@@ -229,8 +855,8 @@ the term lattice so that its sections carry what this
 practice prescribes. The subsections follow the order of
 :ref:`writing-precisely.convention.433`: proposition, convention,
 practice and case study, followed by methods that apply to
-every document type. Within a subsection, the methods follow
-the sections of the document type.
+more than one document type. Within a subsection, the methods
+follow the sections of the document type.
 
 This arrangement is the order of reading, not the order of
 work. An agent may start with any document type, provided
@@ -242,287 +868,570 @@ it.
 Composing a Proposition
 ------------------------------------------------------------
 
-.. rubric:: Naming the origin
+.. glossary::
 
-A proposition is based on one perspective, its origin. The
-perspective is not a document type of the order and has no
-tier, but it is part of the system: a proposition cannot be
-based on an idea that no perspective has captured.
+   Origin: Name [pr. 715]
 
-1. List the perspective under Origin in the references.
-2. Do not copy the text of the perspective into the
-   proposition.
+      |do|
 
-.. rubric:: Writing the proposition statement
+         - origin: list in the references as a link without
+           a rubric
+         - perspective: leave its text out of the proposition
 
-1. Choose a problem statement if something desired cannot
-   happen because of an obstacle. Choose an opportunity
-   statement if something may become possible that was not
-   possible before.
-2. For a problem statement, name the desired outcome, then
-   the obstacle that prevents it. For an opportunity
-   statement, ask whether the capability is possible, and
-   leave what motivates the question to the origin.
-3. Close with the solution in general form. The solution is
-   what makes the proposition unique.
+      .. seealso::
 
-.. rubric:: Introducing foundation terms
+         - :term:`Origin [pr. 715]`
+         - :term:`References [pr. 715]`
 
-Implements capability 1.
 
-1. Treat every term of the proposition that is neither
-   general language nor declared in a trusted tier as a
-   foundation term.
-2. Declare each foundation term in the proposition statement
-   or in a capability, using only expected terms.
+   Proposition Statement: Write [pr. 715]
 
-.. rubric:: Writing capabilities
+      |do|
 
-1. Write one capability for each part of the solution that
-   the proposition statement names.
-2. Begin the situation with "While", the action with "I
-   can", and the relief with "without having to".
-3. Name in the relief a burden that the action removes, not
-   a benefit it adds.
-4. Keep all capabilities on one level: none may be a part of
-   another.
+         - proposition statement: choose a problem statement
+           if something desired cannot happen because of an
+           obstacle, or an opportunity statement if something
+           may become possible that was not possible before
+           -- as {statement}
+         - {statement}: for a problem statement, name the
+           desired outcome, then the obstacle that prevents
+           it; for an opportunity statement, ask whether the
+           capability is possible, and leave what motivates
+           the question to the origin
+         - solution: close {statement} with it, in general
+           form
 
-.. rubric:: Writing assumptions
+      .. important::
 
-1. Write each assumption as exactly one of a requirement
-   ("must"), a permission ("may"), a restriction ("must
-   not") or a premise ("is" or "cannot").
-2. Split an assumption that combines two of them.
-3. Use assumptions for limits that hold across all
-   capabilities. A limit that concerns one capability
-   belongs in its relief.
+         The solution is what makes the proposition unique.
 
-.. rubric:: Verifying a proposition
+      .. seealso::
 
-1. It has exactly one proposition statement.
-2. Each capability has a situation, an action and a relief.
-3. Each assumption is exactly one of a requirement, a
-   permission, a restriction or a premise.
-4. Its references list one origin, may list trust, and list
-   no basis.
+         - :term:`Opportunity Statement [pr. 715]`
+         - :term:`Origin [pr. 715]`
+         - :term:`Problem Statement [pr. 715]`
+         - :term:`Proposition Statement [pr. 715]`
+
+
+   Foundation Term: Introduce [pr. 715]
+
+      Implements capability 1.
+
+      |do|
+
+         - terms of the proposition: treat each that is
+           neither general language nor declared in a trusted
+           tier as a foundation term -- as {foundation terms}
+         - {foundation terms}: declare each in the proposition
+           statement or in a capability, using only expected
+           terms
+
+      .. seealso::
+
+         - :term:`Capability [pr. 715]`
+         - :term:`Expected Term [conv. 274]`
+         - :term:`Foundation Term [conv. 433]`
+         - :term:`Proposition Statement [pr. 715]`
+         - :term:`Trust [pr. 715]`
+
+
+   Capabilities: Write [pr. 715]
+
+      |do|
+
+         - capabilities: write one for each part of the
+           solution that the proposition statement names
+         - capability: begin the situation with "While", the
+           action with "I can", and the relief with "without
+           having to"
+         - relief: name a burden that the action removes, not
+           a benefit it adds
+         - capabilities: keep on one level, so that none is a
+           part of another
+
+      .. seealso::
+
+         - :term:`Action [pr. 715]`
+         - :term:`Capabilities [pr. 715]`
+         - :term:`Capability [pr. 715]`
+         - :term:`Relief [pr. 715]`
+         - :term:`Situation [pr. 715]`
+
+
+   Assumptions: Write [pr. 715]
+
+      |do|
+
+         - assumption: write each as exactly one of a
+           requirement ("must"), a permission ("may"), a
+           restriction ("must not") or a premise ("is" or
+           "cannot")
+         - assumption: split each that combines two of them
+         - limits: keep under assumptions those that hold
+           across all capabilities, and move a limit that
+           concerns one capability into its relief
+
+      .. seealso::
+
+         - :term:`Assumptions [pr. 715]`
+         - :term:`Permission [pr. 715]`
+         - :term:`Premise [pr. 715]`
+         - :term:`Relief [pr. 715]`
+         - :term:`Requirement [pr. 715]`
+         - :term:`Restriction [pr. 715]`
+
+
+   Proposition: Verify [pr. 715]
+
+      |do|
+
+         - proposition statement: check that there is exactly
+           one
+         - capabilities: check that each has a situation, an
+           action and a relief
+         - assumptions: check that each is exactly one of a
+           requirement, a permission, a restriction or a
+           premise
+         - references: check that they list one origin, may
+           list trust, and list no basis
+
+      .. seealso::
+
+         - :term:`Assumptions [pr. 715]`
+         - :term:`Capabilities [pr. 715]`
+         - :term:`Proposition Statement [pr. 715]`
+         - :term:`References [pr. 715]`
+
 
 Composing a Convention
 ------------------------------------------------------------
 
-.. rubric:: Reading the proposition
+.. glossary::
 
-Implements capability 3.
+   Proposition: Read [pr. 715]
 
-1. List the proposition under Basis in the references. A
-   convention has exactly one.
-2. Use the terms of the proposition's tier without declaring
-   them again.
+      Implements capability 3.
 
-.. rubric:: Writing the purpose
+      |do|
 
-1. Name what the convention declares, in one or two
-   sentences.
+         - proposition: list under Basis in the references;
+           a convention has exactly one
+         - terms of the proposition's tier: use without
+           declaring them again
 
-.. rubric:: Writing entries
+      .. seealso::
 
-Implements capability 2.
+         - :term:`Basis [pr. 715]`
+         - :term:`Proposition [conv. 433]`
+         - :term:`Tier [conv. 433]`
 
-1. Write an entry for a term needed to understand what the
-   system is. A term needed only to write or check a
-   document belongs in a practice.
-2. Let each entry answer the question "what is it?"
-3. Write a new entry only if its reliance lies within the
-   convention's own entries, the tier of the proposition,
-   trusted tiers and general language. Otherwise, report the
-   missing term as a gap in the proposition.
 
-.. rubric:: Verifying a convention
+   Convention: Verify [pr. 715]
 
-1. It has a purpose and definitions.
-2. Its basis is exactly one proposition.
-3. Each dependency points to an entry in its own
-   definitions, in the tier of its basis, or in a trusted
-   tier.
-4. Each capability of its basis is served by at least one
-   of its definitions or methods.
+      |do|
+
+         - convention: check that it has a purpose and
+           definitions
+         - basis: check that it is exactly one proposition
+         - dependencies: check that each points to an entry in
+           the convention's own definitions, in the tier of its
+           basis, or in a trusted tier
+         - capabilities of the basis: check that each is
+           served by at least one definition or method of the
+           convention
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Capability [pr. 715]`
+         - :term:`Convention [conv. 433]`
+         - :term:`Dependency [pr. 715]`
+         - :term:`Term: Verify [pr. 715]`
+
 
 Composing a Practice
 ------------------------------------------------------------
 
-.. rubric:: Reading the conventions
+.. glossary::
 
-Implements capability 3.
+   Conventions: Read [pr. 715]
 
-1. List one or more conventions under Basis in the
-   references. The proposition that they implement may be
-   listed under Basis, too.
-2. Use the terms of their tiers without declaring them
-   again.
-3. If two conventions of the basis declare the same term
-   differently, state in an entry which declaration the
-   practice follows.
+      Implements capability 3.
 
-.. rubric:: Writing the purpose
+      |do|
 
-1. Name what the practice declares, in one or two sentences.
+         - conventions: list one or more under Basis in the
+           references, and the proposition that they
+           implement, too, where the practice reads it
+         - terms of their tiers: use without declaring them
+           again
+         - term that two conventions of the basis declare
+           differently: state in an entry which declaration
+           the practice follows
 
-.. rubric:: Writing entries
+      .. seealso::
 
-Implements capability 2.
+         - :term:`Basis [pr. 715]`
+         - :term:`Convention [conv. 433]`
+         - :term:`Entry [pr. 715]`
+         - :term:`Tier [conv. 433]`
 
-1. Write an entry for a term needed to write or check a
-   document.
-2. Let each entry answer the question "what does it consist
-   of, and what goes where?"
-3. Write a new entry only if its reliance lies within the
-   practice's own entries, the tiers of its basis, trusted
-   tiers and general language. Otherwise, report the missing
-   term as a gap in the basis.
 
-.. rubric:: Writing methods
+   Examples: Write [pr. 715]
 
-1. Name each method by the action it describes, and by the
-   term it acts on where there is one.
-2. Arrange the methods in an order that the reader can
-   follow. If the arrangement is not evident, explain it in
-   a preamble.
-3. Name the capability a method implements, where naming it
-   helps the reader.
+      |do|
 
-.. rubric:: Verifying a practice
+         - instance: choose one that shows the terms of the
+           practice at work -- as {instance}
+         - example: introduce with a rubric that names what
+           {instance} shows
+         - {instance}: give as a literal block or a table
+         - {instance}: explain in the terms of the practice and
+           its basis
 
-1. It has a purpose, definitions and methods.
-2. Its basis is one or more conventions, and possibly the
-   proposition that they implement.
-3. Each dependency points to an entry in its own
-   definitions, in a tier of its basis, or in a trusted
-   tier.
+      .. seealso::
+
+         - :term:`Example [pr. 715]`
+         - :term:`Examples [pr. 715]`
+
+
+   Method: Write [pr. 715]
+
+      |do|
+
+         - method: name by the term it acts on and the action
+           it describes, as "Term: Action"
+         - methods: arrange in an order that the reader can
+           follow, and explain the arrangement in a preamble
+           if it is not evident
+         - capability: name the one that a method implements,
+           where naming it helps the reader
+
+      |impel|
+
+         - step: write
+
+      .. seealso::
+
+         - :term:`Method [pr. 715]`
+         - :term:`Methods [pr. 715]`
+         - :term:`Step: Write [pr. 715]`
+
+
+   Practice: Verify [pr. 715]
+
+      |do|
+
+         - practice: check that it has a purpose, definitions
+           and methods
+         - basis: check that it is one or more conventions,
+           and possibly the proposition that they implement
+         - dependencies: check that each points to an entry in
+           the practice's own definitions, in a tier of its
+           basis, or in a trusted tier
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Dependency [pr. 715]`
+         - :term:`Practice [conv. 433]`
+         - :term:`Term: Verify [pr. 715]`
+
 
 Composing a Case Study
 ------------------------------------------------------------
 
-.. rubric:: Asking the questions
+.. glossary::
 
-1. If the questions need a general rule or observation to
-   make sense, state it first as the prerequisite.
-2. Ask how an agent performs the action of a capability.
-3. Ask several questions only if they share the
-   prerequisite. Otherwise, write separate case studies.
+   Case Statement: Write [pr. 715]
 
-.. rubric:: Writing the answer
+      |do|
 
-1. Divide the answer into topics, and the topics no further.
-2. Let each topic serve at least one question, and serve
-   every question by at least one topic.
-3. Use only terms from the tiers of the basis, terms the case
-   statement declares, and general language.
+         - prerequisite: state first, if the questions need a
+           general rule or observation to make sense
+         - question: ask how an agent performs the action of
+           a capability
+         - questions: ask several only if they share the
+           prerequisite, and write separate case studies
+           otherwise
 
-.. rubric:: Recording findings
+      .. seealso::
 
-1. For each element of the basis that the answer touches,
-   record a finding with its verdict and a pointer to the
-   topic that supports it.
-2. Choose "fails" if the element gives a wrong or
-   contradictory result, "gap" if the basis lacks what the
-   case needs, and "open" if the case raises a question the
-   basis cannot settle.
-3. Do not supply what a gap reveals. It belongs to the
-   document that lacks it.
+         - :term:`Case Statement [pr. 715]`
+         - :term:`Prerequisite [pr. 715]`
+         - :term:`Question [pr. 715]`
 
-.. rubric:: Writing the outlook
 
-1. Record what the case suggests beyond its lattice, without
-   verdicts.
-2. Leave out the outlook if the case suggests nothing beyond
-   its lattice.
+   Answer: Write [pr. 715]
 
-.. rubric:: Verifying a case study
+      |do|
 
-1. Its case statement has one or more questions, each asking
-   how an agent performs the action of a capability, and at
-   most one prerequisite they share.
-2. Each topic of the answer serves at least one question,
-   and each question is served by at least one topic.
-3. Each finding gives a verdict on one element of the basis
-   and points to the topic that supports it.
-4. All documents of its basis are connected through bases.
+         - answer: divide into topics, and the topics no
+           further
+         - topics: let each serve at least one question, and
+           serve every question by at least one topic
+         - terms: use only those from the tiers of the basis,
+           those the case statement declares, and general
+           language
 
-Methods for Every Document Type
+      .. seealso::
+
+         - :term:`Answer [pr. 715]`
+         - :term:`Question [pr. 715]`
+         - :term:`Topic [pr. 715]`
+
+
+   Finding: Record [pr. 715]
+
+      |do|
+
+         - element of the basis: record a finding for each
+           that the answer touches, with its verdict and a
+           pointer to the topic that supports it
+         - verdict: choose "fails" if the element gives a
+           wrong or contradictory result, "gap" if the basis
+           lacks what the case needs, and "open" if the case
+           raises a question the basis cannot settle
+         - gap: leave unsupplied; what it reveals belongs to
+           the document that lacks it
+
+      .. seealso::
+
+         - :term:`Finding [pr. 715]`
+         - :term:`Topic [pr. 715]`
+         - :term:`Verdict [pr. 715]`
+
+
+   Outlook: Write [pr. 715]
+
+      |do|
+
+         - outlook: record what the case suggests beyond its
+           lattice, without verdicts
+         - outlook: leave out if the case suggests nothing
+           beyond its lattice
+
+      .. seealso::
+
+         - :term:`Outlook [pr. 715]`
+         - :term:`Verdict [pr. 715]`
+
+
+   Case Study: Verify [pr. 715]
+
+      |do|
+
+         - case statement: check that it has one or more
+           questions, each asking how an agent performs the
+           action of a capability, and at most one
+           prerequisite they share
+         - topics: check that each serves at least one
+           question, and that each question is served by at
+           least one topic
+         - findings: check that each gives a verdict on one
+           element of the basis and points to the topic that
+           supports it
+         - basis: check that all its documents are connected
+           through bases
+
+      .. seealso::
+
+         - :term:`Case Statement [pr. 715]`
+         - :term:`Case Study [conv. 433]`
+         - :term:`Finding [pr. 715]`
+         - :term:`Topic [pr. 715]`
+
+
+Methods for More Than One Document Type
 ------------------------------------------------------------
 
-.. rubric:: Writing facets
+.. glossary::
 
-In a convention or a practice:
+   Purpose: Write [pr. 715]
 
-1. Give each entry only the facets that apply to its term,
-   in the order is, contributes, includes, obeys.
-2. Write each requirement of an obeys facet as one element
-   that begins with "must", "must not" or "may".
-3. Close the entry with a see also facet.
+      In a convention or a practice.
 
-.. rubric:: Writing the steps of a method
+      |do|
 
-In a convention or a practice:
+         - purpose: name what the document defines, in one or
+           two sentences
 
-1. List the steps under a do part, in order. A convention
-   may number its steps instead.
-2. Write each step as "term: action".
-3. Where a later step uses the result of a step, end that
-   step with "-- as {name}", and use {name} in the later
-   step.
-4. List under an impel part the procedures that the method
-   enables, if any.
+      .. seealso::
 
-.. rubric:: Pointing to dependencies
+         - :term:`Purpose [pr. 715]`
 
-1. In each definition, point to the entry of every term the
-   definition relies on, in its see also facet.
-2. Let the pointer carry the suffix of its entry: "[conv.
-   NNN]" for a convention, "[pr. NNN]" for a practice.
 
-.. note::
+   Entry: Write [pr. 715]
 
-   Documents written before this revision, such as
-   :ref:`writing-precisely.convention.274`, carry the suffix
-   in parentheses: "(conv. NNN)". A reader reads both forms
-   alike.
+      Implements capability 2. In a convention or a
+      practice.
 
-.. rubric:: Verifying terms
+      |do|
 
-Implements capability 4.
+         - term: write an entry for it in a convention if it
+           is needed to understand what the system is, and in
+           a practice if it is needed to write or check a
+           document
+         - entry: let it answer "what is it?" in a convention,
+           and "what does it consist of, and what goes
+           where?" in a practice
+         - reliance: check that it lies within the document's
+           own entries, the tiers of its basis, trusted tiers
+           and general language, and otherwise report the
+           missing term as a gap in the basis
 
-1. Verify a document against its own type, reading no
-   documents other than those listed in its references.
-2. Check that each term the document uses is declared in its
-   own entries or in a tier of its basis or trust, or is
-   general language. In a proposition, foundation terms are
-   allowed, too.
-3. Treat any other term as an error.
+      |impel|
 
-.. rubric:: Reading the level of detail of a term
+         - facet: write
 
-Implements capability 5.
+      .. seealso::
 
-1. Read the suffix of the term's entry: "[conv. NNN]" names
-   a convention, "[pr. NNN]" a practice.
-2. The level of detail of the term is the position of that
-   document type in the order.
-3. A term without a suffix is either general language or a
-   foundation term of the proposition, which is the most
-   general level.
-4. Because a pointer carries the suffix of its entry, the
-   level of every dependency can be read without opening the
-   document that declares it.
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet: Write [pr. 715]`
+         - :term:`Reliance [pr. 715]`
+
+
+   Facet: Write [pr. 715]
+
+      In a convention or a practice.
+
+      |do|
+
+         - entry: give it only the facets that apply to its
+           term, in the order is, contributes, includes, obeys
+         - obeys facet: write each rule as one element that
+           begins with "must", "must not" or "may"
+         - entry: close with a see also facet
+
+      .. seealso::
+
+         - :term:`Entry [pr. 715]`
+         - :term:`Facet [pr. 715]`
+         - :term:`Obeys [pr. 715]`
+         - :term:`See Also [pr. 715]`
+
+
+   Step: Write [pr. 715]
+
+      In a convention or a practice.
+
+      |do|
+
+         - steps: list under a do part, in order; a
+           convention may number its steps instead
+         - step: write as "term: action"
+         - step whose result a later step uses: end with "--
+           as {name}", and use {name} in the later step
+         - procedures that the method enables: list under an
+           impel part, if there are any
+
+      .. seealso::
+
+         - :term:`Do [pr. 715]`
+         - :term:`Impel [pr. 715]`
+         - :term:`Step [pr. 715]`
+         - :term:`Step Reference [pr. 715]`
+
+
+   Dependency: Point To [pr. 715]
+
+      |do|
+
+         - dependency: point to its entry in the see also
+           facet of each definition that relies on it
+         - pointer: let it carry the suffix of its entry,
+           "[conv. NNN]" for a convention and "[pr. NNN]" for
+           a practice
+
+      .. seealso::
+
+         - :term:`Dependency [pr. 715]`
+         - :term:`See Also [pr. 715]`
+
+
+   References: Write [pr. 715]
+
+      |do|
+
+         - origin: in a proposition, list as a link without a
+           rubric
+         - other documents: list each under the rubric of its
+           kind, in the order Basis, Trust, Notation, Used by,
+           and leave out a rubric that lists no document
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Notation [pr. 715]`
+         - :term:`Origin [pr. 715]`
+         - :term:`References [pr. 715]`
+         - :term:`Trust [pr. 715]`
+         - :term:`Used By [pr. 715]`
+
+
+   Term: Verify [pr. 715]
+
+      Implements capability 4.
+
+      |do|
+
+         - document: verify against its own type, reading no
+           documents other than those listed in its references
+         - terms of the document: check that each is declared
+           in its own entries or in a tier of its basis or
+           trust, or is general language; in a proposition,
+           foundation terms are allowed, too
+         - any other term: treat as an error
+
+      .. seealso::
+
+         - :term:`Basis [pr. 715]`
+         - :term:`Foundation Term [conv. 433]`
+         - :term:`References [pr. 715]`
+         - :term:`Trust [pr. 715]`
+
+
+   Level Of Detail: Read [pr. 715]
+
+      Implements capability 5.
+
+      |do|
+
+         - suffix of the term's entry: read; "[conv. NNN]"
+           names a convention, "[pr. NNN]" a practice -- as
+           {document type}
+         - level of detail: take the position of {document
+           type} in the order
+         - term without a suffix: read as general language or
+           as a foundation term of the proposition, which is
+           the most general level
+
+      .. important::
+
+         Because a pointer carries the suffix of its entry,
+         the level of every dependency can be read without
+         opening the document that declares it.
+
+      .. seealso::
+
+         - :term:`Dependency [pr. 715]`
+         - :term:`Foundation Term [conv. 433]`
+         - :term:`Level Of Detail [conv. 433]`
+         - :term:`Order [conv. 433]`
 
 
 |h.ref|
 ============================================================
 
-Basis
-   - :ref:`writing-precisely.convention.433`
+.. rubric:: Basis
 
-Trust
-   - :ref:`writing-precisely.convention.274`
+- :ref:`writing-precisely.convention.433`
+- :ref:`writing-precisely.proposition.169`
+
+.. rubric:: Trust
+
+- :ref:`writing-precisely.convention.274`
+
 
 |h.page-info|
 ============================================================
@@ -531,3 +1440,4 @@ Trust
 
 .. include:: ./variables/common.txt
 .. include:: ./variables/names.txt
+.. include:: ./variables/guards.txt
