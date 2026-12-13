@@ -96,7 +96,7 @@ The harsh truth is that we cannot control AI doing its job.
 
 .. _writing-precisely.perspective.528-64:
 
-We Control It
+We Control
 ============================================================
 
 Our interaction with artificial intelligence is of a unique
@@ -106,7 +106,6 @@ human-to-human interactions. Although artificial
 intelligence is great at reasoning, it is not identical
 to a human: it connects the dots differently.
 
-For this reason, 
 .. include:: ./partials/featured.perspective.528.txt
 
 |h.ref|
