@@ -572,7 +572,7 @@ Definitions
          - :term:`Construct Status: Impossible [conv. 325]`
          - :term:`Extension Boundary [conv. 325]`
          - :term:`Parent [conv. 325]`
-         - :term:`Practice (conv. 433)`
+         - :term:`Practice [conv. 433]`
 
 
    Item [conv. 325]

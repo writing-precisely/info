@@ -8,7 +8,7 @@ Conventions
 
 A convention complies with one or more propositions. A compliant convention:
 
-- must serve every Capabilities item of the proposition with at least one method;
+- must serve every Capabilities item of the proposition with at least one definition or method;
 - must not contradict any Assumption of the proposition in its definitions or methods;
 - may provide definitions and methods beyond what the proposition
   requires. This additional value is what distinguishes conventions
