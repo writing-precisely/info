@@ -3,9 +3,9 @@
    :widths: 75 25
 
    * - Version
-     - 1.0
+     - 1.1
    * - Revision
-     - 2026-10-16
+     - 2026-12-13
    * - Written.by
      - |author|
    * - Assisted.by

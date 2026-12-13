@@ -3,7 +3,7 @@
    :widths: 75 25
 
    * - Version
-     - 0.1
+     - 0.2
    * - Revision
      - 2026-12-13
    * - Written.by
