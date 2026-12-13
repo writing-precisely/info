@@ -18,7 +18,7 @@ Definitions
 .. glossary::
    :sorted:
 
-   Case study [conv. 433]
+   Case Study [conv. 433]
 
       ~ is a document type that applies propositions,
       conventions and practices to a case and draws
@@ -27,13 +27,13 @@ Definitions
       .. seealso::
 
          - :term:`Convention [conv. 433]`
-         - :term:`Document type [conv. 433]`
+         - :term:`Document Type [conv. 433]`
          - :term:`Proposition [conv. 433]`
          - :term:`Practice [conv. 433]`
 
 
 
-   Closed term system [conv. 433]
+   Closed Term System [conv. 433]
 
       ~ is a catalog of terms in which every term is defined
       through other terms of the catalog or through terms of
@@ -41,7 +41,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Document type [conv. 433]`
+         - :term:`Document Type [conv. 433]`
 
 
 
@@ -54,9 +54,9 @@ Definitions
 
       .. seealso::
 
-         - :term:`Closed term system [conv. 433]`
-         - :term:`Document type [conv. 433]`
-         - :term:`Foundation term [conv. 433]`
+         - :term:`Closed Term System [conv. 433]`
+         - :term:`Document Type [conv. 433]`
+         - :term:`Foundation Term [conv. 433]`
          - :term:`Proposition [conv. 433]`
 
 
@@ -67,22 +67,22 @@ Definitions
 
       .. seealso::
 
-         - :term:`Document type [conv. 433]`
+         - :term:`Document Type [conv. 433]`
 
 
 
-   Document type [conv. 433]
+   Document Type [conv. 433]
 
       ~ is a kind of text all instances of which define terms
       of one level of detail.
 
       .. seealso::
 
-         - :term:`Level of detail [conv. 433]`
+         - :term:`Level Of Detail [conv. 433]`
 
 
 
-   Foundation term [conv. 433]
+   Foundation Term [conv. 433]
 
       ~ is a term that appears in a proposition.
 
@@ -92,14 +92,14 @@ Definitions
 
 
 
-   Level of detail [conv. 433]
+   Level Of Detail [conv. 433]
 
       ~ is the degree of generality of a term relative to the
       other terms of a closed term system.
 
       .. seealso::
 
-         - :term:`Closed term system [conv. 433]`
+         - :term:`Closed Term System [conv. 433]`
 
 
 
@@ -113,11 +113,11 @@ Definitions
 
       .. seealso::
 
-         - :term:`Case study [conv. 433]`
-         - :term:`Closed term system [conv. 433]`
+         - :term:`Case Study [conv. 433]`
+         - :term:`Closed Term System [conv. 433]`
          - :term:`Convention [conv. 433]`
-         - :term:`Document type [conv. 433]`
-         - :term:`Level of detail [conv. 433]`
+         - :term:`Document Type [conv. 433]`
+         - :term:`Level Of Detail [conv. 433]`
          - :term:`Proposition [conv. 433]`
          - :term:`Practice [conv. 433]`
          - :term:`Tier [conv. 433]`
@@ -131,7 +131,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Document type [conv. 433]`
+         - :term:`Document Type [conv. 433]`
 
 
 
@@ -145,7 +145,7 @@ Definitions
       .. seealso::
 
          - :term:`Convention [conv. 433]`
-         - :term:`Document type [conv. 433]`
+         - :term:`Document Type [conv. 433]`
          - :term:`Proposition [conv. 433]`
 
 
@@ -157,7 +157,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Closed term system [conv. 433]`
+         - :term:`Closed Term System [conv. 433]`
          - :term:`Document [conv. 433]`
 
 
@@ -172,7 +172,7 @@ Methods
       1. Relate the term to other terms of the same
 	 :term:`document <Document [conv. 433]>`.
       2. Where that is impossible, relate it to terms of the more
-	 general :term:`document types <Document type [conv. 433]>`
+	 general :term:`document types <Document Type [conv. 433]>`
 	 in the :term:`order <Order [conv. 433]>`.
 
 

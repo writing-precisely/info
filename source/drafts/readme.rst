@@ -1,19 +1,30 @@
-.. _writing-precisely.read-me:
+.. _writing-precisely.readme:
 
 ------------------------------------------------------------
-{ READ ME }
+./readme/
 ------------------------------------------------------------
 
-Read it and be happy
+Sources
+============================================================
 
-------------------------------------------------------------
+This site is built from reStructuredText sources using
+Sphinx as the documentation generation system.
 
-   :version: 0.1
-   :revision: 2026-09-20
-   :written.by:   |author|
-   :assisted.by:  |agent|
+The sources are stored in a public Github repository and
+published automatically as github pages from the dedicated
+`publishing` branch.
 
-.. include:: ./variables/common.txt
-.. include:: ./variables/names.txt
+.. seealso::
 
-   
+   - `Sphinx documentation <https://www.sphinx-doc.org/en/master/>`_
+   - `Github repository <https://github.com/writing-precisely/info>`_
+
+
+
+Essays
+============================================================
+
+.. toctree::
+
+   style_guide
+   authors

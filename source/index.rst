@@ -66,8 +66,8 @@ On This Site
    index.practice
 
 .. 
-   index.protocol
+
    index.case
-   readme
+
 
 .. include:: ./variables/names.txt

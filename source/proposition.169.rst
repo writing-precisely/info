@@ -27,7 +27,7 @@ Capabilities
    track switches between levels within the document.
 3. While writing a document of a more specific type, I can use
    the terms defined in the type above it as
-   :term:`expected terms <Expected term (conv. 274)>`,
+   :term:`expected terms <Expected Term (conv. 274)>`,
    without having to define them again.
 4. While extending a closed term system, I can verify each
    document type as a closed term system of its own, without

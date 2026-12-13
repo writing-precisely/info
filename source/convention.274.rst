@@ -38,7 +38,7 @@ Definitions
 
          - :term:`Term (conv. 274)`
 
-   Unverified term (conv. 274)
+   Unverified Term (conv. 274)
 
       ~ is a word, phrase, or statement found in text before
       it is confirmed to be an expected term, a provided
@@ -46,12 +46,12 @@ Definitions
 
       .. seealso::
 
-         - :term:`Expected term (conv. 274)`
-         - :term:`Provided term (conv. 274)`
-         - :term:`Pseudo-term (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
+         - :term:`Pseudo-Term (conv. 274)`
 
 
-   Pseudo-term (conv. 274)
+   Pseudo-Term (conv. 274)
 
       ~ is a word, phrase, or statement used as a term while
       its definition is neither provided by the author nor
@@ -59,9 +59,9 @@ Definitions
 
       .. seealso::
 
-         - :term:`Expected term (conv. 274)`
-         - :term:`Insider term (conv. 274)`
-         - :term:`Provided term (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
+         - :term:`Insider Term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
          - :term:`Term (conv. 274)`
 
 
@@ -74,7 +74,7 @@ Definitions
 
          - :term:`Claim (conv. 274)`
          - :term:`Elaboration (conv. 274)`
-         - :term:`Enumeration of features (conv. 274)`
+         - :term:`Enumeration Of Features (conv. 274)`
          - :term:`Statement (conv. 274)`
 
 
@@ -89,11 +89,11 @@ Definitions
 
          - :term:`Claim (conv. 274)`
          - :term:`Elaboration (conv. 274)`
-         - :term:`Expected term (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
          - :term:`Text (conv. 274)`
 
 
-   Broader substitute (conv. 274)
+   Broader Substitute (conv. 274)
 
       ~ is a broader term used where its narrower term
       already exists in the text: a term more general in
@@ -101,22 +101,22 @@ Definitions
 
       .. seealso::
 
-         - :term:`Broader term (conv. 274)`
-         - :term:`Derived term (conv. 274)`
-         - :term:`Narrower term (conv. 274)`
-         - :term:`Term variant (conv. 274)`
+         - :term:`Broader Term (conv. 274)`
+         - :term:`Derived Term (conv. 274)`
+         - :term:`Narrower Term (conv. 274)`
+         - :term:`Term Variant (conv. 274)`
          - :term:`Text (conv. 274)`
 
 
-   Broader term (conv. 274)
+   Broader Term (conv. 274)
 
       ~ is a term whose meaning fully includes the meaning
       of another term.
 
       .. seealso::
 
-         - :term:`Broader substitute (conv. 274)`
-         - :term:`Narrower term (conv. 274)`
+         - :term:`Broader Substitute (conv. 274)`
+         - :term:`Narrower Term (conv. 274)`
 
 
 
@@ -130,23 +130,23 @@ Definitions
          - :term:`Argument (conv. 274)`
          - :term:`Balancing (conv. 274)`
          - :term:`Elaboration (conv. 274)`
-         - :term:`Provided term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
          - :term:`Statement (conv. 274)`
 
 
 
-   Dangling reference (conv. 274)
+   Dangling Reference (conv. 274)
 
       ~ is a reference to something the text has never
       introduced.
 
       .. seealso::
 
-         - :term:`Definition by reference (conv. 274)`
+         - :term:`Definition By Reference (conv. 274)`
          - :term:`Reference (conv. 274)`
 
 
-   Author's privilege (conv. 274)
+   Author's Privilege (conv. 274)
 
       ~ is a principle of trusting the author in their
       judgement about the terms they define. ~ does not
@@ -156,7 +156,7 @@ Definitions
 
          - :term:`Term (conv. 274)`
 
-   Declared list (conv. 274)
+   Declared List (conv. 274)
 
       ~ is a list introduced by an expected term that states
       the list is complete. By this convention, ~ defines
@@ -164,14 +164,14 @@ Definitions
 
       .. seealso::
 
-         - :term:`Author's privilege (conv. 274)`
+         - :term:`Author's Privilege (conv. 274)`
          - :term:`Definition (conv. 274)`
          - :term:`Illustration (conv. 274)`
-         - :term:`Unqualified list (conv. 274)`
+         - :term:`Unqualified List (conv. 274)`
 
 
 
-   Defining category (conv. 274)
+   Defining Category (conv. 274)
 
       ~ is the more general term into which a definition
       places the term it defines.
@@ -179,8 +179,8 @@ Definitions
       .. seealso::
 
          - :term:`Definition (conv. 274)`
-         - :term:`Distinguishing feature (conv. 274)`
-         - :term:`Inflated category (conv. 274)`
+         - :term:`Distinguishing Feature (conv. 274)`
+         - :term:`Inflated Category (conv. 274)`
 
 
    Definition (conv. 274)
@@ -206,17 +206,17 @@ Definitions
       .. seealso::
 
          - :term:`Claim (conv. 274)`
-         - :term:`Declared list (conv. 274)`
-         - :term:`Defining category (conv. 274)`
-         - :term:`Definition by reference (conv. 274)`
-         - :term:`Distinguishing feature (conv. 274)`
+         - :term:`Declared List (conv. 274)`
+         - :term:`Defining Category (conv. 274)`
+         - :term:`Definition By Reference (conv. 274)`
+         - :term:`Distinguishing Feature (conv. 274)`
          - :term:`Elaboration (conv. 274)`
-         - :term:`Partial definition (conv. 274)`
-         - :term:`Provided term (conv. 274)`
+         - :term:`Partial Definition (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
          - :term:`Text (conv. 274)`
 
 
-   Definition by reference (conv. 274)
+   Definition By Reference (conv. 274)
 
       ~ is a definition that sends the reader to a
       definition elsewhere, either explicitly, pointing to a
@@ -228,15 +228,15 @@ Definitions
 
       .. seealso::
 
-         - :term:`Broader substitute (conv. 274)`
-         - :term:`Dangling reference (conv. 274)`
+         - :term:`Broader Substitute (conv. 274)`
+         - :term:`Dangling Reference (conv. 274)`
          - :term:`Definition (conv. 274)`
-         - :term:`Promised and alien reference (conv. 274)`
-         - :term:`Promised and vague reference (conv. 274)`
+         - :term:`Promised And Alien Reference (conv. 274)`
+         - :term:`Promised And Vague Reference (conv. 274)`
          - :term:`Reference (conv. 274)`
 
 
-   Derived term (conv. 274)
+   Derived Term (conv. 274)
 
       ~ is an expected term that enters the verified term
       catalog as a part of another term without being
@@ -245,11 +245,11 @@ Definitions
 
       .. seealso::
 
-         - :term:`Broader substitute (conv. 274)`
-         - :term:`Verified term catalog (conv. 274)`
+         - :term:`Broader Substitute (conv. 274)`
+         - :term:`Verified Term Catalog (conv. 274)`
 
 
-   Distinguishing feature (conv. 274)
+   Distinguishing Feature (conv. 274)
 
       ~ is the part of a definition that separates the term
       being defined from the other terms of its defining
@@ -259,7 +259,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Defining category (conv. 274)`
+         - :term:`Defining Category (conv. 274)`
          - :term:`Definition (conv. 274)`
 
 
@@ -274,11 +274,11 @@ Definitions
          - :term:`Argument (conv. 274)`
          - :term:`Claim (conv. 274)`
          - :term:`Definition (conv. 274)`
-         - :term:`Enumeration of features (conv. 274)`
+         - :term:`Enumeration Of Features (conv. 274)`
          - :term:`Statement (conv. 274)`
 
 
-   Enumeration of features (conv. 274)
+   Enumeration Of Features (conv. 274)
 
       ~ is an elaboration that supports its claim by listing
       features of what the claim is about. The strength of
@@ -292,12 +292,12 @@ Definitions
       .. seealso::
 
          - :term:`Argument (conv. 274)`
-         - :term:`Author's privilege (conv. 274)`
+         - :term:`Author's Privilege (conv. 274)`
          - :term:`Elaboration (conv. 274)`
-         - :term:`Unqualified list (conv. 274)`
+         - :term:`Unqualified List (conv. 274)`
 
 
-   Expected term (conv. 274)
+   Expected Term (conv. 274)
 
       ~ is a term the text uses without explanation because
       the reader is *expected* to know it.
@@ -305,11 +305,11 @@ Definitions
       .. seealso::
 
          - :term:`Balancing (conv. 274)`
-         - :term:`Insider term (conv. 274)`
-         - :term:`Misused expected term (conv. 274)`
-         - :term:`Provided term (conv. 274)`
+         - :term:`Insider Term (conv. 274)`
+         - :term:`Misused Expected Term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
          - :term:`Term (conv. 274)`
-         - :term:`Term association (conv. 274)`
+         - :term:`Term Association (conv. 274)`
 
 
    Hedge (conv. 274)
@@ -326,7 +326,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Partial definition (conv. 274)`
+         - :term:`Partial Definition (conv. 274)`
          - :term:`Relation (conv. 274)`
 
 
@@ -339,49 +339,49 @@ Definitions
 
       .. seealso::
 
-         - :term:`Declared list (conv. 274)`
+         - :term:`Declared List (conv. 274)`
          - :term:`Definition (conv. 274)`
-         - :term:`Unqualified list (conv. 274)`
+         - :term:`Unqualified List (conv. 274)`
 
 
 
-   Incidental term (conv. 274)
+   Incidental Term (conv. 274)
 
       ~ is a provided term the text could do without:
       removing it loses nothing, however often it is used.
 
       .. seealso::
 
-         - :term:`Provided term (conv. 274)`
-         - :term:`Redundant term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
+         - :term:`Redundant Term (conv. 274)`
          - :term:`Term (conv. 274)`
 
 
-   Inflated category (conv. 274)
+   Inflated Category (conv. 274)
 
       ~ is an oversized defining category, such as "paradigm" for a model.
 
       .. seealso::
 
-         - :term:`Defining category (conv. 274)`
+         - :term:`Defining Category (conv. 274)`
 
 
-   Insider term (conv. 274)
+   Insider Term (conv. 274)
 
       ~ is a pseudo-term whose definition is settled by the
       shared context of the author's group.
 
       .. seealso::
 
-         - :term:`Expected term (conv. 274)`
-         - :term:`Provided term (conv. 274)`
-         - :term:`Pseudo-term (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
+         - :term:`Pseudo-Term (conv. 274)`
          - :term:`Term (conv. 274)`
-         - :term:`Unqualified list (conv. 274)`
+         - :term:`Unqualified List (conv. 274)`
 
 
 
-   Misused expected term (conv. 274)
+   Misused Expected Term (conv. 274)
 
       ~ is an expected term used in a meaning that
       contradicts the meaning the reader already knows, such
@@ -392,23 +392,23 @@ Definitions
 
       .. seealso::
 
-         - :term:`Author's privilege (conv. 274)`
-         - :term:`Expected term (conv. 274)`
-         - :term:`Term variant (conv. 274)`
+         - :term:`Author's Privilege (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
+         - :term:`Term Variant (conv. 274)`
 
 
-   Narrower term (conv. 274)
+   Narrower Term (conv. 274)
 
       ~ is a term whose meaning is fully included in the
       meaning of its broader term.
 
       .. seealso::
 
-         - :term:`Broader substitute (conv. 274)`
-         - :term:`Broader term (conv. 274)`
+         - :term:`Broader Substitute (conv. 274)`
+         - :term:`Broader Term (conv. 274)`
 
 
-   Partial definition (conv. 274)
+   Partial Definition (conv. 274)
 
       ~ is a definition that states the common or essential
       features of a term and includes a hedge that
@@ -420,12 +420,12 @@ Definitions
 
       .. seealso::
 
-         - :term:`Author's privilege (conv. 274)`
+         - :term:`Author's Privilege (conv. 274)`
          - :term:`Definition (conv. 274)`
          - :term:`Hedge (conv. 274)`
 
 
-   Promised and alien reference (conv. 274)
+   Promised And Alien Reference (conv. 274)
 
       ~ is a definition by reference whose target is a
       definition built on terms the reader does not have at
@@ -433,23 +433,23 @@ Definitions
 
       .. seealso::
 
-         - :term:`Definition by reference (conv. 274)`
-         - :term:`Promised and vague reference (conv. 274)`
+         - :term:`Definition By Reference (conv. 274)`
+         - :term:`Promised And Vague Reference (conv. 274)`
 
 
-   Promised and vague reference (conv. 274)
+   Promised And Vague Reference (conv. 274)
 
       ~ is a definition by reference whose target is not a
       definition in any of its forms, or does not exist.
 
       .. seealso::
 
-         - :term:`Definition by reference (conv. 274)`
-         - :term:`Promised and alien reference (conv. 274)`
+         - :term:`Definition By Reference (conv. 274)`
+         - :term:`Promised And Alien Reference (conv. 274)`
 
 
 
-   Provided term (conv. 274)
+   Provided Term (conv. 274)
 
       ~ is a term the author defines in the text via the
       recognized definition forms.
@@ -462,12 +462,12 @@ Definitions
 
          - :term:`Claim (conv. 274)`
          - :term:`Definition (conv. 274)`
-         - :term:`Expected term (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
          - :term:`Term (conv. 274)`
-         - :term:`Term association (conv. 274)`
+         - :term:`Term Association (conv. 274)`
 
 
-   Redundant term (conv. 274)
+   Redundant Term (conv. 274)
 
       ~ is a term introduced but not used as introduced,
       such as an abbreviation that does not replace the full
@@ -475,8 +475,8 @@ Definitions
 
       .. seealso::
 
-         - :term:`Incidental term (conv. 274)`
-         - :term:`Term variant (conv. 274)`
+         - :term:`Incidental Term (conv. 274)`
+         - :term:`Term Variant (conv. 274)`
 
 
    Relation (conv. 274)
@@ -494,7 +494,7 @@ Definitions
 
          - :term:`Hedge (conv. 274)`
          - :term:`Statement (conv. 274)`
-         - :term:`Verified term catalog (conv. 274)`
+         - :term:`Verified Term Catalog (conv. 274)`
 
 
    Statement (conv. 274)
@@ -506,8 +506,8 @@ Definitions
       .. seealso::
 
          - :term:`Claim (conv. 274)`
-         - :term:`Unabridged term register (conv. 274)`
-         - :term:`Unverified term (conv. 274)`
+         - :term:`Unabridged Term Register (conv. 274)`
+         - :term:`Unverified Term (conv. 274)`
 
 
 
@@ -530,25 +530,25 @@ Definitions
 
          - :term:`Claim (conv. 274)`
          - :term:`Definition (conv. 274)`
-         - :term:`Expected term (conv. 274)`
-         - :term:`Insider term (conv. 274)`
-         - :term:`Provided term (conv. 274)`
-         - :term:`Verified term catalog (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
+         - :term:`Insider Term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
+         - :term:`Verified Term Catalog (conv. 274)`
 
 
-   Term association (conv. 274)
+   Term Association (conv. 274)
 
       ~ is the label a term receives in the verified term
       catalog: expected term or provided term.
 
       .. seealso::
 
-         - :term:`Expected term (conv. 274)`
-         - :term:`Provided term (conv. 274)`
-         - :term:`Verified term catalog (conv. 274)`
+         - :term:`Expected Term (conv. 274)`
+         - :term:`Provided Term (conv. 274)`
+         - :term:`Verified Term Catalog (conv. 274)`
 
 
-   Unabridged term register (conv. 274)
+   Unabridged Term Register (conv. 274)
 
       ~ is the record of everything retrieved from a text
       as a possible term: unverified terms, terms, and
@@ -556,24 +556,24 @@ Definitions
 
       .. seealso::
 
-         - :term:`Pseudo-term (conv. 274)`
-         - :term:`Unverified term (conv. 274)`
-         - :term:`Verified term catalog (conv. 274)`
+         - :term:`Pseudo-Term (conv. 274)`
+         - :term:`Unverified Term (conv. 274)`
+         - :term:`Verified Term Catalog (conv. 274)`
 
-   Verified term catalog (conv. 274)
+   Verified Term Catalog (conv. 274)
 
       ~ is the record of the terms that have passed
       verification, each with its term association.
 
       .. seealso::
 
-         - :term:`Derived term (conv. 274)`
+         - :term:`Derived Term (conv. 274)`
          - :term:`Statement (conv. 274)`
-         - :term:`Term association (conv. 274)`
-         - :term:`Unabridged term register (conv. 274)`
+         - :term:`Term Association (conv. 274)`
+         - :term:`Unabridged Term Register (conv. 274)`
 
 
-   Term variant (conv. 274)
+   Term Variant (conv. 274)
 
       ~ is a different wording used for an existing term
       that shares its defining category.
@@ -583,12 +583,12 @@ Definitions
 
       .. seealso::
 
-         - :term:`Broader substitute (conv. 274)`
-         - :term:`Misused expected term (conv. 274)`
-         - :term:`Redundant term (conv. 274)`
+         - :term:`Broader Substitute (conv. 274)`
+         - :term:`Misused Expected Term (conv. 274)`
+         - :term:`Redundant Term (conv. 274)`
 
 
-   Unqualified list (conv. 274)
+   Unqualified List (conv. 274)
 
       ~ is a sequence that includes expected terms, provided terms, or
       both, that has no expected term introducing it. The
@@ -603,9 +603,9 @@ Definitions
 
       .. seealso::
 
-         - :term:`Declared list (conv. 274)`
+         - :term:`Declared List (conv. 274)`
          - :term:`Illustration (conv. 274)`
-         - :term:`Insider term (conv. 274)`
+         - :term:`Insider Term (conv. 274)`
 
 
 

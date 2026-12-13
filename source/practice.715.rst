@@ -42,7 +42,7 @@ Definitions
       thing the solution makes possible through a situation,
       an action and a relief.
 
-   Case statement [pr. 715]
+   Case Statement [pr. 715]
       ~ is the statement of a case study that consists of an
       optional prerequisite and one or more questions.
 
@@ -111,7 +111,7 @@ Definitions
       the requirements the term must satisfy, each beginning
       with "must", "must not" or "may".
 
-   Opportunity statement [pr. 715]
+   Opportunity Statement [pr. 715]
       ~ is a proposition statement that asks whether a
       capability is possible, as a question that the
       solution must answer, and then gives the solution in
@@ -138,12 +138,12 @@ Definitions
       needs before the questions of a case statement make
       sense.
 
-   Problem statement [pr. 715]
+   Problem Statement [pr. 715]
       ~ is a proposition statement that names a desired
       outcome, the obstacle that prevents it, and the
       solution in general form.
 
-   Proposition statement [pr. 715]
+   Proposition Statement [pr. 715]
       ~ is the statement of a proposition that frames its
       solution: either a problem statement or an opportunity
       statement.
@@ -175,7 +175,7 @@ Definitions
    Restriction [pr. 715]
       ~ is an assumption that states what must not be done.
 
-   See also [pr. 715]
+   See Also [pr. 715]
       ~ is the facet, written as a ``seealso`` block, that
       points to the entries of the other terms mentioned in
       the definition.
@@ -189,12 +189,12 @@ Definitions
       action", that names the term the step acts on and the
       action the method performs on it.
 
-   Step reference [pr. 715]
+   Step Reference [pr. 715]
       ~ is a name that a step gives its result, written as
       "-- as {name}" at the end of the step, so that a later
       step can use the result as {name}.
 
-   Term lattice [pr. 715]
+   Term Lattice [pr. 715]
       ~ is an implementation of an order that prescribes the
       sections of each of its document types and the semantic
       load of each section.
