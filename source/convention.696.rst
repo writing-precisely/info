@@ -961,13 +961,14 @@ Methods
 
    Attribute Catalog: Initialize [conv. 696]
 
-      |trust|
-
-         - data library: initialize
-
       |do|
 
+         - data library: check that it has been initialized
          - attribute catalog: create in the data library
+
+      .. seealso::
+
+         - :term:`Data Library: Initialize [conv. 696]`
 
 
    Attribute Catalog: Set Up [conv. 696]

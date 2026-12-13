@@ -11,5 +11,4 @@
 .. ------------------------------------------- Method guards
 .. 
 .. |do|     replace:: **DO**:
-.. |trust|  replace:: **TRUST**:
 .. |impel|  replace:: **IMPEL**:
