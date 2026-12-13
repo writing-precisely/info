@@ -8,7 +8,7 @@ Conventions
 
 A convention complies with one or more propositions. A compliant convention:
 
-- must serve every Context item of the proposition with at least one method;
+- must serve every Capabilities item of the proposition with at least one method;
 - must not contradict any Assumption of the proposition in its definitions or methods;
 - may provide definitions and methods beyond what the proposition
   requires. This additional value is what distinguishes conventions
@@ -21,6 +21,9 @@ A convention's definitions and methods together form the conceptual design.
 
 .. toctree::
    :maxdepth: 1
-   :glob:
 
-   convention.*
+   convention.433
+   convention.274
+   convention.696
+   convention.325
+   convention.162

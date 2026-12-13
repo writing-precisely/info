@@ -1,7 +1,7 @@
 .. _writing-precisely.practice.804:
 
 ------------------------------------------------------------
-Writing Spellings
+Keel Symbolic Notation
 ------------------------------------------------------------
 
 .. highlights:: Purpose
