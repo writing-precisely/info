@@ -63,6 +63,7 @@ On This Site
    index.perspective
    index.proposition
    index.convention
+   index.practice
 
 .. 
    index.protocol

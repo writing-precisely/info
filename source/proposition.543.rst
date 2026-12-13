@@ -10,9 +10,18 @@ Storage for Exploration Data
    findings of reasonable complexity, whose structure
    evolves while the subject is being explored, so that the
    storage demands no attention of its own from the person
-   who explores.
+   who explores. The solution is a storage convention that
+   leaves its concrete choices open, and practices that
+   conform to it: a conforming practice gives a concrete
+   shape to every term that the convention leaves open. It
+   may redefine a term of the convention only if the
+   redefined term still includes every term that the term
+   of the convention includes, and it may introduce a term
+   of its own only if it defines that term through terms of
+   the convention, the practice or this proposition, and
+   through no other terms.
 
-Context
+Capabilities
 ============================================================
 
 1. While exploring a subject, I can record findings without
@@ -23,6 +32,10 @@ Context
 3. While analyzing information, I can read and edit data
    directly with a text editor without having to use
    interfaces or tools that decide what I may and may not do.
+4. While shaping a storage for a particular kind of
+   exploration, I can make concrete choices of my own and
+   add terms of my own, without having to step outside the
+   terms that the storage convention already defines.
 
 
 Assumptions
@@ -34,6 +47,7 @@ Assumptions
    evolves as the exploration progresses.
 3. The whole setup must be local, so that it depends on no
    network service.
+
 
 |h.ref|
 ============================================================

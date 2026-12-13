@@ -1,0 +1,15 @@
+
+..
+.. -------------------------------------- Definition guards
+..
+.. |contributes| replace:: **CONTRIBUTES**:
+.. |includes|    replace:: **INCLUDES**:
+.. |is|          replace:: **IS**:
+.. |obeys|       replace:: **OBEYS**:
+
+..                                             
+.. ------------------------------------------- Method guards
+.. 
+.. |do|     replace:: **DO**:
+.. |trust|  replace:: **TRUST**:
+.. |impel|  replace:: **IMPEL**:
