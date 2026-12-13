@@ -47,10 +47,25 @@ Featured Perspectives
 What's New
 ============================================================
 
-.. rubric:: Perspectives
+.. rubric:: Propositions
 
-- :ref:`writing-precisely.perspective.528`
-- :ref:`writing-precisely.perspective.394`
+- :ref:`writing-precisely.proposition.169`
+- :ref:`writing-precisely.proposition.543`
+- :ref:`writing-precisely.proposition.313`
+
+.. rubric:: Conventions
+
+- :ref:`writing-precisely.convention.433`
+- :ref:`writing-precisely.convention.696`
+- :ref:`writing-precisely.convention.325`
+- :ref:`writing-precisely.convention.162`
+
+.. rubric:: Practices
+
+- :ref:`writing-precisely.practice.715`
+- :ref:`writing-precisely.practice.681`
+- :ref:`writing-precisely.practice.277`
+- :ref:`writing-precisely.practice.804`
 
 
 
@@ -65,9 +80,7 @@ On This Site
    index.convention
    index.practice
 
-.. 
-
-   index.case
+.. index.case
 
 
 .. include:: ./variables/names.txt
