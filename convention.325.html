@@ -1,0 +1,1549 @@
+<!DOCTYPE html>
+<html lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta property="og:title" content="Simple Data Storage Model" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="convention.325.html" />
+<meta property="og:site_name" content="Writing Precisely" />
+<meta property="og:description" content="Purpose This convention defines the simplest possible model for writing, storing and transmitting data. Expressiveness is sacrificed on purpose: the vocabulary is small enough that information gets..." />
+<meta property="og:image:width" content="1146" />
+<meta property="og:image:height" content="600" />
+<meta property="og:image" content="_images/social_previews/summary_convention.325_9d8e6fea.png" />
+<meta property="og:image:alt" content="Purpose This convention defines the simplest possible model for writing, storing and transmitting data. Expressiveness is sacrificed on purpose: the vocabulary is small enough that information gets..." />
+<meta name="description" content="Purpose This convention defines the simplest possible model for writing, storing and transmitting data. Expressiveness is sacrificed on purpose: the vocabulary is small enough that information gets..." />
+<meta name="twitter:card" content="summary_large_image" />
+<title>Simple Data Storage Model - Writing • Precisely</title><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Symbolic Notation for Records" href="convention.162.html"><link rel="prev" title="Local Information Storage Model" href="convention.696.html"><script data-cfasync="false">(function(){
+    const m = localStorage.getItem("breeze-mode") || "auto";
+    const d = document.documentElement.dataset;
+    d.mode = m;
+    d.theme = m === "auto"
+      ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+      : m;
+  })();
+  </script><link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" /><link rel="stylesheet" type="text/css" href="_static/styles/breeze.css?v=7c62c100" /><script defer="defer" src="_static/scripts/breeze.js?v=dac9f8c6"></script></head>
+<body>
+  
+  
+  <div class="bz-skip-to-content"><a href="#bz-main-content">Skip to main content</a></div><header class="bz-header-main">
+  <div class="bz-header-start"><a class="bz-header-brand" href="index.html">
+  
+  
+  <span>Writing • Precisely</span>
+</a>
+  </div>
+  <div class="bz-header-end"><div id="docsearch" class="bz-search-button">
+  <a
+    href="search.html#q"
+    aria-label="Search the docs"
+    data-tooltip="Search the docs"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 -1 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+      />
+    </svg>
+    <span>Search</span>
+    <kbd>Ctrl+K</kbd>
+  </a>
+</div><div class="bz-theme-switcher">
+  <button aria-label="Switch theme" data-tooltip="Switch theme">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-light" fill="currentColor">
+      <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0ZM3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8Zm13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8Zm-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13Zm3.536-1.464a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-dark" fill="currentColor">
+      <path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z"></path>
+    </svg>
+  </button>
+</div>
+  </div>
+</header><nav class="bz-header-tabs" aria-label="Primary Navigation"><label
+  class="bz-sidebar-primary-toggle"
+  for="bz-sidebar-primary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle site navigation"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75h16.5M3.75 12H12m-8.25 5.25h12.5"
+    />
+  </svg>
+</label><ul><li class="toctree-l1"><a class="reference internal" href="index.perspective.html">Perspectives</a></li><li class="toctree-l1"><a class="reference internal" href="index.proposition.html">Propositions</a></li><li class="toctree-l1 current"><a class="reference internal" href="index.convention.html">Conventions</a></li><li class="toctree-l1"><a class="reference internal" href="index.practice.html">Practices</a></li></ul><div class="bz-dropdown">
+    <button aria-haspopup="true" aria-expanded="false">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+        >
+          <circle cx="12" cy="12" r="1" />
+          <circle cx="19" cy="12" r="1" />
+          <circle cx="5" cy="12" r="1" />
+        </g>
+      </svg>
+    </button>
+    <ul role="menu" aria-hidden="true"></ul>
+  </div>
+</nav><hr class="bz-header-hr">
+  <div class="bz-content"><aside class="bz-sidebar-primary" data-drawer="bz-sidebar-primary">
+  
+  
+    <nav class="bz-sidebar-nav" aria-label="Section Navigation"><ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="convention.433.html">Document Types of a Closed Term System</a></li>
+<li class="toctree-l1"><a class="reference internal" href="convention.274.html">Expected and Provided Terms</a></li>
+<li class="toctree-l1"><a class="reference internal" href="convention.696.html">Local Information Storage Model</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Simple Data Storage Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="convention.162.html">Symbolic Notation for Records</a></li>
+</ul>
+</nav>
+  
+
+</aside><main id="bz-main-content"><header class="bz-article-header">
+  
+  
+    <nav class="bz-breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li class="bz-breadcrumbs-home">
+      <a href="index.html" aria-label="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8.543 2.232a.75.75 0 0 0-1.085 0l-5.25 5.5A.75.75 0 0 0 2.75 9H4v4a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1a1 1 0 1 1 2 0v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1V9h1.25a.75.75 0 0 0 .543-1.268l-5.25-5.5Z" />
+        </svg>
+      </a>
+    </li><li class="bz-breadcrumbs-parent">
+      <a href="index.convention.html">Conventions</a>
+    </li><li class="bz-breadcrumbs-current">
+      <span>Simple Data Storage Model</span>
+    </li>
+  </ol>
+</nav>
+  
+<label
+  class="bz-sidebar-secondary-toggle"
+  for="bz-sidebar-secondary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle table of contents"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75H20.25 M11.25 12H20.25 M7.75 17.25H20.25"
+    />
+  </svg>
+</label></header><article class="bz-article-main" role="main"><div class="bz-page-actions" role="group" aria-label="Page actions">
+  <button data-copy-source="_sources/convention.325.rst.txt">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+    <span>Copy page</span>
+  </button>
+  <div class="bz-dropdown">
+    <button
+      aria-label="More actions"
+      aria-haspopup="true"
+      aria-expanded="false"
+    ></button>
+    <ul role="menu" aria-hidden="true">
+      <li>
+        <a href="#" role="menuitem" data-copy-source="_sources/convention.325.rst.txt">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+          <span>Copy page</span>
+        </a>
+      </li>
+      <li>
+        <a href="_sources/convention.325.rst.txt" role="menuitem" class="bz-page-actions-external" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3a2 2 0 0 1 2-2h9.982a2 2 0 0 1 1.414.586l4.018 4.018A2 2 0 0 1 21 7.018V21a2 2 0 0 1-2 2H4.75a.75.75 0 0 1 0-1.5H19a.5.5 0 0 0 .5-.5V8.5h-4a2 2 0 0 1-2-2v-4H5a.5.5 0 0 0-.5.5v6.25a.75.75 0 0 1-1.5 0Zm12-.5v4a.5.5 0 0 0 .5.5h4a.5.5 0 0 0-.146-.336l-4.018-4.018A.5.5 0 0 0 15 2.5Z"></path><path d="M4.53 12.24a.75.75 0 0 1-.039 1.06l-2.639 2.45 2.64 2.45a.75.75 0 1 1-1.022 1.1l-3.23-3a.75.75 0 0 1 0-1.1l3.23-3a.75.75 0 0 1 1.06.04Zm3.979 1.06a.75.75 0 1 1 1.02-1.1l3.231 3a.75.75 0 0 1 0 1.1l-3.23 3a.75.75 0 1 1-1.021-1.1l2.639-2.45-2.64-2.45Z"></path></svg>
+          <span>View source</span>
+        </a>
+      </li></ul>
+  </div>
+</div><section id="simple-data-storage-model">
+<span id="writing-precisely-convention-325"></span><h1>Simple Data Storage Model<a class="headerlink" href="#simple-data-storage-model" title="Link to this heading">#</a></h1>
+<blockquote class="highlights">
+<div><p>Purpose</p>
+<p>This convention defines the simplest possible model for
+writing, storing and transmitting data. Expressiveness is
+sacrificed on purpose: the vocabulary is small enough that
+information gets its structure naturally. Data that does
+not fit is a sign that the data (and probably the code)
+needs refactoring, not that the model needs to grow.</p>
+<p>The model builds every capability from two separators by
+exhausting the combinations of a name, a value and the
+separators, and never by adding syntax. Simplicity does
+not remove complexity: it moves it into the parser.</p>
+</div></blockquote>
+<section id="definitions">
+<h2>Definitions<a class="headerlink" href="#definitions" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Association-conv.-325">Association [conv. 325]<a class="headerlink" href="#term-Association-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: a name, the secondary
+separator, a value and the primary separator inside
+an open sequence (<code class="docutils literal notranslate"><span class="pre">NTV$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: sequence: by giving one of its members
+a name</p>
+<p><strong>OBEYS</strong>: must be defined at layer 2</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>An ~ turns a list into a structure: once a sequence
+holds a named member, it is no longer a list.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Layer-2-conv.-325"><span class="xref std std-term">Layer 2 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Member-conv.-325"><span class="xref std std-term">Member [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Pair-conv.-325"><span class="xref std std-term">Pair [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Construct-conv.-325"><span class="xref std std-term">Record Construct [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Catalog-conv.-325">Catalog [conv. 325]<a class="headerlink" href="#term-Catalog-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the table of every possible record construct with
+its construct status at each layer</p>
+<p><strong>CONTRIBUTES</strong>: implementation: by giving the overview
+of its capabilities</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>record constructs</p></li>
+<li><p>construct statuses</p></li>
+<li><p>layers</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be carried in full by this convention and by
+every implementation</p></li>
+<li><p>must list every record construct, including those
+that no layer defines</p></li>
+</ul>
+</div></blockquote>
+<p>The ~ of this convention:</p>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 30.0%" />
+<col style="width: 14.0%" />
+<col style="width: 20.0%" />
+<col style="width: 18.0%" />
+<col style="width: 18.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Record construct</p></th>
+<th class="head"><p>Spelling</p></th>
+<th class="head"><p>Parser state</p></th>
+<th class="head"><p>Layer 1</p></th>
+<th class="head"><p>Layer 2</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>pair</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NTV$</span></code></p></td>
+<td><p>outside a sequence</p></td>
+<td><p>defined</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-odd"><td><p>sequence start</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NT$</span></code></p></td>
+<td><p>outside a sequence</p></td>
+<td><p>defined</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-even"><td><p>start with first item</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NTTV$</span></code></p></td>
+<td><p>outside a sequence</p></td>
+<td><p>unsupported</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-odd"><td><p>item</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">TV$</span></code></p></td>
+<td><p>inside a sequence</p></td>
+<td><p>defined</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-even"><td><p>association</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NTV$</span></code></p></td>
+<td><p>inside a sequence</p></td>
+<td><p>unsupported</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-odd"><td><p>sequence end</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">T$</span></code></p></td>
+<td><p>inside a sequence</p></td>
+<td><p>defined</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-even"><td><p>close all</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">$$</span></code></p></td>
+<td><p>any</p></td>
+<td><p>defined</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-odd"><td><p>nested sequence start</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NT$</span></code></p></td>
+<td><p>inside a sequence</p></td>
+<td><p>unsupported</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-even"><td><p>nested start with first item</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NTTV$</span></code></p></td>
+<td><p>inside a sequence</p></td>
+<td><p>unsupported</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-odd"><td><p>comment</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">TV$</span></code></p></td>
+<td><p>outside a sequence</p></td>
+<td><p>unsupported</p></td>
+<td><p>defined</p></td>
+</tr>
+<tr class="row-even"><td><p>end outside a sequence</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">T$</span></code></p></td>
+<td><p>outside a sequence</p></td>
+<td><p>impossible</p></td>
+<td><p>impossible</p></td>
+</tr>
+<tr class="row-odd"><td><p>record without a secondary separator</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">N$</span></code></p></td>
+<td><p>any</p></td>
+<td><p>impossible</p></td>
+<td><p>impossible</p></td>
+</tr>
+<tr class="row-even"><td><p>anonymous start with first item</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">TTV$</span></code></p></td>
+<td><p>any</p></td>
+<td><p>undefined</p></td>
+<td><p>undefined</p></td>
+</tr>
+<tr class="row-odd"><td><p>start with first item whose value begins with the secondary separator</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NTTTV$</span></code></p></td>
+<td><p>any</p></td>
+<td><p>undefined</p></td>
+<td><p>undefined</p></td>
+</tr>
+<tr class="row-even"><td><p>start with first item without a value, which reads as an empty sequence</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NTT$</span></code></p></td>
+<td><p>any</p></td>
+<td><p>excluded</p></td>
+<td><p>excluded</p></td>
+</tr>
+<tr class="row-odd"><td><p>empty sequence</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">NT$</span> <span class="pre">T$</span></code></p></td>
+<td><p>any</p></td>
+<td><p>excluded</p></td>
+<td><p>excluded</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Spellings use the notation of
+<a class="reference internal" href="convention.162.html#writing-precisely-convention-162"><span class="std std-ref">Symbolic Notation for Records</span></a>. A
+secondary separator after the dividing separator
+belongs to the value, unless it immediately follows
+the dividing separator: that spelling starts a
+sequence with its first item, so a value never
+begins with the secondary separator.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A record construct belongs to the layer whose value
+it serves: layer 1 holds named values and lists,
+layer 2 holds structure. At layer 1 a sequence holds
+items only, so it is always a list.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Construct-conv.-325"><span class="xref std std-term">Record Construct [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Close-All-conv.-325">Close All [conv. 325]<a class="headerlink" href="#term-Close-All-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: a run of primary separators
+(<code class="docutils literal notranslate"><span class="pre">$$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>parser state: by closing every open sequence</p></li>
+<li><p>data: by providing a resynchronisation point</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be defined at layer 1</p></li>
+<li><p>must have no effect when no sequence is open</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-State-conv.-325"><span class="xref std std-term">Parser State [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Primary-Separator-conv.-325"><span class="xref std std-term">Primary Separator [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Comment-conv.-325">Comment [conv. 325]<a class="headerlink" href="#term-Comment-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: the secondary separator, a
+value and the primary separator outside a sequence
+(<code class="docutils literal notranslate"><span class="pre">TV$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: data: by explaining it to the reader,
+without adding a value to any name or sequence</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be defined at layer 2</p></li>
+<li><p>must be kept by every mode, as every record is</p></li>
+<li><p>must be passed over when values are read</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A ~ is an item with no sequence to belong to: its
+value belongs to the text, not to the data. Inside
+a sequence the same record is an item, so a ~ can
+stand only where no sequence is open. A parser that
+tracks sequence starts and sequence ends tells a ~
+from an item by the same rule by which it tells a
+pair from an association.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Item-conv.-325"><span class="xref std std-term">Item [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-2-conv.-325"><span class="xref std std-term">Layer 2 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Mode-conv.-325"><span class="xref std std-term">Mode [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Construct-conv.-325"><span class="xref std std-term">Record Construct [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Construct-Status-conv.-325">Construct Status [conv. 325]<a class="headerlink" href="#term-Construct-Status-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: one of the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>defined</p></li>
+<li><p>unsupported</p></li>
+<li><p>undefined</p></li>
+<li><p>impossible</p></li>
+<li><p>excluded</p></li>
+</ul>
+</div></blockquote>
+<p><strong>CONTRIBUTES</strong>: catalog: by stating, for each record
+construct, whether a layer gives it a meaning, and
+whether any meaning can be extracted from it</p>
+<p><strong>OBEYS</strong>: must be exactly one for each record construct
+at each layer</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Defined-conv.-325"><span class="xref std std-term">Construct Status: Defined [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Excluded-conv.-325"><span class="xref std std-term">Construct Status: Excluded [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Impossible-conv.-325"><span class="xref std std-term">Construct Status: Impossible [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Undefined-conv.-325"><span class="xref std std-term">Construct Status: Undefined [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Unsupported-conv.-325"><span class="xref std std-term">Construct Status: Unsupported [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Construct-Status-Defined-conv.-325">Construct Status: Defined [conv. 325]<a class="headerlink" href="#term-Construct-Status-Defined-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a construct status</p>
+<p><strong>CONTRIBUTES</strong>: record construct: by stating that it
+has a meaning at the given layer</p>
+<p><strong>OBEYS</strong>: must not be changed in meaning by an
+implementation</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Construct-Status-Excluded-conv.-325">Construct Status: Excluded [conv. 325]<a class="headerlink" href="#term-Construct-Status-Excluded-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a construct status</p>
+<p><strong>CONTRIBUTES</strong>: catalog: by marking a record construct
+whose only meaning would be missing data</p>
+<p><strong>OBEYS</strong>: must not be defined by any implementation</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The model has no way to represent missing data. This
+is not a choice but a consequence of how the model
+extracts meaning: the absence of a name or a value
+already has a role in the structure, so no
+combination is left to mean that data is unknown. A
+record without a name or a value is not a pair. A
+sequence that holds no member, such as the empty
+sequence, would carry only missing data, so it is ~.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The model also leaves out two things that are not
+record constructs:</p>
+<ul class="simple">
+<li><p>data types: everything in data is characters, and
+reading a number from them is a best guess. Typing
+belongs to the contract between the producer and
+the consumer of the data.</p></li>
+<li><p>escaping: not needed, because of the dividing
+separator.</p></li>
+</ul>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Dividing-Separator-conv.-325"><span class="xref std std-term">Dividing Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-conv.-325"><span class="xref std std-term">Sequence [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Construct-Status-Impossible-conv.-325">Construct Status: Impossible [conv. 325]<a class="headerlink" href="#term-Construct-Status-Impossible-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a construct status</p>
+<p><strong>CONTRIBUTES</strong>: catalog: by marking a record construct
+from which the logic of the model extracts no meaning
+at any layer</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must hold at every layer</p></li>
+<li><p>must be handled by every implementation as an
+error or as a skippable record</p></li>
+<li><p>must not be given a role by any implementation</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A record without a secondary separator is ~: with
+nothing to divide it, the record cannot tell a name
+from a value. A sequence end outside a sequence is
+~: there is no sequence for it to close.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Undefined-conv.-325"><span class="xref std std-term">Construct Status: Undefined [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Construct-Status-Undefined-conv.-325">Construct Status: Undefined [conv. 325]<a class="headerlink" href="#term-Construct-Status-Undefined-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a construct status</p>
+<p><strong>CONTRIBUTES</strong>: implementation: by marking a record
+construct from which a meaning can be extracted, but
+which no layer defines yet</p>
+<p><strong>OBEYS</strong>: must be resolved by every implementation as
+one of the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>a distinct role</p></li>
+<li><p>an error</p></li>
+<li><p>a skippable record</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Impossible-conv.-325"><span class="xref std std-term">Construct Status: Impossible [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Undefined-Construct-Resolve-conv.-325"><span class="xref std std-term">Undefined Construct: Resolve [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Construct-Status-Unsupported-conv.-325">Construct Status: Unsupported [conv. 325]<a class="headerlink" href="#term-Construct-Status-Unsupported-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a construct status</p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>catalog of this convention: by showing how the
+record constructs are distributed across layers</p></li>
+<li><p>catalog of an implementation: by marking a record
+construct that its parent defines but the
+implementation does not handle</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must come with a declaration of what the
+implementation does on encountering the record
+construct</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A ~ record construct is defined at a higher layer,
+not at the given one. New versions of this
+convention may change which record constructs are
+~.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Data-conv.-325">Data [conv. 325]<a class="headerlink" href="#term-Data-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an ordered sequence of records</p>
+<p><strong>CONTRIBUTES</strong>: mode: by being what every mode presents</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>records</p></li>
+<li><p>primary separators</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must keep the order of its records: order is
+significant</p></li>
+<li><p>must be read entirely at one layer</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>~ has no root and no end mark: when all records are
+properly constructed, nothing formally completes it.
+Nothing prevents a name from repeating, and nothing
+requires an order of names: ~ is a sequence, not a
+map.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Mode-conv.-325"><span class="xref std std-term">Mode [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Primary-Separator-conv.-325"><span class="xref std std-term">Primary Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-conv.-325"><span class="xref std std-term">Record [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Depth-conv.-325">Depth [conv. 325]<a class="headerlink" href="#term-Depth-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the number of sequences open at the same time</p>
+<p><strong>CONTRIBUTES</strong>: parser state: by telling the parser how
+deep the nesting is</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must not be limited by this convention</p></li>
+<li><p>may be limited by an implementation, which must
+declare the limit</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Practical limits come from maintainability and from
+the parser.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Nested-Sequence-conv.-325"><span class="xref std std-term">Nested Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-State-conv.-325"><span class="xref std std-term">Parser State [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Dividing-Separator-conv.-325">Dividing Separator [conv. 325]<a class="headerlink" href="#term-Dividing-Separator-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the first secondary separator in a record</p>
+<p><strong>CONTRIBUTES</strong>: value: by making every later secondary
+separator an ordinary character of the value, so that
+no escaping is needed</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be read only once per record</p></li>
+<li><p>must make a start with first item of the record
+when a secondary separator immediately follows it</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-Excluded-conv.-325"><span class="xref std std-term">Construct Status: Excluded [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Secondary-Separator-conv.-325"><span class="xref std std-term">Secondary Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Value-conv.-325"><span class="xref std std-term">Value [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Extension-Boundary-conv.-325">Extension Boundary [conv. 325]<a class="headerlink" href="#term-Extension-Boundary-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the set of what an implementation may add to
+this convention</p>
+<p><strong>CONTRIBUTES</strong>: implementation: by limiting what it may
+decide on its own</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>concrete primary and secondary separators</p></li>
+<li><p>resolutions of undefined record constructs</p></li>
+<li><p>a third-level separator</p></li>
+<li><p>modes, and padding within them</p></li>
+<li><p>conventions for names or values</p></li>
+<li><p>a limit of depth</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must not allow an implementation to change
+the meaning of a defined record construct, to define
+an excluded one, or to give a role to an impossible
+one</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Metadata is not a concept of this convention. An
+implementation may offer it through its own
+conventions for names or values, such as a reserved
+name for a metadata sequence.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-Undefined-conv.-325"><span class="xref std std-term">Construct Status: Undefined [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Depth-conv.-325"><span class="xref std std-term">Depth [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Mode-conv.-325"><span class="xref std std-term">Mode [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Third-Level-Separator-conv.-325"><span class="xref std std-term">Third-Level Separator [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Implementation-conv.-325">Implementation [conv. 325]<a class="headerlink" href="#term-Implementation-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a practice that conforms to this convention</p>
+<p><strong>CONTRIBUTES</strong>: convention: by choosing concrete
+separators and resolving what the convention leaves
+open</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>parent</p></li>
+<li><p>catalog</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must inherit the catalog and the construct
+statuses of its parent</p></li>
+<li><p>must choose its primary and secondary separators</p></li>
+<li><p>must resolve every undefined record construct</p></li>
+<li><p>must declare how it handles every record
+construct that it marks unsupported</p></li>
+<li><p>must not change the meaning of a defined record
+construct</p></li>
+<li><p>must not define an excluded record construct</p></li>
+<li><p>must handle every impossible record construct as
+an error or as a skippable record</p></li>
+<li><p>must stay within the extension boundary</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: with respect to its parent:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>may resolve what the parent leaves undefined</p></li>
+<li><p>may support what the parent leaves unsupported</p></li>
+<li><p>may declare a record construct that the parent
+defines as unsupported, with its handling</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-Impossible-conv.-325"><span class="xref std std-term">Construct Status: Impossible [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Extension-Boundary-conv.-325"><span class="xref std std-term">Extension Boundary [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parent-conv.-325"><span class="xref std std-term">Parent [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Practice-conv.-433"><span class="xref std std-term">Practice [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Item-conv.-325">Item [conv. 325]<a class="headerlink" href="#term-Item-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: the secondary separator, a
+value and the primary separator inside an open
+sequence (<code class="docutils literal notranslate"><span class="pre">TV$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: sequence: by adding one value to it</p>
+<p><strong>OBEYS</strong>: must be defined at layer 1</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Member-conv.-325"><span class="xref std std-term">Member [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-conv.-325"><span class="xref std std-term">Sequence [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Layer-1-conv.-325">Layer 1 [conv. 325]<a class="headerlink" href="#term-Layer-1-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the lowest layer</p>
+<p><strong>CONTRIBUTES</strong>: data: by giving it named values and
+lists, with a trivial parser</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>pair</p></li>
+<li><p>sequence start</p></li>
+<li><p>item</p></li>
+<li><p>sequence end</p></li>
+<li><p>close all</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must need no parser state other than whether a
+sequence is open</p></li>
+<li><p>must need, within a record, only the first
+secondary separator</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Close-All-conv.-325"><span class="xref std std-term">Close All [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Item-conv.-325"><span class="xref std std-term">Item [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Pair-conv.-325"><span class="xref std std-term">Pair [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-State-conv.-325"><span class="xref std std-term">Parser State [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-conv.-325"><span class="xref std std-term">Sequence [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Layer-2-conv.-325">Layer 2 [conv. 325]<a class="headerlink" href="#term-Layer-2-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the layer above layer 1</p>
+<p><strong>CONTRIBUTES</strong>: data: by giving it structure, and
+comments that explain it</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>layer 1</p></li>
+<li><p>association</p></li>
+<li><p>start with first item</p></li>
+<li><p>nested sequence</p></li>
+<li><p>comment</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must need no parser state other than the stack of
+open sequences</p></li>
+<li><p>must need, within a record, no more than the
+number of secondary separators in a row</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A sequence may mix associations, items and nested
+sequences: lists and associations need no separate
+structures.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Association-conv.-325"><span class="xref std std-term">Association [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Comment-conv.-325"><span class="xref std std-term">Comment [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Nested-Sequence-conv.-325"><span class="xref std std-term">Nested Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Start-With-First-Item-conv.-325"><span class="xref std std-term">Start With First Item [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Layer-conv.-325">Layer [conv. 325]<a class="headerlink" href="#term-Layer-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a set of record constructs that have the
+construct status defined</p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>catalog: by placing each record construct at the
+level where it is defined</p></li>
+<li><p>implementation: by letting it use the lowest ~
+it needs</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must only add: it must not change the meaning of
+what a lower ~ defines</p></li>
+<li><p>must keep valid, with the same meaning, at every
+higher ~ the data that is valid at it</p></li>
+<li><p>must classify records within the parser boundary</p></li>
+<li><p>must be bounded by the value it brings</p></li>
+<li><p>must need no more parser state than its value
+requires</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Which ~ applies is part of the contract between the
+producer and the consumer of data, not a property
+of the data.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Deferred to layer 3:</p>
+<ul class="simple">
+<li><p>multiline values as a distinct structure: a
+sequence can carry lines of text, but it is not a
+multiline value</p></li>
+<li><p>a record that starts with a third-level separator</p></li>
+<li><p>anonymous sequences</p></li>
+</ul>
+<p>The last two conflict with nesting as layer 2
+defines it.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-conv.-325"><span class="xref std std-term">Data [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-2-conv.-325"><span class="xref std std-term">Layer 2 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-Boundary-conv.-325"><span class="xref std std-term">Parser Boundary [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Member-conv.-325">Member [conv. 325]<a class="headerlink" href="#term-Member-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: one of the following, inside a sequence:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>an association</p></li>
+<li><p>an item</p></li>
+<li><p>a nested sequence</p></li>
+</ul>
+</div></blockquote>
+<p><strong>CONTRIBUTES</strong>: sequence: by being one of its parts</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Association-conv.-325"><span class="xref std std-term">Association [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Item-conv.-325"><span class="xref std std-term">Item [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Nested-Sequence-conv.-325"><span class="xref std std-term">Nested Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-conv.-325"><span class="xref std std-term">Sequence [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Mode-conv.-325">Mode [conv. 325]<a class="headerlink" href="#term-Mode-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a presentation of data, such as reading, writing
+or storage</p>
+<p><strong>CONTRIBUTES</strong>: implementation: by letting the same
+data be read, written and stored in different
+spellings</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must not lose data when converted into another
+~</p></li>
+<li><p>may change the spelling of records, but never the
+records</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Losslessness is about data, not about spelling: two
+spellings of the same records are the same data.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-conv.-325"><span class="xref std std-term">Data [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Extension-Boundary-conv.-325"><span class="xref std std-term">Extension Boundary [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Mode-Convert-conv.-325"><span class="xref std std-term">Mode: Convert [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Name-conv.-325">Name [conv. 325]<a class="headerlink" href="#term-Name-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a sequence of characters</p>
+<p><strong>CONTRIBUTES</strong>: record: by naming its value or the
+sequence it starts</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must not be empty</p></li>
+<li><p>must contain neither the primary nor the
+secondary separator</p></li>
+<li><p>may repeat within data</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Primary-Separator-conv.-325"><span class="xref std std-term">Primary Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-conv.-325"><span class="xref std std-term">Record [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Secondary-Separator-conv.-325"><span class="xref std std-term">Secondary Separator [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Nested-Sequence-conv.-325">Nested Sequence [conv. 325]<a class="headerlink" href="#term-Nested-Sequence-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a sequence started inside an open sequence by a
+sequence start (<code class="docutils literal notranslate"><span class="pre">NT$</span></code>) or by a start with first item
+(<code class="docutils literal notranslate"><span class="pre">NTTV$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: sequence: by being its member</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be defined at layer 2</p></li>
+<li><p>must be closed by the next sequence end, which
+closes the innermost open sequence</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Depth-conv.-325"><span class="xref std std-term">Depth [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-2-conv.-325"><span class="xref std std-term">Layer 2 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Member-conv.-325"><span class="xref std std-term">Member [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-End-conv.-325"><span class="xref std std-term">Sequence End [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Start-With-First-Item-conv.-325"><span class="xref std std-term">Start With First Item [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Open-Sequence-conv.-325">Open Sequence [conv. 325]<a class="headerlink" href="#term-Open-Sequence-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a sequence whose sequence end has not been
+encountered</p>
+<p><strong>CONTRIBUTES</strong>: parser state: by telling the parser
+that records belong to a sequence</p>
+<p><strong>OBEYS</strong>: must keep valid the members received so far:
+the sequence is not finished, but it is not broken</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>In a stream, a lost sequence end leaves a sequence
+open, and only the receiver can detect it. A parser
+that starts at an arbitrary position cannot tell
+whether a sequence is open, so it can classify no
+record before the next close all. Close all is a
+resynchronisation point. Where data loss is
+a real risk or tracking is crucial, limit or avoid
+sequences and let each record carry its own context:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>seq name T     $
+seq id   T 123 $
+123      T item 1 $
+123      T item 2 $
+123      T item 3 $
+(sequence end not received)
+         T item 4 $
+         T item 5 $
+</pre></div>
+</div>
+<p>The last two records carry no <code class="docutils literal notranslate"><span class="pre">123</span></code>, so the
+receiver can tell that they do not belong with the
+three records before them.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Close-All-conv.-325"><span class="xref std std-term">Close All [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-State-conv.-325"><span class="xref std std-term">Parser State [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-conv.-325"><span class="xref std std-term">Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-End-conv.-325"><span class="xref std std-term">Sequence End [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Pair-conv.-325">Pair [conv. 325]<a class="headerlink" href="#term-Pair-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: a name, the secondary
+separator, a value and the primary separator outside
+a sequence (<code class="docutils literal notranslate"><span class="pre">NTV$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: data: by associating a value with a
+name</p>
+<p><strong>OBEYS</strong>: must be defined at layer 1</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Association-conv.-325"><span class="xref std std-term">Association [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Name-conv.-325"><span class="xref std std-term">Name [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Value-conv.-325"><span class="xref std std-term">Value [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Parent-conv.-325">Parent [conv. 325]<a class="headerlink" href="#term-Parent-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: one of the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>this convention</p></li>
+<li><p>another implementation</p></li>
+</ul>
+</div></blockquote>
+<p><strong>CONTRIBUTES</strong>: implementation: by passing it a catalog
+and construct statuses to inherit</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Parser-Boundary-conv.-325">Parser Boundary [conv. 325]<a class="headerlink" href="#term-Parser-Boundary-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the set of questions a parser may ask to classify
+a record</p>
+<p><strong>CONTRIBUTES</strong>: layer: by keeping it a practical tool
+and not a theoretical possibility</p>
+<p><strong>INCLUDES</strong>: within a record:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Is there a name?</p></li>
+<li><p>Is there a value?</p></li>
+<li><p>Where is the first secondary separator? (layer 1)</p></li>
+<li><p>How many secondary separators are there in a row?
+(layer 2)</p></li>
+</ul>
+</div></blockquote>
+<p><strong>INCLUDES</strong>: across records, from the parser state:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>Is a sequence open? (layer 1)</p></li>
+<li><p>How deep is the nesting? (layer 2)</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must be extended only by a layer or an
+implementation that names the new question and
+justifies it</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Depth-conv.-325"><span class="xref std std-term">Depth [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-State-conv.-325"><span class="xref std std-term">Parser State [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-conv.-325"><span class="xref std std-term">Record [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Parser-State-conv.-325">Parser State [conv. 325]<a class="headerlink" href="#term-Parser-State-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: what the records already read leave for
+classifying the next record</p>
+<p><strong>CONTRIBUTES</strong>: record: by letting it be classified as
+soon as it arrives</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>open sequences</p></li>
+<li><p>depth</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must be built only from records already read</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Depth-conv.-325"><span class="xref std std-term">Depth [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-Boundary-conv.-325"><span class="xref std std-term">Parser Boundary [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Primary-Separator-conv.-325">Primary Separator [conv. 325]<a class="headerlink" href="#term-Primary-Separator-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a sequence of one or more characters</p>
+<p><strong>CONTRIBUTES</strong>: data: by marking where one record ends
+and the next begins</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must differ from the secondary separator</p></li>
+<li><p>must neither contain the secondary separator nor
+be contained in it</p></li>
+<li><p>must be chosen by an implementation</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-conv.-325"><span class="xref std std-term">Data [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-conv.-325"><span class="xref std std-term">Record [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Secondary-Separator-conv.-325"><span class="xref std std-term">Secondary Separator [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Record-conv.-325">Record [conv. 325]<a class="headerlink" href="#term-Record-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the content between two primary separators</p>
+<p><strong>CONTRIBUTES</strong>: data: by being its unit</p>
+<p><strong>INCLUDES</strong>: primary separator</p>
+<p><strong>OBEYS</strong>: must be classified as a record construct from
+its own content and the parser state left by the
+records before it, never by the records that follow</p>
+<p>A ~ may hold a name, secondary separators and a value,
+in that order.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-conv.-325"><span class="xref std std-term">Data [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Name-conv.-325"><span class="xref std std-term">Name [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-State-conv.-325"><span class="xref std std-term">Parser State [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Construct-conv.-325"><span class="xref std std-term">Record Construct [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Secondary-Separator-conv.-325"><span class="xref std std-term">Secondary Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Value-conv.-325"><span class="xref std std-term">Value [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Record-Construct-conv.-325">Record Construct [conv. 325]<a class="headerlink" href="#term-Record-Construct-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a kind of record, given by which of a name, the
+secondary separators and a value it holds and by the
+parser state in which it appears</p>
+<p><strong>CONTRIBUTES</strong>: catalog: by being its entry</p>
+<p><strong>OBEYS</strong>: must have one construct status at each layer</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-State-conv.-325"><span class="xref std std-term">Parser State [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-conv.-325"><span class="xref std std-term">Record [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Secondary-Separator-conv.-325">Secondary Separator [conv. 325]<a class="headerlink" href="#term-Secondary-Separator-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a sequence of one or more characters</p>
+<p><strong>CONTRIBUTES</strong>: record: by marking where the name ends</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must differ from the primary separator</p></li>
+<li><p>must neither contain the primary separator nor be
+contained in it</p></li>
+<li><p>must be chosen by an implementation</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Dividing-Separator-conv.-325"><span class="xref std std-term">Dividing Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Name-conv.-325"><span class="xref std std-term">Name [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Primary-Separator-conv.-325"><span class="xref std std-term">Primary Separator [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Sequence-conv.-325">Sequence [conv. 325]<a class="headerlink" href="#term-Sequence-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a named, ordered group of members</p>
+<p><strong>CONTRIBUTES</strong>: data: by grouping values under one name</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>sequence start</p></li>
+<li><p>members</p></li>
+<li><p>sequence end</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must hold at least one member</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-Excluded-conv.-325"><span class="xref std std-term">Construct Status: Excluded [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Member-conv.-325"><span class="xref std std-term">Member [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-End-conv.-325"><span class="xref std std-term">Sequence End [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-Start-conv.-325"><span class="xref std std-term">Sequence Start [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Sequence-End-conv.-325">Sequence End [conv. 325]<a class="headerlink" href="#term-Sequence-End-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: the secondary separator and
+the primary separator inside an open sequence (<code class="docutils literal notranslate"><span class="pre">T$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: sequence: by closing the innermost open
+sequence</p>
+<p><strong>OBEYS</strong>: must be defined at layer 1</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Nested-Sequence-conv.-325"><span class="xref std std-term">Nested Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-conv.-325"><span class="xref std std-term">Sequence [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Sequence-Start-conv.-325">Sequence Start [conv. 325]<a class="headerlink" href="#term-Sequence-Start-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: a name, the secondary
+separator and the primary separator outside a sequence
+(<code class="docutils literal notranslate"><span class="pre">NT$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: sequence: by naming it and opening it</p>
+<p><strong>OBEYS</strong>: must be defined at layer 1</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Nested-Sequence-conv.-325"><span class="xref std std-term">Nested Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Open-Sequence-conv.-325"><span class="xref std std-term">Open Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-conv.-325"><span class="xref std std-term">Sequence [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Start-With-First-Item-conv.-325">Start With First Item [conv. 325]<a class="headerlink" href="#term-Start-With-First-Item-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a record construct: a name, two secondary
+separators, a value and the primary separator
+(<code class="docutils literal notranslate"><span class="pre">NTTV$</span></code>)</p>
+<p><strong>CONTRIBUTES</strong>: sequence: by starting it and adding its
+first item in one record, as <code class="docutils literal notranslate"><span class="pre">NT$</span></code> followed by <code class="docutils literal notranslate"><span class="pre">TV$</span></code></p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be defined at layer 2</p></li>
+<li><p>must start a nested sequence inside an open
+sequence</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Dividing-Separator-conv.-325"><span class="xref std std-term">Dividing Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Item-conv.-325"><span class="xref std std-term">Item [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Layer-2-conv.-325"><span class="xref std std-term">Layer 2 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Nested-Sequence-conv.-325"><span class="xref std std-term">Nested Sequence [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Sequence-Start-conv.-325"><span class="xref std std-term">Sequence Start [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Third-Level-Separator-conv.-325">Third-Level Separator [conv. 325]<a class="headerlink" href="#term-Third-Level-Separator-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a sequence of one or more characters</p>
+<p><strong>CONTRIBUTES</strong>: implementation: by serving as shorthand
+that expands into records of this convention</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be defined by an implementation, if one is
+used</p></li>
+<li><p>must expand into records that this convention
+defines</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Extension-Boundary-conv.-325"><span class="xref std std-term">Extension Boundary [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Mode-conv.-325"><span class="xref std std-term">Mode [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Value-conv.-325">Value [conv. 325]<a class="headerlink" href="#term-Value-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a sequence of characters</p>
+<p><strong>CONTRIBUTES</strong>: record: by holding its data</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must not be empty</p></li>
+<li><p>must not contain the primary separator</p></li>
+<li><p>must take up the rest of the record after the
+dividing separator, or, in a start with first
+item, after the secondary separator that follows
+it</p></li>
+<li><p>must not begin with the secondary separator</p></li>
+<li><p>may contain the secondary separator</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Dividing-Separator-conv.-325"><span class="xref std std-term">Dividing Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Primary-Separator-conv.-325"><span class="xref std std-term">Primary Separator [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-conv.-325"><span class="xref std std-term">Record [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Start-With-First-Item-conv.-325"><span class="xref std std-term">Start With First Item [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="methods">
+<h2>Methods<a class="headerlink" href="#methods" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Data-Read-conv.-325">Data: Read [conv. 325]<a class="headerlink" href="#term-Data-Read-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>layer: take from the contract between the
+producer and the consumer – as {layer}</p></li>
+<li><p>data: split at primary separators – as {records}</p></li>
+<li><p>records: classify each of {records} in order</p></li>
+<li><p>record constructs: apply each by its construct
+status at {layer}</p></li>
+</ul>
+</div></blockquote>
+<p><strong>IMPEL</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>record: classify</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Record-Classify-conv.-325"><span class="xref std std-term">Record: Classify [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Implementation-Derive-conv.-325">Implementation: Derive [conv. 325]<a class="headerlink" href="#term-Implementation-Derive-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>parent: choose – as {parent}</p></li>
+<li><p>catalog: inherit from {parent} with its construct
+statuses</p></li>
+<li><p>primary and secondary separators: choose</p></li>
+<li><p>undefined constructs: resolve each</p></li>
+<li><p>impossible constructs: handle each as an error or
+as a skippable record</p></li>
+<li><p>unsupported constructs: declare the handling of
+each</p></li>
+<li><p>extensions: add within the extension boundary</p></li>
+</ul>
+</div></blockquote>
+<p><strong>IMPEL</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>undefined construct: resolve</p></li>
+<li><p>mode: convert</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Extension-Boundary-conv.-325"><span class="xref std std-term">Extension Boundary [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Undefined-Construct-Resolve-conv.-325"><span class="xref std std-term">Undefined Construct: Resolve [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Mode-Convert-conv.-325">Mode: Convert [conv. 325]<a class="headerlink" href="#term-Mode-Convert-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>data: read in the source mode – as {records}</p></li>
+<li><p>{records}: write in the target mode</p></li>
+<li><p>records: compare with {records}, and reject the
+conversion when they differ</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Read-conv.-325"><span class="xref std std-term">Data: Read [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Mode-conv.-325"><span class="xref std std-term">Mode [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Record-Classify-conv.-325">Record: Classify [conv. 325]<a class="headerlink" href="#term-Record-Classify-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>dividing separator: find in the record</p></li>
+<li><p>name: check whether one precedes the dividing
+separator</p></li>
+<li><p>value: check whether one follows the dividing
+separator, and whether a second secondary
+separator follows it immediately</p></li>
+<li><p>parser state: read – as {state}</p></li>
+<li><p>record construct: look up in the catalog for
+what the record holds and {state} – as
+{construct}</p></li>
+<li><p>parser state: update by {construct}</p></li>
+</ul>
+</div></blockquote>
+<p><strong>IMPEL</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>undefined construct: resolve</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parser-Boundary-conv.-325"><span class="xref std std-term">Parser Boundary [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Undefined-Construct-Resolve-conv.-325"><span class="xref std std-term">Undefined Construct: Resolve [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Undefined-Construct-Resolve-conv.-325">Undefined Construct: Resolve [conv. 325]<a class="headerlink" href="#term-Undefined-Construct-Resolve-conv.-325" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>record construct: give it a distinct role, treat
+it as an error, or treat it as a skippable record
+– as {resolution}</p></li>
+<li><p>catalog: record {resolution}</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Construct-Status-Undefined-conv.-325"><span class="xref std std-term">Construct Status: Undefined [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="h-ref">
+<h2>+ References<a class="headerlink" href="#h-ref" title="Link to this heading">#</a></h2>
+<p class="rubric">Basis</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="proposition.313.html#writing-precisely-proposition-313"><span class="std std-ref">Simple Data Storage Model</span></a></p></li>
+</ul>
+<p class="rubric">Notation</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.162.html#writing-precisely-convention-162"><span class="std std-ref">Symbolic Notation for Records</span></a></p></li>
+</ul>
+</section>
+<section id="h-page-info">
+<h2>+ Page Info<a class="headerlink" href="#h-page-info" title="Link to this heading">#</a></h2>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 75.0%" />
+<col style="width: 25.0%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><p>Version</p></td>
+<td><p>0.1</p></td>
+</tr>
+<tr class="row-even"><td><p>Revision</p></td>
+<td><p>2026-12-13</p></td>
+</tr>
+<tr class="row-odd"><td><p>Written.by</p></td>
+<td><p>Borys Belinsky (<a class="reference external" href="mailto:borys&#46;belinsky&#37;&#52;&#48;protonmail&#46;com">borys<span>&#46;</span>belinsky<span>&#64;</span>protonmail<span>&#46;</span>com</a>)</p></td>
+</tr>
+<tr class="row-even"><td><p>Assisted.by</p></td>
+<td><p>Anthropic Claude, Opus 5.5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+</article><footer class="bz-article-footer">
+  
+  
+    <nav class="bz-related-pages" aria-label="Related pages navigation"><a class="bz-related-pages-previous" href="convention.696.html" rel="prev">
+    <span>Previous</span><span class="bz-related-pages-title">Local Information Storage Model</span></a><a class="bz-related-pages-next" href="convention.162.html" rel="next">
+    <span>Next</span>
+    <span class="bz-related-pages-title">Symbolic Notation for Records</span>
+  </a></nav>
+  
+
+</footer><aside class="bz-sidebar-secondary" data-drawer="bz-sidebar-secondary">
+  
+  
+    <nav class="bz-sidebar-toc" aria-label="Table of contents">
+  <p>On this page</p><ul>
+<li><a class="reference internal" href="#definitions">Definitions</a></li>
+<li><a class="reference internal" href="#methods">Methods</a></li>
+<li><a class="reference internal" href="#h-ref">+ References</a></li>
+<li><a class="reference internal" href="#h-page-info">+ Page Info</a></li>
+</ul></nav>
+  
+    
+
+
+  
+    
+  
+    
+  
+
+</aside></main>
+  </div>
+<footer class="bz-footer">
+  <div class="bz-footer-copyright"><p class="bz-copyright">© Copyright 2026 Borys Belinsky (borys.belinsky@protonmail.com). Content licensed under CC BY 4.0.</p><p>
+    
+    
+    
+      Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a href="https://github.com/aksiome/breeze">Breeze theme</a>.
+    
+  </p>
+</div>
+</footer><a href="#" class="bz-back-to-top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>
+    </svg>
+    <span>Back to top</span>
+  </a>
+  <label class="bz-overlay bz-overlay-primary" for="bz-sidebar-primary"></label>
+  <label class="bz-overlay bz-overlay-secondary" for="bz-sidebar-secondary"></label>
+  <input type="checkbox" name="bz-sidebar-primary" id="bz-sidebar-primary" aria-label="Toggle section navigation">
+  <input type="checkbox" name="bz-sidebar-secondary" id="bz-sidebar-secondary" aria-label="Toggle table of contents"><script src="_static/documentation_options.js?v=5929fcd5"></script><script src="_static/doctools.js?v=fd6eb6e6"></script><script src="_static/sphinx_highlight.js?v=6ffebe34"></script></body>
+</html>

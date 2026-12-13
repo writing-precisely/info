@@ -6,14 +6,14 @@
 <meta property="og:type" content="website" />
 <meta property="og:url" content="convention.696.html" />
 <meta property="og:site_name" content="Writing Precisely" />
-<meta property="og:description" content="Purpose This convention defines a schemaless model for storing information the structure of which is not fully known in advance and should be expected to change or be redefined frequently. Methods:..." />
+<meta property="og:description" content="This convention defines a schemaless local information storage model for the information the structure of which is not fully known in advance and should be expected to change or be redefined freque..." />
 <meta property="og:image:width" content="1146" />
 <meta property="og:image:height" content="600" />
-<meta property="og:image" content="_images/social_previews/summary_convention.696_9e84a4f1.png" />
-<meta property="og:image:alt" content="Purpose This convention defines a schemaless model for storing information the structure of which is not fully known in advance and should be expected to change or be redefined frequently. Methods:..." />
-<meta name="description" content="Purpose This convention defines a schemaless model for storing information the structure of which is not fully known in advance and should be expected to change or be redefined frequently. Methods:..." />
+<meta property="og:image" content="_images/social_previews/summary_convention.696_e26b2429.png" />
+<meta property="og:image:alt" content="This convention defines a schemaless local information storage model for the information the structure of which is not fully known in advance and should be expected to change or be redefined freque..." />
+<meta name="description" content="This convention defines a schemaless local information storage model for the information the structure of which is not fully known in advance and should be expected to change or be redefined freque..." />
 <meta name="twitter:card" content="summary_large_image" />
-<title>Local Information Storage Model - Writing • Precisely</title><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="prev" title="Expected and Provided Terms" href="convention.274.html"><script data-cfasync="false">(function(){
+<title>Local Information Storage Model - Writing • Precisely</title><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Simple Data Storage Model" href="convention.325.html"><link rel="prev" title="Expected and Provided Terms" href="convention.274.html"><script data-cfasync="false">(function(){
     const m = localStorage.getItem("breeze-mode") || "auto";
     const d = document.documentElement.dataset;
     d.mode = m;
@@ -82,7 +82,7 @@
       d="M3.75 6.75h16.5M3.75 12H12m-8.25 5.25h12.5"
     />
   </svg>
-</label><ul><li class="toctree-l1"><a class="reference internal" href="index.perspective.html">Perspectives</a></li><li class="toctree-l1"><a class="reference internal" href="index.proposition.html">Propositions</a></li><li class="toctree-l1 current"><a class="reference internal" href="index.convention.html">Conventions</a></li></ul><div class="bz-dropdown">
+</label><ul><li class="toctree-l1"><a class="reference internal" href="index.perspective.html">Perspectives</a></li><li class="toctree-l1"><a class="reference internal" href="index.proposition.html">Propositions</a></li><li class="toctree-l1 current"><a class="reference internal" href="index.convention.html">Conventions</a></li><li class="toctree-l1"><a class="reference internal" href="index.practice.html">Practices</a></li></ul><div class="bz-dropdown">
     <button aria-haspopup="true" aria-expanded="false">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
         <g
@@ -105,8 +105,11 @@
   
   
     <nav class="bz-sidebar-nav" aria-label="Section Navigation"><ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="convention.433.html">Document Types of a Closed Term System</a></li>
 <li class="toctree-l1"><a class="reference internal" href="convention.274.html">Expected and Provided Terms</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">Local Information Storage Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="convention.325.html">Simple Data Storage Model</a></li>
+<li class="toctree-l1"><a class="reference internal" href="convention.162.html">Symbolic Notation for Records</a></li>
 </ul>
 </nav>
   
@@ -174,583 +177,1128 @@
   </div>
 </div><section id="local-information-storage-model">
 <span id="writing-precisely-convention-696"></span><h1>Local Information Storage Model<a class="headerlink" href="#local-information-storage-model" title="Link to this heading">#</a></h1>
-<blockquote class="highlights">
-<div><p>Purpose</p>
-<p>This convention defines a schemaless model
-for storing information the structure of which is not
-fully known in advance and should be expected to change
+<p>This convention defines a schemaless local information
+storage model for the information the structure of which is
+not fully known in advance and should be expected to change
 or be redefined frequently.</p>
-</div></blockquote>
-<section id="methods">
-<h2>Methods<a class="headerlink" href="#methods" title="Link to this heading">#</a></h2>
-<section id="storing-information">
-<h3>Storing information<a class="headerlink" href="#storing-information" title="Link to this heading">#</a></h3>
-<ol class="arabic simple">
-<li><p>A <a class="reference internal" href="#term-Data-library-conv.-696"><span class="xref std std-term">data library</span></a> contains
-<a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">data catalogs</span></a>.</p></li>
-<li><p>A data catalog contains
-<a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">attributes</span></a>. Within a data
-catalog, a
-<a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">record signature</span></a>
-identifies no more than one record.</p></li>
-<li><p>An attribute contains
-<a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">attribute entries</span></a>.
-An attribute entry has two
-<a class="reference internal" href="#term-Attribute-entry-component-conv.-696"><span class="xref std std-term">components</span></a>,
-a record signature and an
-<a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">entry value</span></a>, separated by
-the <a class="reference internal" href="#term-Component-separator-conv.-696"><span class="xref std std-term">component separator</span></a>.
-Within an attribute, a record signature appears in no more
-than one attribute entry.</p></li>
-<li><p>An attribute is named by an
-<a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">attribute code</span></a>
-registered in an
-<a class="reference internal" href="#term-Attribute-catalog-conv.-696"><span class="xref std std-term">attribute catalog</span></a>.</p></li>
-<li><p>A connection between records is itself a record, stored in
-a <a class="reference internal" href="#term-Reference-catalog-conv.-696"><span class="xref std std-term">reference catalog</span></a>.
-The entry values of its
-<a class="reference internal" href="#term-Reference-attribute-conv.-696"><span class="xref std std-term">reference attributes</span></a>
-are record signatures from the connected data catalogs.</p></li>
-</ol>
-</section>
-<section id="constructing-a-record">
-<h3>Constructing a record<a class="headerlink" href="#constructing-a-record" title="Link to this heading">#</a></h3>
-<ol class="arabic simple">
-<li><p>Take the
-<a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">record signature</span></a> and
-the <a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">data catalog</span></a> that
-contains the record.</p></li>
-<li><p>In each <a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">attribute</span></a> of the
-data catalog, find the
-<a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">attribute entry</span></a> with
-that record signature.</p></li>
-<li><p>Resolve the
-<a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">attribute code</span></a> of each
-attribute to its
-<a class="reference internal" href="#term-Attribute-name-conv.-696"><span class="xref std std-term">attribute name</span></a> by
-<a class="reference internal" href="#term-Attribute-code-resolution-conv.-696"><span class="xref std std-term">attribute code resolution</span></a>.</p></li>
-<li><p>Map each attribute name to the
-<a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">entry value</span></a> found in that
-attribute. The result is the
-<a class="reference internal" href="#term-Full-record-conv.-696"><span class="xref std std-term">full record</span></a>.</p></li>
-</ol>
-</section>
-<section id="resolving-an-attribute-code">
-<h3>Resolving an attribute code<a class="headerlink" href="#resolving-an-attribute-code" title="Link to this heading">#</a></h3>
-<ol class="arabic simple">
-<li><p>Start at the <a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">data catalog</span></a>
-that contains the
-<a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">attribute</span></a>.</p></li>
-<li><p>If the
-<a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">data catalog meta data</span></a>
-at the current level name an
-<a class="reference internal" href="#term-Attribute-catalog-conv.-696"><span class="xref std std-term">attribute catalog</span></a>
-that registers the
-<a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">attribute code</span></a>, take
-the <a class="reference internal" href="#term-Attribute-name-conv.-696"><span class="xref std std-term">attribute name</span></a>
-from it and stop.</p></li>
-<li><p>Otherwise, move to the containing
-<a class="reference internal" href="#term-Data-library-conv.-696"><span class="xref std std-term">data library</span></a> and repeat
-step 2.</p></li>
-<li><p>If no containing data library remains, the attribute code
-is not registered.</p></li>
-</ol>
-</section>
-</section>
 <section id="definitions">
 <h2>Definitions<a class="headerlink" href="#definitions" title="Link to this heading">#</a></h2>
 <dl class="glossary">
-<dt id="term-Attribute-conv.-696">Attribute (conv. 696)<a class="headerlink" href="#term-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a file in a data catalog that contains attribute
-entries. ~ is named by an attribute code. Within an ~, a
-record signature appears in no more than one attribute
-entry.</p>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>The perspective leaves open whether a record signature
-may appear more than once in an ~. This convention
-restricts it: an ~ holds one entry value per record,
-so a full record maps each attribute name to exactly
-one entry value. Several values for one record, such
-as several dealers for one car model, are expressed
-through a reference catalog.</p>
-</div>
+<dt id="term-Attribute-conv.-696">Attribute [conv. 696]<a class="headerlink" href="#term-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a file in a data catalog</p>
+<p><strong>CONTRIBUTES</strong>: record: by providing values that
+its data type admits</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>attribute code</p></li>
+<li><p>attribute name</p></li>
+<li><p>attribute data type</p></li>
+<li><p>attribute data source, when it has one</p></li>
+<li><p>attribute instances</p></li>
+<li><p>attribute separators</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must take its attribute code as its file name</p></li>
+<li><p>must separate its attribute instances with the
+attribute separator</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: validation rules:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be defined by a conforming practice</p></li>
+<li><p>must be met before the attribute instances are
+read</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">Attribute code (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">Attribute entry (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-name-conv.-696"><span class="xref std std-term">Attribute name (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">Entry value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Full-record-conv.-696"><span class="xref std std-term">Full record (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Reference-catalog-conv.-696"><span class="xref std std-term">Reference catalog (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Separator-conv.-696"><span class="xref std std-term">Attribute: Separator [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Data-Source-conv.-696"><span class="xref std std-term">Attribute: Data Source [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Attribute-conv.-696"><span class="xref std std-term">Relation Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-conv.-696"><span class="xref std std-term">Attribute: Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Name-conv.-696"><span class="xref std std-term">Attribute: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Code-conv.-696"><span class="xref std std-term">Attribute: Code [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Attribute-catalog-conv.-696">Attribute catalog (conv. 696)<a class="headerlink" href="#term-Attribute-catalog-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a data catalog that registers attribute codes
-together with their attribute names. ~ is only special
-because it is self-defining: the attribute codes and
-attribute names of its own attributes are registered in
-the ~ itself. Which ~ applies to a data catalog is stated
-in data catalog meta data.</p>
+<dt id="term-Attribute-Catalog-conv.-696">Attribute Catalog [conv. 696]<a class="headerlink" href="#term-Attribute-Catalog-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a data catalog</p>
+<p><strong>CONTRIBUTES</strong>: attribute: by registering its
+code, name, definition and data source</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>code attribute</p></li>
+<li><p>name attribute</p></li>
+<li><p>definition attribute</p></li>
+<li><p>data source attribute</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must register its own code attribute, name
+attribute, definition attribute and data source
+attribute</p></li>
+<li><p>must be identified by a conforming practice</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">Attribute code (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-name-conv.-696"><span class="xref std std-term">Attribute name (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Code-conv.-696"><span class="xref std std-term">Attribute: Code [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Name-conv.-696"><span class="xref std std-term">Attribute: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Definition-conv.-696"><span class="xref std std-term">Attribute: Definition [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-Code-Attribute-conv.-696"><span class="xref std std-term">Attribute Catalog: Code Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-Name-Attribute-conv.-696"><span class="xref std std-term">Attribute Catalog: Name Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-Definition-Attribute-conv.-696"><span class="xref std std-term">Attribute Catalog: Definition Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-Data-Source-Attribute-conv.-696"><span class="xref std std-term">Attribute Catalog: Data Source Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Data-Source-conv.-696"><span class="xref std std-term">Attribute: Data Source [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-conv.-696"><span class="xref std std-term">Data Catalog: Record Set [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Attribute-code-conv.-696">Attribute code (conv. 696)<a class="headerlink" href="#term-Attribute-code-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a code constructed from the characters of the
-effective attribute code vocabulary. ~s must be stable.</p>
+<dt id="term-Attribute-Catalog-Code-Attribute-conv.-696">Attribute Catalog: Code Attribute [conv. 696]<a class="headerlink" href="#term-Attribute-Catalog-Code-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute</p>
+<p><strong>OBEYS</strong>: must hold attribute codes as values</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-code-vocabulary-conv.-696"><span class="xref std std-term">Attribute code vocabulary (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Effective-value-conv.-696"><span class="xref std std-term">Effective value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Stable-attribute-code-conv.-696"><span class="xref std std-term">Stable attribute code (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Code-conv.-696"><span class="xref std std-term">Attribute: Code [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-conv.-696"><span class="xref std std-term">Attribute Catalog [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Attribute-code-resolution-conv.-696">Attribute code resolution (conv. 696)<a class="headerlink" href="#term-Attribute-code-resolution-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the procedure that determines the attribute name
-for a given attribute code. ~ follows data catalog meta
-data outward from the data catalog that contains the
-attribute through its containing data libraries. The
-first attribute catalog named in data catalog meta data
-that registers the attribute code provides the attribute
-name.</p>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>Data catalog meta data make ~ explicit: it never
-depends on which attribute catalogs happen to be
-present. Resolving each attribute code separately lets
-an attribute catalog named closer to the data register
-only the attribute codes whose meaning differs, such
-as the name of a dealer versus the name of a car model.</p>
-</div>
+<dt id="term-Attribute-Catalog-Data-Source-Attribute-conv.-696">Attribute Catalog: Data Source Attribute [conv. 696]<a class="headerlink" href="#term-Attribute-Catalog-Data-Source-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a relation attribute</p>
+<p><strong>OBEYS</strong>: must have the registry catalog as its data
+source</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-catalog-conv.-696"><span class="xref std std-term">Attribute catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">Attribute code (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-name-conv.-696"><span class="xref std std-term">Attribute name (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-library-conv.-696"><span class="xref std std-term">Data library (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Data-Source-conv.-696"><span class="xref std std-term">Attribute: Data Source [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-conv.-696"><span class="xref std std-term">Attribute Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-conv.-696"><span class="xref std std-term">Registry Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Attribute-conv.-696"><span class="xref std std-term">Relation Attribute [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Attribute-code-vocabulary-conv.-696">Attribute code vocabulary (conv. 696)<a class="headerlink" href="#term-Attribute-code-vocabulary-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a collection of characters that may constitute an
-attribute code.</p>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>Attribute codes become file names. The ~ must
-therefore contain only characters that are valid in
-file names on every file system and that do not depend
-on letter case.</p>
-</div>
+<dt id="term-Attribute-Catalog-Definition-Attribute-conv.-696">Attribute Catalog: Definition Attribute [conv. 696]<a class="headerlink" href="#term-Attribute-Catalog-Definition-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute</p>
+<p><strong>OBEYS</strong>: must hold attribute definitions as values</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">Attribute code (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Default-attribute-code-vocabulary-conv.-696"><span class="xref std std-term">Default attribute code vocabulary (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Definition-conv.-696"><span class="xref std std-term">Attribute: Definition [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-conv.-696"><span class="xref std std-term">Attribute Catalog [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Attribute-entry-conv.-696">Attribute entry (conv. 696)<a class="headerlink" href="#term-Attribute-entry-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a line in an attribute that consists of two
-attribute entry components: the record signature and the
-entry value, separated by the component separator. ~ must
-contain both attribute entry components.</p>
+<dt id="term-Attribute-Catalog-Name-Attribute-conv.-696">Attribute Catalog: Name Attribute [conv. 696]<a class="headerlink" href="#term-Attribute-Catalog-Name-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute</p>
+<p><strong>OBEYS</strong>: must hold attribute names as values</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-entry-component-conv.-696"><span class="xref std std-term">Attribute entry component (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Component-separator-conv.-696"><span class="xref std std-term">Component separator (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">Entry value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Name-conv.-696"><span class="xref std std-term">Attribute: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-conv.-696"><span class="xref std std-term">Attribute Catalog [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Attribute-entry-component-conv.-696">Attribute entry component (conv. 696)<a class="headerlink" href="#term-Attribute-entry-component-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is one of the two parts of an attribute entry: the
-record signature or the entry value.</p>
+<dt id="term-Attribute-Code-Stable-conv.-696">Attribute: Code – Stable [conv. 696]<a class="headerlink" href="#term-Attribute-Code-Stable-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the stable property of an attribute code</p>
+<p><strong>CONTRIBUTES</strong>: attribute: by letting its name
+change without renaming its file</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">Attribute entry (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">Entry value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-conv.-696"><span class="xref std std-term">Attribute Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Code-conv.-696"><span class="xref std std-term">Attribute: Code [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Name-conv.-696"><span class="xref std std-term">Attribute: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Stable-conv.-696"><span class="xref std std-term">Stable [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Attribute-name-conv.-696">Attribute name (conv. 696)<a class="headerlink" href="#term-Attribute-name-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the readable name of an attribute, registered in an
-attribute catalog together with its attribute code.</p>
+<dt id="term-Attribute-Code-Vocabulary-conv.-696">Attribute: Code – Vocabulary [conv. 696]<a class="headerlink" href="#term-Attribute-Code-Vocabulary-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a set of characters</p>
+<p><strong>CONTRIBUTES</strong>: attribute code: by limiting the
+characters it may contain</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must contain only characters that are valid in
+file names on every file system</p></li>
+<li><p>must contain only characters that do not depend
+on letter case</p></li>
+<li><p>must contain no digits</p></li>
+<li><p>must be defined by a conforming practice</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-catalog-conv.-696"><span class="xref std std-term">Attribute catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">Attribute code (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Code-conv.-696"><span class="xref std std-term">Attribute: Code [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Component-separator-conv.-696">Component separator (conv. 696)<a class="headerlink" href="#term-Component-separator-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is one or more consecutive characters that separate
-the record signature from the entry value in an
-attribute entry. All attribute entries of a data catalog
-must use the effective ~.</p>
+<dt id="term-Attribute-Code-conv.-696">Attribute: Code [conv. 696]<a class="headerlink" href="#term-Attribute-Code-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a token</p>
+<p><strong>CONTRIBUTES</strong>: attribute: by naming its file</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must consist only of characters from the
+attribute code vocabulary</p></li>
+<li><p>must have exactly the length that a conforming
+practice defines for attribute codes</p></li>
+<li><p>must be stable</p></li>
+<li><p>must be associated with only one attribute name</p></li>
+<li><p>must be unique in its attribute catalog</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Code-Vocabulary-conv.-696"><span class="xref std std-term">Attribute: Code – Vocabulary [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Code-Stable-conv.-696"><span class="xref std std-term">Attribute: Code – Stable [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-conv.-696"><span class="xref std std-term">Token [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-Length-conv.-696"><span class="xref std std-term">Token: Length [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Attribute-Data-Source-conv.-696">Attribute: Data Source [conv. 696]<a class="headerlink" href="#term-Attribute-Data-Source-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a data catalog</p>
+<p><strong>CONTRIBUTES</strong>: attribute: by supplying the records
+whose signatures it may hold as values</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be the only data source of its attribute</p></li>
+<li><p>must be registered in the data source
+attribute of the attribute catalog by the
+signature of its record in the registry catalog</p></li>
+</ul>
+</div></blockquote>
+<p>One data catalog may be the ~ of any number of
+attributes. An attribute without a ~ holds values
+of its own.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-Data-Source-Attribute-conv.-696"><span class="xref std std-term">Attribute Catalog: Data Source Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-conv.-696"><span class="xref std std-term">Registry Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Attribute-conv.-696"><span class="xref std std-term">Relation Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Attribute-Data-Type-conv.-696">Attribute: Data Type [conv. 696]<a class="headerlink" href="#term-Attribute-Data-Type-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: one of the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>the definition of the attribute, when the
+attribute has one definition</p></li>
+<li><p>all definitions of the attribute, when
+definitions are kept in their own data catalog</p></li>
+<li><p>the structure of its data source, for a
+relation attribute</p></li>
+</ul>
+</div></blockquote>
+<p><strong>CONTRIBUTES</strong>: attribute instance: by verifying
+its value</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Data-Source-conv.-696"><span class="xref std std-term">Attribute: Data Source [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Attribute-conv.-696"><span class="xref std std-term">Relation Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Definition-conv.-696"><span class="xref std std-term">Attribute: Definition [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-conv.-696"><span class="xref std std-term">Attribute: Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Value-conv.-696"><span class="xref std std-term">Attribute: Instance – Value [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Attribute-Definition-conv.-696">Attribute: Definition [conv. 696]<a class="headerlink" href="#term-Attribute-Definition-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a statement</p>
+<p><strong>CONTRIBUTES</strong>: attribute data type: by stating
+one rule its values must satisfy</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must reveal a rule, criterion or fact about
+the attribute</p></li>
+<li><p>must provide verifiable information applicable to
+attribute instance values</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Value-conv.-696"><span class="xref std std-term">Attribute: Instance – Value [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Data-Type-conv.-696"><span class="xref std std-term">Attribute: Data Type [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Attribute-Instance-Separator-conv.-696">Attribute: Instance – Separator [conv. 696]<a class="headerlink" href="#term-Attribute-Instance-Separator-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a token</p>
+<p><strong>CONTRIBUTES</strong>: attribute instance: by separating
+the signature from the value</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must not contain characters from the
+signature vocabulary</p></li>
+<li><p>must be defined by a conforming practice</p></li>
+<li><p>must immediately follow the signature</p></li>
+<li><p>must be read only once per attribute
+instance, so that everything after it
+belongs to the value</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
-<p>An attribute entry that uses a ~ other than the
-effective ~ is not valid.</p>
+<p>The attribute separator is the primary separator:
+it separates attribute instances. The ~ is the
+secondary separator: it separates the parts of
+one attribute instance.</p>
 </div>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">Attribute entry (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Default-component-separator-conv.-696"><span class="xref std std-term">Default component separator (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Effective-value-conv.-696"><span class="xref std std-term">Effective value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">Entry value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Separator-conv.-696"><span class="xref std std-term">Attribute: Separator [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-conv.-696"><span class="xref std std-term">Attribute: Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Signature-conv.-696"><span class="xref std std-term">Attribute: Instance – Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Value-conv.-696"><span class="xref std std-term">Attribute: Instance – Value [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-Vocabulary-conv.-696"><span class="xref std std-term">Signature: Vocabulary [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-conv.-696"><span class="xref std std-term">Token [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Data-catalog-conv.-696">Data catalog (conv. 696)<a class="headerlink" href="#term-Data-catalog-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a directory in the file system that contains
-attributes. Within a ~, a record signature identifies no
-more than one record. No naming conventions are defined
-for ~s. The configuration of a ~ is provided in its data
-catalog meta data.</p>
+<dt id="term-Attribute-Instance-Signature-conv.-696">Attribute: Instance – Signature [conv. 696]<a class="headerlink" href="#term-Attribute-Instance-Signature-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a signature</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must appear in no more than one attribute
+instance of its attribute</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-conv.-696"><span class="xref std std-term">Attribute: Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Separator-conv.-696"><span class="xref std std-term">Attribute: Instance – Separator [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Data-catalog-meta-data-conv.-696">Data catalog meta data (conv. 696)<a class="headerlink" href="#term-Data-catalog-meta-data-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the set of settings of a data catalog or a data
-library: the component separator, the signature
-vocabulary, the signature length, the attribute code
-vocabulary, and the attribute catalog. A setting that is
-not provided takes its default value, except for the
-attribute catalog, which follows attribute code
-resolution.</p>
+<dt id="term-Attribute-Instance-Value-conv.-696">Attribute: Instance – Value [conv. 696]<a class="headerlink" href="#term-Attribute-Instance-Value-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the data of an attribute instance</p>
+<p><strong>CONTRIBUTES</strong>: record: by stating what is known
+about it for one attribute</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be admitted by the data type of its
+attribute</p></li>
+<li><p>must not be blank</p></li>
+<li><p>must take up the rest of the attribute
+instance after the separator</p></li>
+<li><p>must not contain the attribute separator</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-catalog-conv.-696"><span class="xref std std-term">Attribute catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-code-resolution-conv.-696"><span class="xref std std-term">Attribute code resolution (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-code-vocabulary-conv.-696"><span class="xref std std-term">Attribute code vocabulary (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Component-separator-conv.-696"><span class="xref std std-term">Component separator (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-library-conv.-696"><span class="xref std std-term">Data library (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Signature-length-conv.-696"><span class="xref std std-term">Signature length (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Signature-vocabulary-conv.-696"><span class="xref std std-term">Signature vocabulary (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Attribute-Name-Null-conv.-696"><span class="xref std std-term">Record: Attribute Name – Null [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Data-library-conv.-696">Data library (conv. 696)<a class="headerlink" href="#term-Data-library-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a directory that contains data catalogs. ~ may
-contain data catalog meta data. ~s may be nested.</p>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>The data catalog meta data of a nested ~ may name an
-attribute catalog whose attribute names differ from
-those of the containing ~. Through attribute code
-resolution, that attribute catalog needs to register
-only the attribute codes that differ.</p>
-</div>
+<dt id="term-Attribute-Instance-conv.-696">Attribute: Instance [conv. 696]<a class="headerlink" href="#term-Attribute-Instance-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of an attribute delimited by
+attribute separators</p>
+<p><strong>CONTRIBUTES</strong>: record: by holding one of its
+values</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>signature</p></li>
+<li><p>separator</p></li>
+<li><p>value</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: validation rules:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be invalid when the separator does not
+immediately follow the signature</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must not be added to a record while invalid</p></li>
+<li><p>must be fixed when invalid</p></li>
+</ul>
+</div></blockquote>
+<p>A conforming practice excludes an invalid ~ and
+may also report it.</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-catalog-conv.-696"><span class="xref std std-term">Attribute catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-code-resolution-conv.-696"><span class="xref std std-term">Attribute code resolution (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Separator-conv.-696"><span class="xref std std-term">Attribute: Instance – Separator [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Signature-conv.-696"><span class="xref std std-term">Attribute: Instance – Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Value-conv.-696"><span class="xref std std-term">Attribute: Instance – Value [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Default-attribute-code-vocabulary-conv.-696">Default attribute code vocabulary (conv. 696)<a class="headerlink" href="#term-Default-attribute-code-vocabulary-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the attribute code vocabulary that applies if the
-data catalog meta data do not provide one. Its contents
-are provided by the bound protocol.</p>
+<dt id="term-Attribute-Name-conv.-696">Attribute: Name [conv. 696]<a class="headerlink" href="#term-Attribute-Name-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a token</p>
+<p><strong>CONTRIBUTES</strong>: record: by representing the
+attribute when the record is assembled</p>
+<p><strong>OBEYS</strong>: must be unique in its attribute catalog</p>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-code-vocabulary-conv.-696"><span class="xref std std-term">Attribute code vocabulary (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-conv.-696"><span class="xref std std-term">Attribute Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-Record-conv.-696"><span class="xref std std-term">Data Catalog: Record Set – Record [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-conv.-696"><span class="xref std std-term">Token [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Default-component-separator-conv.-696">Default component separator (conv. 696)<a class="headerlink" href="#term-Default-component-separator-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the component separator that applies if the data
-catalog meta data do not provide one. ~ is a single
-&lt;space&gt; character.</p>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>The perspective states that a single space suffices as
-the separator: it is the simplest separator, visible
-in any text editor, and basic tools split a line on it
-without configuration.</p>
-</div>
+<dt id="term-Attribute-Separator-conv.-696">Attribute: Separator [conv. 696]<a class="headerlink" href="#term-Attribute-Separator-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a token</p>
+<p><strong>CONTRIBUTES</strong>: attribute: by separating its
+attribute instances</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be defined by a conforming practice</p></li>
+<li><p>must not appear in a value</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Component-separator-conv.-696"><span class="xref std std-term">Component separator (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-conv.-696"><span class="xref std std-term">Attribute: Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Separator-conv.-696"><span class="xref std std-term">Attribute: Instance – Separator [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Value-conv.-696"><span class="xref std std-term">Attribute: Instance – Value [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Default-signature-length-conv.-696">Default signature length (conv. 696)<a class="headerlink" href="#term-Default-signature-length-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the signature length that applies if the data
-catalog meta data do not provide one. Its value is
-provided by the bound protocol and must satisfy the
-reasoning given for the signature length.</p>
+<dt id="term-Data-Catalog-conv.-696">Data Catalog [conv. 696]<a class="headerlink" href="#term-Data-Catalog-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a directory</p>
+<p><strong>CONTRIBUTES</strong>: data library: by holding one record
+set</p>
+<p><strong>INCLUDES</strong>: record set</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must include exactly one record set</p></li>
+<li><p>must not be deleted while it is the data source
+of an attribute</p></li>
+</ul>
+</div></blockquote>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Signature-length-conv.-696"><span class="xref std std-term">Signature length (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Name-conv.-696"><span class="xref std std-term">Data Catalog: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Title-conv.-696"><span class="xref std std-term">Data Catalog: Title [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-conv.-696"><span class="xref std std-term">Data Catalog: Record Set [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-conv.-696"><span class="xref std std-term">Data Library [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Default-signature-vocabulary-conv.-696">Default signature vocabulary (conv. 696)<a class="headerlink" href="#term-Default-signature-vocabulary-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the signature vocabulary that applies if the data
-catalog meta data do not provide one. Its contents are
-provided by the bound protocol.</p>
-<div class="admonition seealso">
-<p class="admonition-title">See also</p>
-<ul class="simple">
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Signature-vocabulary-conv.-696"><span class="xref std std-term">Signature vocabulary (conv. 696)</span></a></p></li>
+<dt id="term-Data-Catalog-Name-conv.-696">Data Catalog: Name [conv. 696]<a class="headerlink" href="#term-Data-Catalog-Name-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a token</p>
+<p><strong>CONTRIBUTES</strong>: data catalog: by naming its
+directory</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be stable, unless a conforming practice
+declares otherwise</p></li>
+<li><p>must contain no digits</p></li>
 </ul>
-</div>
-</dd>
-<dt id="term-Effective-value-conv.-696">Effective value (conv. 696)<a class="headerlink" href="#term-Effective-value-conv.-696" title="Link to this term">#</a></dt><dd><p>~ of a setting is the value that applies to a data
-catalog: the value provided in its data catalog meta data
-if present, otherwise the default value.</p>
-<div class="admonition seealso">
-<p class="admonition-title">See also</p>
-<ul class="simple">
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-meta-data-conv.-696"><span class="xref std std-term">Data catalog meta data (conv. 696)</span></a></p></li>
-</ul>
-</div>
-</dd>
-<dt id="term-Entry-value-conv.-696">Entry value (conv. 696)<a class="headerlink" href="#term-Entry-value-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the attribute entry component to the right of the
-component separator. ~ may include the characters that
-make up the component separator.</p>
+</div></blockquote>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
-<p>~ that consists of whitespace characters only is not
-valid.</p>
+<p>A conforming practice that gives up stable names
+accepts that renaming a data catalog also means
+updating its name in the registry catalog.</p>
 </div>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">Attribute entry (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-entry-component-conv.-696"><span class="xref std std-term">Attribute entry component (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Component-separator-conv.-696"><span class="xref std std-term">Component separator (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-Data-Catalog-conv.-696"><span class="xref std std-term">Data Library: Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-Catalog-Name-Attribute-conv.-696"><span class="xref std std-term">Registry Catalog: Catalog Name Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Stable-conv.-696"><span class="xref std std-term">Stable [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-conv.-696"><span class="xref std std-term">Token [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Full-record-conv.-696">Full record (conv. 696)<a class="headerlink" href="#term-Full-record-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the mapping of attribute names to entry values for
-one record signature in a data catalog: each attribute
-that contains an attribute entry with the record
-signature contributes its attribute name and the entry
-value of that attribute entry.</p>
-<div class="admonition seealso">
-<p class="admonition-title">See also</p>
-<ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">Attribute entry (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-name-conv.-696"><span class="xref std std-term">Attribute name (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">Entry value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
+<dt id="term-Data-Catalog-Record-Set-Record-conv.-696">Data Catalog: Record Set – Record [conv. 696]<a class="headerlink" href="#term-Data-Catalog-Record-Set-Record-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a set of attribute instances</p>
+<p><strong>CONTRIBUTES</strong>: record set: by gathering the
+values that share one signature</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>signature</p></li>
+<li><p>attribute instances</p></li>
+<li><p>attribute names</p></li>
 </ul>
-</div>
-</dd>
-<dt id="term-Null-value-conv.-696">Null value (conv. 696)<a class="headerlink" href="#term-Null-value-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a special symbol or token to represent the absence
-of a value in an attribute entry. This model is based on
-the concept “nothing is nothing. Only nothing may
-represent nothing.”</p>
-<p>In other words, ~s are not supported. A missing value is
-a missing attribute entry.</p>
-<div class="admonition seealso">
-<p class="admonition-title">See also</p>
-<ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">Attribute entry (conv. 696)</span></a></p></li>
-</ul>
-</div>
-</dd>
-<dt id="term-Record-signature-conv.-696">Record signature (conv. 696)<a class="headerlink" href="#term-Record-signature-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the attribute entry component to the left of the
-component separator. ~ identifies a record within a data
-catalog. All characters in the ~ must belong to the
-effective signature vocabulary. The ~ must contain at
-least as many characters as the effective signature
-length.</p>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must not be deleted while a relation
+attribute holds its signature</p>
 <div class="admonition important">
 <p class="admonition-title">Important</p>
-<ol class="arabic simple">
-<li><p>If the ~ contains characters outside of the
-effective signature vocabulary, the attribute entry
-is not valid.</p></li>
-<li><p>If the ~ is shorter than the effective signature
-length, the attribute entry is not valid.</p></li>
+<p>The system has no schema to keep it together, so
+a deletion that would break a relation is
+stopped.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Value-conv.-696"><span class="xref std std-term">Attribute: Instance – Value [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Set-Record-Attribute-Instance-conv.-696"><span class="xref std std-term">Record Set: Record – Attribute Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Set-Record-Attribute-Name-conv.-696"><span class="xref std std-term">Record Set: Record – Attribute Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Set-Record-Signature-conv.-696"><span class="xref std std-term">Record Set: Record – Signature [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Data-Catalog-Record-Set-conv.-696">Data Catalog: Record Set [conv. 696]<a class="headerlink" href="#term-Data-Catalog-Record-Set-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a set</p>
+<p><strong>CONTRIBUTES</strong>: data catalog: by deciding which
+records belong in it</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>records</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must exist within one data catalog</p></li>
+<li><p>must hold records of one kind only</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-Record-conv.-696"><span class="xref std std-term">Data Catalog: Record Set – Record [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Set-Record-Signature-conv.-696"><span class="xref std std-term">Record Set: Record – Signature [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Data-Catalog-Title-conv.-696">Data Catalog: Title [conv. 696]<a class="headerlink" href="#term-Data-Catalog-Title-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a token</p>
+<p><strong>CONTRIBUTES</strong>: data catalog: by naming it for the
+reader</p>
+<p><strong>OBEYS</strong>: must be kept within its data library: in
+the registry catalog, or in another form that a
+conforming practice defines</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Name-conv.-696"><span class="xref std std-term">Data Catalog: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-conv.-696"><span class="xref std std-term">Data Library [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-conv.-696"><span class="xref std std-term">Registry Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-conv.-696"><span class="xref std std-term">Token [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Data-Library-conv.-696">Data Library [conv. 696]<a class="headerlink" href="#term-Data-Library-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a directory</p>
+<p><strong>CONTRIBUTES</strong>: exploration data: by keeping all
+of it in one place on the local file system</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>attribute catalog</p></li>
+<li><p>registry catalog</p></li>
+<li><p>data catalogs</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must be self-contained: nothing needed to
+read its data lies outside it, except what a
+conforming practice defines</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Library-Attribute-Catalog-conv.-696"><span class="xref std std-term">Data Library: Attribute Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-Data-Catalog-conv.-696"><span class="xref std std-term">Data Library: Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-Registry-Catalog-conv.-696"><span class="xref std std-term">Data Library: Registry Catalog [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Data-Library-Attribute-Catalog-conv.-696">Data Library: Attribute Catalog [conv. 696]<a class="headerlink" href="#term-Data-Library-Attribute-Catalog-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute catalog</p>
+<p><strong>OBEYS</strong>: must be the only attribute catalog of its
+data library, unless a conforming practice
+declares otherwise</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-conv.-696"><span class="xref std std-term">Attribute Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-conv.-696"><span class="xref std std-term">Data Library [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Data-Library-Data-Catalog-conv.-696">Data Library: Data Catalog [conv. 696]<a class="headerlink" href="#term-Data-Library-Data-Catalog-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a data catalog</p>
+<p><strong>OBEYS</strong>: must be named by the naming convention
+shared by all data catalogs of its library, which
+a conforming practice defines</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Name-conv.-696"><span class="xref std std-term">Data Catalog: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-conv.-696"><span class="xref std std-term">Data Library [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Data-Library-Registry-Catalog-conv.-696">Data Library: Registry Catalog [conv. 696]<a class="headerlink" href="#term-Data-Library-Registry-Catalog-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a registry catalog</p>
+<p><strong>OBEYS</strong>: must be the only registry catalog of its
+data library</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Library-conv.-696"><span class="xref std std-term">Data Library [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-conv.-696"><span class="xref std std-term">Registry Catalog [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Record-Set-Record-Attribute-Instance-conv.-696">Record Set: Record – Attribute Instance [conv. 696]<a class="headerlink" href="#term-Record-Set-Record-Attribute-Instance-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute instance</p>
+<p><strong>OBEYS</strong>: must carry the signature of the record</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Instance-conv.-696"><span class="xref std std-term">Attribute: Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Signature-conv.-696"><span class="xref std std-term">Attribute: Instance – Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-Record-conv.-696"><span class="xref std std-term">Data Catalog: Record Set – Record [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Record-Set-Record-Attribute-Name-conv.-696">Record Set: Record – Attribute Name [conv. 696]<a class="headerlink" href="#term-Record-Set-Record-Attribute-Name-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute name</p>
+<p><strong>CONTRIBUTES</strong>: record: by marking where nothing is
+known, when its attribute holds no attribute
+instance for the record</p>
+<p><strong>OBEYS</strong>: must be present for every attribute of
+the data catalog, whether or not the attribute
+holds an attribute instance for the record</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Name-conv.-696"><span class="xref std std-term">Attribute: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-Record-conv.-696"><span class="xref std std-term">Data Catalog: Record Set – Record [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Attribute-Name-Null-conv.-696"><span class="xref std std-term">Record: Attribute Name – Null [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Record-Set-Record-Signature-conv.-696">Record Set: Record – Signature [conv. 696]<a class="headerlink" href="#term-Record-Set-Record-Signature-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a signature</p>
+<p><strong>OBEYS</strong>: must be unique across all records of a
+data catalog</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-Record-conv.-696"><span class="xref std std-term">Data Catalog: Record Set – Record [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Record-Attribute-Name-Null-conv.-696">Record: Attribute Name – Null [conv. 696]<a class="headerlink" href="#term-Record-Attribute-Name-Null-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute name without an attribute instance</p>
+<p><strong>CONTRIBUTES</strong>: record: by leaving nothing where
+nothing is known</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Instance-conv.-696"><span class="xref std std-term">Attribute: Instance [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Record-Set-Record-conv.-696"><span class="xref std std-term">Data Catalog: Record Set – Record [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Set-Record-Attribute-Name-conv.-696"><span class="xref std std-term">Record Set: Record – Attribute Name [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Registry-Catalog-conv.-696">Registry Catalog [conv. 696]<a class="headerlink" href="#term-Registry-Catalog-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a data catalog</p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>data catalog: by registering its name and
+title</p></li>
+<li><p>attribute data source: by supplying the
+signature through which an attribute points to
+its data source</p></li>
+<li><p>data library: by keeping the description of
+its data catalogs within it</p></li>
+</ul>
+</div></blockquote>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>catalog name attribute</p></li>
+<li><p>title attribute</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must register every data catalog of its data
+library</p></li>
+<li><p>must be identified by a conforming practice</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Data-Source-conv.-696"><span class="xref std std-term">Attribute: Data Source [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Title-conv.-696"><span class="xref std std-term">Data Catalog: Title [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-conv.-696"><span class="xref std std-term">Data Library [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-Catalog-Name-Attribute-conv.-696"><span class="xref std std-term">Registry Catalog: Catalog Name Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-Title-Attribute-conv.-696"><span class="xref std std-term">Registry Catalog: Title Attribute [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Registry-Catalog-Catalog-Name-Attribute-conv.-696">Registry Catalog: Catalog Name Attribute [conv. 696]<a class="headerlink" href="#term-Registry-Catalog-Catalog-Name-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute</p>
+<p><strong>OBEYS</strong>: must hold data catalog names as values</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Name-conv.-696"><span class="xref std std-term">Data Catalog: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-conv.-696"><span class="xref std std-term">Registry Catalog [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Registry-Catalog-Title-Attribute-conv.-696">Registry Catalog: Title Attribute [conv. 696]<a class="headerlink" href="#term-Registry-Catalog-Title-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute</p>
+<p><strong>OBEYS</strong>: must hold data catalog titles as
+values</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Title-conv.-696"><span class="xref std std-term">Data Catalog: Title [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-conv.-696"><span class="xref std std-term">Registry Catalog [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Relation-Attribute-conv.-696">Relation Attribute [conv. 696]<a class="headerlink" href="#term-Relation-Attribute-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an attribute that has a data source</p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>record: by pointing to a record in another
+data catalog</p></li>
+<li><p>relation catalog: by pointing to the records
+of one connected data catalog</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must hold signatures of the records of its
+data source as values</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Data-Source-conv.-696"><span class="xref std std-term">Attribute: Data Source [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Catalog-conv.-696"><span class="xref std std-term">Relation Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Relation-Catalog-conv.-696">Relation Catalog [conv. 696]<a class="headerlink" href="#term-Relation-Catalog-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a data catalog</p>
+<p><strong>CONTRIBUTES</strong>: record: by connecting it with
+records of other data catalogs in a many-to-many
+relation</p>
+<p><strong>OBEYS</strong>: must hold only relation attributes</p>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A ~ is purely technical: its records carry no
+information of their own and exist only to connect
+records of other data catalogs.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-conv.-696"><span class="xref std std-term">Data Catalog [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Attribute-conv.-696"><span class="xref std std-term">Relation Attribute [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Signature-conv.-696">Signature [conv. 696]<a class="headerlink" href="#term-Signature-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a token</p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>record: by identifying it within its data
+catalog</p></li>
+<li><p>attribute instance: by tying its value to a
+record</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must consist only of characters from the
+signature vocabulary</p></li>
+<li><p>must have exactly the length that a
+conforming practice defines for signatures</p></li>
+<li><p>must be stable</p></li>
+<li><p>must be obtainable without consulting existing
+signatures</p></li>
+<li><p>must be long enough to make an accidental
+collision negligible for the expected number
+of records</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Signature-conv.-696"><span class="xref std std-term">Attribute: Instance – Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Set-Record-Signature-conv.-696"><span class="xref std std-term">Record Set: Record – Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-Stable-conv.-696"><span class="xref std std-term">Signature: Stable [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-Vocabulary-conv.-696"><span class="xref std std-term">Signature: Vocabulary [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-conv.-696"><span class="xref std std-term">Token [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-Length-conv.-696"><span class="xref std std-term">Token: Length [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Signature-Stable-conv.-696">Signature: Stable [conv. 696]<a class="headerlink" href="#term-Signature-Stable-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the stable property of a signature</p>
+<p><strong>CONTRIBUTES</strong>: relation catalog: by keeping
+connections valid while records change</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Stable-conv.-696"><span class="xref std std-term">Stable [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Attribute-conv.-696"><span class="xref std std-term">Relation Attribute [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Catalog-conv.-696"><span class="xref std std-term">Relation Catalog [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Signature-Vocabulary-conv.-696">Signature: Vocabulary [conv. 696]<a class="headerlink" href="#term-Signature-Vocabulary-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a set of unique non-whitespace characters</p>
+<p><strong>CONTRIBUTES</strong>: signature: by limiting the
+characters it may contain</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must contain no digits</p></li>
+<li><p>must be defined by a conforming practice</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A token made only of digits is easily read as a
+number: tools drop its leading zeros, and people
+and agents assume an order that the token must not
+have.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Separator-conv.-696"><span class="xref std std-term">Attribute: Instance – Separator [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Stable-conv.-696">Stable [conv. 696]<a class="headerlink" href="#term-Stable-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a property</p>
+<p><strong>CONTRIBUTES</strong>: by keeping references to each of the
+following valid while the data changes:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>attribute code</p></li>
+<li><p>data catalog name</p></li>
+<li><p>signature</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must not be associated with any meaningful
+information, so that there is never a reason to
+update it when the data changes</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Code-Stable-conv.-696"><span class="xref std std-term">Attribute: Code – Stable [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Name-conv.-696"><span class="xref std std-term">Data Catalog: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-Stable-conv.-696"><span class="xref std std-term">Signature: Stable [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Token-conv.-696">Token [conv. 696]<a class="headerlink" href="#term-Token-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: one of the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>a single character</p></li>
+<li><p>a sequence of two or more characters</p></li>
+</ul>
+</div></blockquote>
+<p><strong>CONTRIBUTES</strong>: by making each of the following one
+unit in its context:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>attribute code</p></li>
+<li><p>attribute name</p></li>
+<li><p>data catalog name</p></li>
+<li><p>data catalog title</p></li>
+<li><p>separator</p></li>
+<li><p>signature</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must be treated as one unit: no part of
+it is read on its own</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Code-conv.-696"><span class="xref std std-term">Attribute: Code [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Separator-conv.-696"><span class="xref std std-term">Attribute: Instance – Separator [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Name-conv.-696"><span class="xref std std-term">Attribute: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Name-conv.-696"><span class="xref std std-term">Data Catalog: Name [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Title-conv.-696"><span class="xref std std-term">Data Catalog: Title [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-Length-conv.-696"><span class="xref std std-term">Token: Length [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Token-Length-conv.-696">Token: Length [conv. 696]<a class="headerlink" href="#term-Token-Length-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a number</p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>attribute code: by fixing how many characters
+it has</p></li>
+<li><p>signature: by fixing how many characters it
+has</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Code-conv.-696"><span class="xref std std-term">Attribute: Code [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-conv.-696"><span class="xref std std-term">Signature [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Token-conv.-696"><span class="xref std std-term">Token [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="methods">
+<h2>Methods<a class="headerlink" href="#methods" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Attribute-Catalog-Initialize-conv.-696">Attribute Catalog: Initialize [conv. 696]<a class="headerlink" href="#term-Attribute-Catalog-Initialize-conv.-696" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>data library: check that it has been initialized</p></li>
+<li><p>attribute catalog: create in the data library</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Data-Library-Initialize-conv.-696"><span class="xref std std-term">Data Library: Initialize [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Attribute-Catalog-Set-Up-conv.-696">Attribute Catalog: Set Up [conv. 696]<a class="headerlink" href="#term-Attribute-Catalog-Set-Up-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attribute codes: construct for the code, name,
+definition and data source attributes</p></li>
+<li><p>attributes: create the code, name, definition
+and data source attributes</p></li>
+<li><p>attribute codes: add to the code attribute, one
+record for each of the four attributes</p></li>
+<li><p>attribute names: add to the name attribute, for
+the same records</p></li>
+<li><p>attribute definitions: add to the definition
+attribute, for the same records</p></li>
 </ol>
-</div>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-entry-conv.-696"><span class="xref std std-term">Attribute entry (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-entry-component-conv.-696"><span class="xref std std-term">Attribute entry component (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Component-separator-conv.-696"><span class="xref std std-term">Component separator (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Effective-value-conv.-696"><span class="xref std std-term">Effective value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Signature-length-conv.-696"><span class="xref std std-term">Signature length (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Signature-vocabulary-conv.-696"><span class="xref std std-term">Signature vocabulary (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Stable-record-signature-conv.-696"><span class="xref std std-term">Stable record signature (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Create-conv.-696"><span class="xref std std-term">Attribute: Create [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Code-Construct-conv.-696"><span class="xref std std-term">Attribute Code: Construct [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Add-conv.-696"><span class="xref std std-term">Attribute Instance: Add [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Reference-attribute-conv.-696">Reference attribute (conv. 696)<a class="headerlink" href="#term-Reference-attribute-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is an attribute of a reference catalog whose entry
-values are record signatures from one connected data
-catalog.</p>
-<div class="admonition important">
-<p class="admonition-title">Important</p>
-<p>A protocol must make ~s distinguishable from the other
-attributes of a reference catalog.</p>
-</div>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>Reconstructing a connection requires knowing which
-entry values are record signatures and which data
-catalog they come from.</p>
-</div>
+<dt id="term-Attribute-Code-Construct-conv.-696">Attribute Code: Construct [conv. 696]<a class="headerlink" href="#term-Attribute-Code-Construct-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attribute code: draw at random from the
+attribute code vocabulary</p></li>
+<li><p>attribute code: draw again while the code
+attribute already holds it</p></li>
+</ol>
+</dd>
+<dt id="term-Attribute-Instance-Add-conv.-696">Attribute Instance: Add [conv. 696]<a class="headerlink" href="#term-Attribute-Instance-Add-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>signature: find the signature of the record, or
+construct one for a new record</p></li>
+<li><p>value: verify against the data type of the
+attribute</p></li>
+<li><p>attribute instance: compose from that signature,
+the separator and the value</p></li>
+<li><p>attribute instance: add to the attribute after
+an attribute separator, unless the attribute
+already holds an attribute instance with that
+signature</p></li>
+</ol>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Entry-value-conv.-696"><span class="xref std std-term">Entry value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Reference-catalog-conv.-696"><span class="xref std std-term">Reference catalog (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Signature-Construct-conv.-696"><span class="xref std std-term">Signature: Construct [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Reference-catalog-conv.-696">Reference catalog (conv. 696)<a class="headerlink" href="#term-Reference-catalog-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a data catalog whose records are connections between
-records of other data catalogs. ~ contains one reference
-attribute per connected data catalog and may contain
-attributes of its own.</p>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>The perspective keeps a connection apart from both
-sides: neither side has to be chosen in advance as its
-owner, and the connection can carry findings of its
-own, such as the price a dealer asks for a car model.</p>
-</div>
+<dt id="term-Attribute-Instance-Validate-conv.-696">Attribute Instance: Validate [conv. 696]<a class="headerlink" href="#term-Attribute-Instance-Validate-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>validation rules: apply each to the attribute
+instance</p></li>
+<li><p>attribute instance: treat as invalid when one of
+them is not met</p></li>
+</ol>
+</dd>
+<dt id="term-Attribute-Create-conv.-696">Attribute: Create [conv. 696]<a class="headerlink" href="#term-Attribute-Create-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attribute: add to its data catalog under its
+attribute code</p></li>
+</ol>
+</dd>
+<dt id="term-Attribute-Read-conv.-696">Attribute: Read [conv. 696]<a class="headerlink" href="#term-Attribute-Read-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attribute: validate</p></li>
+<li><p>attribute instances: read</p></li>
+<li><p>attribute instances: validate</p></li>
+</ol>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-conv.-696"><span class="xref std std-term">Attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Reference-attribute-conv.-696"><span class="xref std std-term">Reference attribute (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Validate-conv.-696"><span class="xref std std-term">Attribute Instance: Validate [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Validate-conv.-696"><span class="xref std std-term">Attribute: Validate [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Signature-length-conv.-696">Signature length (conv. 696)<a class="headerlink" href="#term-Signature-length-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is the minimum number of characters from the signature
-vocabulary that a record signature must contain. A
-protocol may require an exact length.</p>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>A record signature is stable only if it is unique, and
-a record signature is chosen without looking at the
-existing data. The ~ must therefore make an accidental
-collision negligible for the expected number of
-records, given the size of the signature vocabulary.</p>
-</div>
+<dt id="term-Attribute-Validate-conv.-696">Attribute: Validate [conv. 696]<a class="headerlink" href="#term-Attribute-Validate-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>validation rules: apply each to the attribute</p></li>
+<li><p>attribute: treat as invalid when one of them is
+not met</p></li>
+</ol>
+</dd>
+<dt id="term-Data-Catalog-Create-conv.-696">Data Catalog: Create [conv. 696]<a class="headerlink" href="#term-Data-Catalog-Create-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>data catalog name: choose by the naming
+convention of the conforming practice</p></li>
+<li><p>data catalog: add to the data library under that
+name</p></li>
+<li><p>data catalog: register</p></li>
+</ol>
+</dd>
+<dt id="term-Data-Library-Initialize-conv.-696">Data Library: Initialize [conv. 696]<a class="headerlink" href="#term-Data-Library-Initialize-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>data library: create</p></li>
+</ol>
+</dd>
+<dt id="term-Organize-Data-conv.-696">Organize Data [conv. 696]<a class="headerlink" href="#term-Organize-Data-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>data library: initialize</p></li>
+<li><p>attribute catalog: initialize and set up</p></li>
+<li><p>registry catalog: initialize and set up</p></li>
+<li><p>data catalogs: create</p></li>
+<li><p>attributes: register</p></li>
+<li><p>attributes: create</p></li>
+<li><p>attribute instances: add</p></li>
+<li><p>relation catalogs: create for each many-to-many
+relation</p></li>
+</ol>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Default-signature-length-conv.-696"><span class="xref std std-term">Default signature length (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Signature-vocabulary-conv.-696"><span class="xref std std-term">Signature vocabulary (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Stable-record-signature-conv.-696"><span class="xref std std-term">Stable record signature (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Create-conv.-696"><span class="xref std std-term">Attribute: Create [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-Initialize-conv.-696"><span class="xref std std-term">Attribute Catalog: Initialize [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Catalog-Set-Up-conv.-696"><span class="xref std std-term">Attribute Catalog: Set Up [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Add-conv.-696"><span class="xref std std-term">Attribute Instance: Add [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Create-conv.-696"><span class="xref std std-term">Data Catalog: Create [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Library-Initialize-conv.-696"><span class="xref std std-term">Data Library: Initialize [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-Initialize-conv.-696"><span class="xref std std-term">Registry Catalog: Initialize [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Registry-Catalog-Set-Up-conv.-696"><span class="xref std std-term">Registry Catalog: Set Up [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relation-Catalog-Create-conv.-696"><span class="xref std std-term">Relation Catalog: Create [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Signature-vocabulary-conv.-696">Signature vocabulary (conv. 696)<a class="headerlink" href="#term-Signature-vocabulary-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a set of unique non-whitespace characters that
-constitute a record signature.</p>
-<div class="admonition important">
-<p class="admonition-title">Important</p>
-<p>~ must not include any character of the effective
-component separator.</p>
-</div>
+<dt id="term-Record-Set-Read-conv.-696">Record Set: Read [conv. 696]<a class="headerlink" href="#term-Record-Set-Read-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attributes: read every attribute of the data
+catalog</p></li>
+<li><p>signatures: collect from all their attribute
+instances</p></li>
+<li><p>records: read one for each signature</p></li>
+</ol>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Component-separator-conv.-696"><span class="xref std std-term">Component separator (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Default-signature-vocabulary-conv.-696"><span class="xref std std-term">Default signature vocabulary (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Effective-value-conv.-696"><span class="xref std std-term">Effective value (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Read-conv.-696"><span class="xref std std-term">Attribute: Read [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Record-Read-conv.-696"><span class="xref std std-term">Record: Read [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Stable-attribute-code-conv.-696">Stable attribute code (conv. 696)<a class="headerlink" href="#term-Stable-attribute-code-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a property of an attribute code: the attribute code
-<strong>must not</strong> be associated with any meaningful
-information, so that there is never a reason to update
-the attribute code to catch up with attribute updates.</p>
-<p>The only property permitted for a ~ is <cite>uniqueness</cite>:
-within an attribute catalog, no attribute code may be
-associated with more than one attribute name.</p>
-<blockquote>
-<div><p>Keep it mind that sequential numbers are <strong>not</strong> recognized
-as stable because they feature the <cite>ordered</cite> property in
-addition to <cite>unique</cite>, which negatively affects the stability
-due to the complicated logic for assigning next identifiers.</p>
-</div></blockquote>
+<dt id="term-Record-Read-conv.-696">Record: Read [conv. 696]<a class="headerlink" href="#term-Record-Read-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attributes: read every attribute of the data
+catalog</p></li>
+<li><p>attribute names: look up in the attribute
+catalog by attribute code</p></li>
+<li><p>values: take, for each attribute, the one that
+carries the signature of the record</p></li>
+<li><p>record: assemble from the signature, the
+attribute names and the values, leaving nothing
+under an attribute name that has no value</p></li>
+</ol>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Attribute-catalog-conv.-696"><span class="xref std std-term">Attribute catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-code-conv.-696"><span class="xref std std-term">Attribute code (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Attribute-name-conv.-696"><span class="xref std std-term">Attribute name (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Read-conv.-696"><span class="xref std std-term">Attribute: Read [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Value-Read-conv.-696"><span class="xref std std-term">Value: Read [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
-<dt id="term-Stable-record-signature-conv.-696">Stable record signature (conv. 696)<a class="headerlink" href="#term-Stable-record-signature-conv.-696" title="Link to this term">#</a></dt><dd><p>~ is a property of a record signature: the record
-signature <strong>must not</strong> be associated with any meaningful
-information, so that there is never a reason to update
-the record signature to catch up with data updates.</p>
-<p>The only property permitted for a ~ is <cite>uniqueness</cite>:
-within a data catalog, a record signature identifies no
-more than one record.</p>
-<blockquote>
-<div><p>Keep it mind that sequential numbers are <strong>not</strong> recognized
-as stable because they feature the <cite>ordered</cite> property in
-addition to <cite>unique</cite>, which negatively affects the stability
-due to the complicated logic for assigning next identifiers.</p>
-</div></blockquote>
-<div class="admonition-reasoning admonition">
-<p class="admonition-title">Reasoning</p>
-<p>The perspective leaves uniqueness to whoever builds on
-the design. This convention requires it: a reference
-catalog pairs the attribute entries of its reference
-attributes by record signature, and pairing is only
-possible if a record signature identifies one record.
-Requiring <cite>uniqueness</cite> in every data catalog keeps
-reference catalogs structurally identical to all other
-data catalogs.</p>
-</div>
+<dt id="term-Registry-Catalog-Initialize-conv.-696">Registry Catalog: Initialize [conv. 696]<a class="headerlink" href="#term-Registry-Catalog-Initialize-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>registry catalog: create in the data library</p></li>
+</ol>
+</dd>
+<dt id="term-Registry-Catalog-Set-Up-conv.-696">Registry Catalog: Set Up [conv. 696]<a class="headerlink" href="#term-Registry-Catalog-Set-Up-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attributes: register the catalog name attribute
+and the title attribute</p></li>
+<li><p>attributes: create the catalog name attribute
+and the title attribute</p></li>
+<li><p>data catalogs: register the registry catalog and
+the attribute catalog</p></li>
+<li><p>attribute instance: add to the data source
+attribute, making the registry catalog the data
+source of the data source attribute</p></li>
+</ol>
 <div class="admonition seealso">
 <p class="admonition-title">See also</p>
 <ul class="simple">
-<li><p><a class="reference internal" href="#term-Data-catalog-conv.-696"><span class="xref std std-term">Data catalog (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Record-signature-conv.-696"><span class="xref std std-term">Record signature (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Reference-attribute-conv.-696"><span class="xref std std-term">Reference attribute (conv. 696)</span></a></p></li>
-<li><p><a class="reference internal" href="#term-Reference-catalog-conv.-696"><span class="xref std std-term">Reference catalog (conv. 696)</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Create-conv.-696"><span class="xref std std-term">Attribute: Create [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Attribute-Instance-Add-conv.-696"><span class="xref std std-term">Attribute Instance: Add [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Relation-Catalog-Create-conv.-696">Relation Catalog: Create [conv. 696]<a class="headerlink" href="#term-Relation-Catalog-Create-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>data catalog: create</p></li>
+<li><p>relation attributes: register, one for each
+connected data catalog</p></li>
+<li><p>relation attributes: create</p></li>
+</ol>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Create-conv.-696"><span class="xref std std-term">Attribute: Create [conv. 696]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Data-Catalog-Create-conv.-696"><span class="xref std std-term">Data Catalog: Create [conv. 696]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Signature-Construct-conv.-696">Signature: Construct [conv. 696]<a class="headerlink" href="#term-Signature-Construct-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>signature: draw at random from the signature
+vocabulary</p></li>
+</ol>
+</dd>
+<dt id="term-Value-Read-conv.-696">Value: Read [conv. 696]<a class="headerlink" href="#term-Value-Read-conv.-696" title="Link to this term">#</a></dt><dd><ol class="arabic simple">
+<li><p>attribute: read</p></li>
+<li><p>attribute instance: find the one that carries
+the signature of the record</p></li>
+<li><p>value: take from that attribute instance, or
+take nothing when the attribute holds no
+attribute instance for the record</p></li>
+</ol>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Attribute-Read-conv.-696"><span class="xref std std-term">Attribute: Read [conv. 696]</span></a></p></li>
 </ul>
 </div>
 </dd>
@@ -770,10 +1318,10 @@ data catalogs.</p>
 </colgroup>
 <tbody>
 <tr class="row-odd"><td><p>Version</p></td>
-<td><p>0.1</p></td>
+<td><p>0.5</p></td>
 </tr>
 <tr class="row-even"><td><p>Revision</p></td>
-<td><p>2026-09-20</p></td>
+<td><p>2026-12-13</p></td>
 </tr>
 <tr class="row-odd"><td><p>Written.by</p></td>
 <td><p>Borys Belinsky (<a class="reference external" href="mailto:borys&#46;belinsky&#37;&#52;&#48;protonmail&#46;com">borys<span>&#46;</span>belinsky<span>&#64;</span>protonmail<span>&#46;</span>com</a>)</p></td>
@@ -791,7 +1339,10 @@ data catalogs.</p>
   
   
     <nav class="bz-related-pages" aria-label="Related pages navigation"><a class="bz-related-pages-previous" href="convention.274.html" rel="prev">
-    <span>Previous</span><span class="bz-related-pages-title">Expected and Provided Terms</span></a></nav>
+    <span>Previous</span><span class="bz-related-pages-title">Expected and Provided Terms</span></a><a class="bz-related-pages-next" href="convention.325.html" rel="next">
+    <span>Next</span>
+    <span class="bz-related-pages-title">Simple Data Storage Model</span>
+  </a></nav>
   
 
 </footer><aside class="bz-sidebar-secondary" data-drawer="bz-sidebar-secondary">
@@ -799,13 +1350,8 @@ data catalogs.</p>
   
     <nav class="bz-sidebar-toc" aria-label="Table of contents">
   <p>On this page</p><ul>
-<li><a class="reference internal" href="#methods">Methods</a><ul>
-<li><a class="reference internal" href="#storing-information">Storing information</a></li>
-<li><a class="reference internal" href="#constructing-a-record">Constructing a record</a></li>
-<li><a class="reference internal" href="#resolving-an-attribute-code">Resolving an attribute code</a></li>
-</ul>
-</li>
 <li><a class="reference internal" href="#definitions">Definitions</a></li>
+<li><a class="reference internal" href="#methods">Methods</a></li>
 <li><a class="reference internal" href="#h-ref">+ References</a></li>
 <li><a class="reference internal" href="#h-page-info">+ Page Info</a></li>
 </ul></nav>

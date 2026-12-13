@@ -4,88 +4,10 @@
 Local Information Storage Model
 ------------------------------------------------------------
 
-.. highlights:: Purpose
-
-   This convention defines a schemaless model
-   for storing information the structure of which is not
-   fully known in advance and should be expected to change
-   or be redefined frequently.
-
-
-
-Methods
-============================================================
-
-Storing information
-------------------------------------------------------------
-
-1. A :term:`data library <Data library (conv. 696)>` contains
-   :term:`data catalogs <Data catalog (conv. 696)>`.
-2. A data catalog contains
-   :term:`attributes <Attribute (conv. 696)>`. Within a data
-   catalog, a
-   :term:`record signature <Record signature (conv. 696)>`
-   identifies no more than one record.
-3. An attribute contains
-   :term:`attribute entries <Attribute entry (conv. 696)>`.
-   An attribute entry has two
-   :term:`components <Attribute entry component (conv. 696)>`,
-   a record signature and an
-   :term:`entry value <Entry value (conv. 696)>`, separated by
-   the :term:`component separator <Component separator (conv. 696)>`.
-   Within an attribute, a record signature appears in no more
-   than one attribute entry.
-4. An attribute is named by an
-   :term:`attribute code <Attribute code (conv. 696)>`
-   registered in an
-   :term:`attribute catalog <Attribute catalog (conv. 696)>`.
-5. A connection between records is itself a record, stored in
-   a :term:`reference catalog <Reference catalog (conv. 696)>`.
-   The entry values of its
-   :term:`reference attributes <Reference attribute (conv. 696)>`
-   are record signatures from the connected data catalogs.
-
-Constructing a record
-------------------------------------------------------------
-
-1. Take the
-   :term:`record signature <Record signature (conv. 696)>` and
-   the :term:`data catalog <Data catalog (conv. 696)>` that
-   contains the record.
-2. In each :term:`attribute <Attribute (conv. 696)>` of the
-   data catalog, find the
-   :term:`attribute entry <Attribute entry (conv. 696)>` with
-   that record signature.
-3. Resolve the
-   :term:`attribute code <Attribute code (conv. 696)>` of each
-   attribute to its
-   :term:`attribute name <Attribute name (conv. 696)>` by
-   :term:`attribute code resolution <Attribute code resolution (conv. 696)>`.
-4. Map each attribute name to the
-   :term:`entry value <Entry value (conv. 696)>` found in that
-   attribute. The result is the
-   :term:`full record <Full record (conv. 696)>`.
-
-Resolving an attribute code
-------------------------------------------------------------
-
-1. Start at the :term:`data catalog <Data catalog (conv. 696)>`
-   that contains the
-   :term:`attribute <Attribute (conv. 696)>`.
-2. If the
-   :term:`data catalog meta data <Data catalog meta data (conv. 696)>`
-   at the current level name an
-   :term:`attribute catalog <Attribute catalog (conv. 696)>`
-   that registers the
-   :term:`attribute code <Attribute code (conv. 696)>`, take
-   the :term:`attribute name <Attribute name (conv. 696)>`
-   from it and stop.
-3. Otherwise, move to the containing
-   :term:`data library <Data library (conv. 696)>` and repeat
-   step 2.
-4. If no containing data library remains, the attribute code
-   is not registered.
-
+This convention defines a schemaless local information
+storage model for the information the structure of which is
+not fully known in advance and should be expected to change
+or be redefined frequently.
 
 Definitions
 ============================================================
@@ -93,544 +15,1136 @@ Definitions
 .. glossary::
    :sorted:
 
-   Attribute (conv. 696)
+   Attribute Catalog [conv. 696]
 
-      ~ is a file in a data catalog that contains attribute
-      entries. ~ is named by an attribute code. Within an ~, a
-      record signature appears in no more than one attribute
-      entry.
+      |is| a data catalog
 
-      .. admonition:: Reasoning
+      |contributes| attribute: by registering its
+      code, name, definition and data source
 
-         The perspective leaves open whether a record signature
-         may appear more than once in an ~. This convention
-         restricts it: an ~ holds one entry value per record,
-         so a full record maps each attribute name to exactly
-         one entry value. Several values for one record, such
-         as several dealers for one car model, are expressed
-         through a reference catalog.
+      |includes|
 
-      .. seealso::
+         - code attribute
+         - name attribute
+         - definition attribute
+         - data source attribute
 
-         - :term:`Attribute code (conv. 696)`
-         - :term:`Attribute entry (conv. 696)`
-         - :term:`Attribute name (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Entry value (conv. 696)`
-         - :term:`Full record (conv. 696)`
-         - :term:`Record signature (conv. 696)`
-         - :term:`Reference catalog (conv. 696)`
+      |obeys|
 
-
-
-   Attribute catalog (conv. 696)
-
-      ~ is a data catalog that registers attribute codes
-      together with their attribute names. ~ is only special
-      because it is self-defining: the attribute codes and
-      attribute names of its own attributes are registered in
-      the ~ itself. Which ~ applies to a data catalog is stated
-      in data catalog meta data.
+         - must register its own code attribute, name
+           attribute, definition attribute and data source
+           attribute
+         - must be identified by a conforming practice
 
       .. seealso::
 
-         - :term:`Attribute (conv. 696)`
-         - :term:`Attribute code (conv. 696)`
-         - :term:`Attribute name (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Data catalog meta data (conv. 696)`
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Code [conv. 696]`
+         - :term:`Attribute: Name [conv. 696]`
+         - :term:`Attribute: Definition [conv. 696]`
+         - :term:`Attribute Catalog: Code Attribute [conv. 696]`
+         - :term:`Attribute Catalog: Name Attribute [conv. 696]`
+         - :term:`Attribute Catalog: Definition Attribute [conv. 696]`
+         - :term:`Attribute Catalog: Data Source Attribute [conv. 696]`
+         - :term:`Attribute: Data Source [conv. 696]`
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalog: Record Set [conv. 696]`
 
 
+   Attribute Catalog: Code Attribute [conv. 696]
 
-   Attribute code (conv. 696)
+      |is| an attribute
 
-      ~ is a code constructed from the characters of the
-      effective attribute code vocabulary. ~s must be stable.
-
-      .. seealso::
-
-         - :term:`Attribute code vocabulary (conv. 696)`
-         - :term:`Effective value (conv. 696)`
-         - :term:`Stable attribute code (conv. 696)`
-
-
-
-   Attribute code resolution (conv. 696)
-
-      ~ is the procedure that determines the attribute name
-      for a given attribute code. ~ follows data catalog meta
-      data outward from the data catalog that contains the
-      attribute through its containing data libraries. The
-      first attribute catalog named in data catalog meta data
-      that registers the attribute code provides the attribute
-      name.
-
-      .. admonition:: Reasoning
-
-         Data catalog meta data make ~ explicit: it never
-         depends on which attribute catalogs happen to be
-         present. Resolving each attribute code separately lets
-         an attribute catalog named closer to the data register
-         only the attribute codes whose meaning differs, such
-         as the name of a dealer versus the name of a car model.
+      |obeys| must hold attribute codes as values
 
       .. seealso::
 
-         - :term:`Attribute (conv. 696)`
-         - :term:`Attribute catalog (conv. 696)`
-         - :term:`Attribute code (conv. 696)`
-         - :term:`Attribute name (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Data catalog meta data (conv. 696)`
-         - :term:`Data library (conv. 696)`
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Code [conv. 696]`
+         - :term:`Attribute Catalog [conv. 696]`
 
 
+   Attribute Catalog: Name Attribute [conv. 696]
 
-   Attribute code vocabulary (conv. 696)
+      |is| an attribute
 
-      ~ is a collection of characters that may constitute an
-      attribute code.
-
-      .. admonition:: Reasoning
-
-         Attribute codes become file names. The ~ must
-         therefore contain only characters that are valid in
-         file names on every file system and that do not depend
-         on letter case.
+      |obeys| must hold attribute names as values
 
       .. seealso::
 
-         - :term:`Attribute code (conv. 696)`
-         - :term:`Default attribute code vocabulary (conv. 696)`
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Name [conv. 696]`
+         - :term:`Attribute Catalog [conv. 696]`
 
 
+   Attribute Catalog: Definition Attribute [conv. 696]
 
-   Attribute entry (conv. 696)
+      |is| an attribute
 
-      ~ is a line in an attribute that consists of two
-      attribute entry components: the record signature and the
-      entry value, separated by the component separator. ~ must
-      contain both attribute entry components.
-
-      .. seealso::
-
-         - :term:`Attribute (conv. 696)`
-         - :term:`Attribute entry component (conv. 696)`
-         - :term:`Component separator (conv. 696)`
-         - :term:`Entry value (conv. 696)`
-         - :term:`Record signature (conv. 696)`
-
-
-
-   Attribute entry component (conv. 696)
-
-      ~ is one of the two parts of an attribute entry: the
-      record signature or the entry value.
+      |obeys| must hold attribute definitions as values
 
       .. seealso::
 
-         - :term:`Attribute entry (conv. 696)`
-         - :term:`Entry value (conv. 696)`
-         - :term:`Record signature (conv. 696)`
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Definition [conv. 696]`
+         - :term:`Attribute Catalog [conv. 696]`
 
 
+   Attribute Catalog: Data Source Attribute [conv. 696]
 
-   Attribute name (conv. 696)
+      |is| a relation attribute
 
-      ~ is the readable name of an attribute, registered in an
-      attribute catalog together with its attribute code.
+      |obeys| must have the registry catalog as its data
+      source
 
       .. seealso::
 
-         - :term:`Attribute (conv. 696)`
-         - :term:`Attribute catalog (conv. 696)`
-         - :term:`Attribute code (conv. 696)`
+         - :term:`Attribute: Data Source [conv. 696]`
+         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Relation Attribute [conv. 696]`
 
 
+   Attribute: Data Source [conv. 696]
 
-   Component separator (conv. 696)
+      |is| a data catalog
 
-      ~ is one or more consecutive characters that separate
-      the record signature from the entry value in an
-      attribute entry. All attribute entries of a data catalog
-      must use the effective ~.
+      |contributes| attribute: by supplying the records
+      whose signatures it may hold as values
+
+      |obeys|
+
+         - must be the only data source of its attribute
+         - must be registered in the data source
+           attribute of the attribute catalog by the
+           signature of its record in the registry catalog
+
+      One data catalog may be the ~ of any number of
+      attributes. An attribute without a ~ holds values
+      of its own.
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute Catalog: Data Source Attribute [conv. 696]`
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Relation Attribute [conv. 696]`
+         - :term:`Signature [conv. 696]`
+
+
+   Attribute: Code [conv. 696]
+
+      |is| a token
+
+      |contributes| attribute: by naming its file
+
+      |obeys|
+
+         - must consist only of characters from the
+	   attribute code vocabulary
+	 - must have exactly the length that a conforming
+           practice defines for attribute codes
+	 - must be stable
+	 - must be associated with only one attribute name
+	 - must be unique in its attribute catalog
+
+      .. seealso::
+
+         - :term:`Attribute: Code -- Vocabulary [conv. 696]`
+         - :term:`Attribute: Code -- Stable [conv. 696]`
+	 - :term:`Data Catalog [conv. 696]`
+	 - :term:`Token [conv. 696]`
+	 - :term:`Token: Length [conv. 696]`
+
+
+   Attribute: Code -- Vocabulary [conv. 696]
+
+      |is| a set of characters
+
+      |contributes| attribute code: by limiting the
+      characters it may contain
+
+      |obeys|
+
+         - must contain only characters that are valid in
+           file names on every file system
+         - must contain only characters that do not depend
+           on letter case
+         - must contain no digits
+         - must be defined by a conforming practice
+
+      .. seealso::
+
+         - :term:`Attribute: Code [conv. 696]`
+
+
+   Attribute: Name [conv. 696]
+
+      |is| a token
+
+      |contributes| record: by representing the
+      attribute when the record is assembled
+
+      |obeys| must be unique in its attribute catalog
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute Catalog [conv. 696]`
+	 - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+	 - :term:`Token [conv. 696]`
+
+
+   Data Catalog [conv. 696]
+
+      |is| a directory
+
+      |contributes| data library: by holding one record
+      set
+
+      |includes| record set
+
+      |obeys|
+
+         - must include exactly one record set
+         - must not be deleted while it is the data source
+           of an attribute
+
+      .. seealso::
+
+         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Data Catalog: Title [conv. 696]`
+         - :term:`Data Catalog: Record Set [conv. 696]`
+         - :term:`Data Library [conv. 696]`
+
+
+   Data Catalog: Name [conv. 696]
+
+      |is| a token
+
+      |contributes| data catalog: by naming its
+      directory
+
+      |obeys|
+
+         - must be stable, unless a conforming practice
+           declares otherwise
+         - must contain no digits
 
       .. important::
 
-         An attribute entry that uses a ~ other than the
-         effective ~ is not valid.
+	 A conforming practice that gives up stable names
+	 accepts that renaming a data catalog also means
+	 updating its name in the registry catalog.
 
       .. seealso::
 
-         - :term:`Attribute entry (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Default component separator (conv. 696)`
-         - :term:`Effective value (conv. 696)`
-         - :term:`Entry value (conv. 696)`
-         - :term:`Record signature (conv. 696)`
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Library: Data Catalog [conv. 696]`
+         - :term:`Registry Catalog: Catalog Name Attribute [conv. 696]`
+         - :term:`Stable [conv. 696]`
+         - :term:`Token [conv. 696]`
 
 
+   Data Catalog: Title [conv. 696]
 
-   Data catalog (conv. 696)
+      |is| a token
 
-      ~ is a directory in the file system that contains
-      attributes. Within a ~, a record signature identifies no
-      more than one record. No naming conventions are defined
-      for ~s. The configuration of a ~ is provided in its data
-      catalog meta data.
+      |contributes| data catalog: by naming it for the
+      reader
 
-      .. seealso::
-
-         - :term:`Attribute (conv. 696)`
-         - :term:`Data catalog meta data (conv. 696)`
-         - :term:`Record signature (conv. 696)`
-
-
-
-   Data catalog meta data (conv. 696)
-
-      ~ is the set of settings of a data catalog or a data
-      library: the component separator, the signature
-      vocabulary, the signature length, the attribute code
-      vocabulary, and the attribute catalog. A setting that is
-      not provided takes its default value, except for the
-      attribute catalog, which follows attribute code
-      resolution.
+      |obeys| must be kept within its data library: in
+      the registry catalog, or in another form that a
+      conforming practice defines
 
       .. seealso::
 
-         - :term:`Attribute catalog (conv. 696)`
-         - :term:`Attribute code resolution (conv. 696)`
-         - :term:`Attribute code vocabulary (conv. 696)`
-         - :term:`Component separator (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Data library (conv. 696)`
-         - :term:`Signature length (conv. 696)`
-         - :term:`Signature vocabulary (conv. 696)`
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Data Library [conv. 696]`
+         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Token [conv. 696]`
 
 
+   Attribute: Data Type [conv. 696]
 
-   Data library (conv. 696)
+      |is| one of the following:
 
-      ~ is a directory that contains data catalogs. ~ may
-      contain data catalog meta data. ~s may be nested.
+         - the definition of the attribute, when the
+           attribute has one definition
+         - all definitions of the attribute, when
+           definitions are kept in their own data catalog
+         - the structure of its data source, for a
+           relation attribute
 
-      .. admonition:: Reasoning
-
-         The data catalog meta data of a nested ~ may name an
-         attribute catalog whose attribute names differ from
-         those of the containing ~. Through attribute code
-         resolution, that attribute catalog needs to register
-         only the attribute codes that differ.
+      |contributes| attribute instance: by verifying
+      its value
 
       .. seealso::
 
-         - :term:`Attribute catalog (conv. 696)`
-         - :term:`Attribute code resolution (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Data catalog meta data (conv. 696)`
+	 - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Data Source [conv. 696]`
+         - :term:`Relation Attribute [conv. 696]`
+	 - :term:`Attribute: Definition [conv. 696]`
+	 - :term:`Attribute: Instance [conv. 696]`
+	 - :term:`Attribute: Instance -- Value [conv. 696]`
 
 
+   Data Library [conv. 696]
 
-   Default attribute code vocabulary (conv. 696)
+      |is| a directory
 
-      ~ is the attribute code vocabulary that applies if the
-      data catalog meta data do not provide one. Its contents
-      are provided by the bound protocol.
+      |contributes| exploration data: by keeping all
+      of it in one place on the local file system
 
-      .. seealso::
+      |includes|
 
-         - :term:`Attribute code vocabulary (conv. 696)`
-         - :term:`Data catalog meta data (conv. 696)`
+         - attribute catalog
+         - registry catalog
+         - data catalogs
 
-
-
-   Default component separator (conv. 696)
-
-      ~ is the component separator that applies if the data
-      catalog meta data do not provide one. ~ is a single
-      <space> character.
-
-      .. admonition:: Reasoning
-
-         The perspective states that a single space suffices as
-         the separator: it is the simplest separator, visible
-         in any text editor, and basic tools split a line on it
-         without configuration.
+      |obeys| must be self-contained: nothing needed to
+      read its data lies outside it, except what a
+      conforming practice defines
 
       .. seealso::
 
-         - :term:`Component separator (conv. 696)`
-         - :term:`Data catalog meta data (conv. 696)`
+         - :term:`Data Library: Attribute Catalog [conv. 696]`
+         - :term:`Data Library: Data Catalog [conv. 696]`
+         - :term:`Data Library: Registry Catalog [conv. 696]`
 
 
+   Data Library: Attribute Catalog [conv. 696]
 
-   Default signature length (conv. 696)
+      |is| an attribute catalog
 
-      ~ is the signature length that applies if the data
-      catalog meta data do not provide one. Its value is
-      provided by the bound protocol and must satisfy the
-      reasoning given for the signature length.
-
-      .. seealso::
-
-         - :term:`Data catalog meta data (conv. 696)`
-         - :term:`Signature length (conv. 696)`
-
-
-
-   Default signature vocabulary (conv. 696)
-
-      ~ is the signature vocabulary that applies if the data
-      catalog meta data do not provide one. Its contents are
-      provided by the bound protocol.
+      |obeys| must be the only attribute catalog of its
+      data library, unless a conforming practice
+      declares otherwise
 
       .. seealso::
 
-         - :term:`Data catalog meta data (conv. 696)`
-         - :term:`Signature vocabulary (conv. 696)`
+         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Data Library [conv. 696]`
 
 
+   Data Library: Registry Catalog [conv. 696]
 
-   Effective value (conv. 696)
+      |is| a registry catalog
 
-      ~ of a setting is the value that applies to a data
-      catalog: the value provided in its data catalog meta data
-      if present, otherwise the default value.
+      |obeys| must be the only registry catalog of its
+      data library
 
       .. seealso::
 
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Data catalog meta data (conv. 696)`
+         - :term:`Data Library [conv. 696]`
+         - :term:`Registry Catalog [conv. 696]`
 
 
+   Data Library: Data Catalog [conv. 696]
 
-   Entry value (conv. 696)
+      |is| a data catalog
 
-      ~ is the attribute entry component to the right of the
-      component separator. ~ may include the characters that
-      make up the component separator.
+      |obeys| must be named by the naming convention
+      shared by all data catalogs of its library, which
+      a conforming practice defines
+
+      .. seealso::
+
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Data Library [conv. 696]`
+
+
+   Relation Catalog [conv. 696]
+
+      |is| a data catalog
+
+      |contributes| record: by connecting it with
+      records of other data catalogs in a many-to-many
+      relation
+
+      |obeys| must hold only relation attributes
 
       .. important::
 
-         ~ that consists of whitespace characters only is not
-         valid.
+	 A ~ is purely technical: its records carry no
+	 information of their own and exist only to connect
+	 records of other data catalogs.
 
       .. seealso::
 
-         - :term:`Attribute entry (conv. 696)`
-         - :term:`Attribute entry component (conv. 696)`
-         - :term:`Component separator (conv. 696)`
+         - :term:`Attribute [conv. 696]`
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Relation Attribute [conv. 696]`
 
 
+   Registry Catalog [conv. 696]
 
-   Full record (conv. 696)
+      |is| a data catalog
 
-      ~ is the mapping of attribute names to entry values for
-      one record signature in a data catalog: each attribute
-      that contains an attribute entry with the record
-      signature contributes its attribute name and the entry
-      value of that attribute entry.
+      |contributes|
 
-      .. seealso::
+         - data catalog: by registering its name and
+           title
+         - attribute data source: by supplying the
+           signature through which an attribute points to
+           its data source
+         - data library: by keeping the description of
+           its data catalogs within it
 
-         - :term:`Attribute (conv. 696)`
-         - :term:`Attribute entry (conv. 696)`
-         - :term:`Attribute name (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Entry value (conv. 696)`
-         - :term:`Record signature (conv. 696)`
+      |includes|
 
+         - catalog name attribute
+         - title attribute
 
+      |obeys|
 
-   Null value (conv. 696)
-
-      ~ is a special symbol or token to represent the absence
-      of a value in an attribute entry. This model is based on
-      the concept "nothing is nothing. Only nothing may
-      represent nothing."
-
-      In other words, ~s are not supported. A missing value is
-      a missing attribute entry.
+         - must register every data catalog of its data
+           library
+         - must be identified by a conforming practice
 
       .. seealso::
 
-         - :term:`Attribute entry (conv. 696)`
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Attribute: Data Source [conv. 696]`
+         - :term:`Data Catalog: Title [conv. 696]`
+         - :term:`Data Library [conv. 696]`
+         - :term:`Registry Catalog: Catalog Name Attribute [conv. 696]`
+         - :term:`Registry Catalog: Title Attribute [conv. 696]`
 
 
+   Registry Catalog: Catalog Name Attribute [conv. 696]
 
-   Record signature (conv. 696)
+      |is| an attribute
 
-      ~ is the attribute entry component to the left of the
-      component separator. ~ identifies a record within a data
-      catalog. All characters in the ~ must belong to the
-      effective signature vocabulary. The ~ must contain at
-      least as many characters as the effective signature
-      length.
+      |obeys| must hold data catalog names as values
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Registry Catalog [conv. 696]`
+
+
+   Registry Catalog: Title Attribute [conv. 696]
+
+      |is| an attribute
+
+      |obeys| must hold data catalog titles as
+      values
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+         - :term:`Data Catalog: Title [conv. 696]`
+         - :term:`Registry Catalog [conv. 696]`
+
+
+   Relation Attribute [conv. 696]
+
+      |is| an attribute that has a data source
+
+      |contributes|
+
+         - record: by pointing to a record in another
+           data catalog
+         - relation catalog: by pointing to the records
+           of one connected data catalog
+
+      |obeys| must hold signatures of the records of its
+      data source as values
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Data Source [conv. 696]`
+         - :term:`Relation Catalog [conv. 696]`
+         - :term:`Signature [conv. 696]`
+
+   Attribute: Instance -- Separator [conv. 696]
+
+      |is| a token
+
+      |contributes| attribute instance: by separating
+      the signature from the value
+
+      |obeys|
+
+         - must not contain characters from the
+           signature vocabulary
+         - must be defined by a conforming practice
+         - must immediately follow the signature
+         - must be read only once per attribute
+           instance, so that everything after it
+           belongs to the value
 
       .. important::
 
-         1. If the ~ contains characters outside of the
-            effective signature vocabulary, the attribute entry
-            is not valid.
-         2. If the ~ is shorter than the effective signature
-            length, the attribute entry is not valid.
+         The attribute separator is the primary separator:
+         it separates attribute instances. The ~ is the
+         secondary separator: it separates the parts of
+         one attribute instance.
 
       .. seealso::
 
-         - :term:`Attribute entry (conv. 696)`
-         - :term:`Attribute entry component (conv. 696)`
-         - :term:`Component separator (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Effective value (conv. 696)`
-         - :term:`Signature length (conv. 696)`
-         - :term:`Signature vocabulary (conv. 696)`
-         - :term:`Stable record signature (conv. 696)`
+         - :term:`Attribute: Separator [conv. 696]`
+
+         - :term:`Attribute: Instance [conv. 696]`
+         - :term:`Attribute: Instance -- Signature [conv. 696]`
+         - :term:`Attribute: Instance -- Value [conv. 696]`
+         - :term:`Signature: Vocabulary [conv. 696]`
+	 - :term:`Token [conv. 696]`
 
 
+   Token [conv. 696]
 
-   Reference attribute (conv. 696)
+      |is| one of the following:
 
-      ~ is an attribute of a reference catalog whose entry
-      values are record signatures from one connected data
-      catalog.
+         - a single character
+	 - a sequence of two or more characters
+
+      |contributes| by making each of the following one
+      unit in its context:
+
+         - attribute code
+         - attribute name
+         - data catalog name
+         - data catalog title
+         - separator
+         - signature
+
+      |obeys| must be treated as one unit: no part of
+      it is read on its own
+
+      .. seealso::
+
+         - :term:`Attribute: Code [conv. 696]`
+         - :term:`Attribute: Instance -- Separator [conv. 696]`
+         - :term:`Attribute: Name [conv. 696]`
+         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Data Catalog: Title [conv. 696]`
+         - :term:`Signature [conv. 696]`
+         - :term:`Token: Length [conv. 696]`
+
+
+   Attribute [conv. 696]
+
+      |is| a file in a data catalog
+
+      |contributes| record: by providing values that
+      its data type admits
+
+      |includes|
+
+	 - attribute code
+	 - attribute name
+	 - attribute data type
+         - attribute data source, when it has one
+         - attribute instances
+         - attribute separators
+
+      |obeys|
+
+         - must take its attribute code as its file name
+         - must separate its attribute instances with the
+           attribute separator
+
+      |obeys| validation rules:
+
+         - must be defined by a conforming practice
+         - must be met before the attribute instances are
+           read
+
+      .. seealso::
+
+         - :term:`Attribute: Separator [conv. 696]`
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Attribute: Data Source [conv. 696]`
+         - :term:`Relation Attribute [conv. 696]`
+         - :term:`Attribute: Instance [conv. 696]`
+	 - :term:`Attribute: Name [conv. 696]`
+	 - :term:`Attribute: Code [conv. 696]`
+
+
+   Attribute: Separator [conv. 696]
+
+      |is| a token
+
+      |contributes| attribute: by separating its
+      attribute instances
+
+      |obeys|
+
+         - must be defined by a conforming practice
+         - must not appear in a value
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Instance [conv. 696]`
+         - :term:`Attribute: Instance -- Separator [conv. 696]`
+         - :term:`Attribute: Instance -- Value [conv. 696]`
+
+
+   Attribute: Instance [conv. 696]
+
+      |is| a part of an attribute delimited by
+      attribute separators
+
+      |contributes| record: by holding one of its
+      values
+
+      |includes|
+      
+         - signature
+	 - separator
+	 - value
+
+      |obeys| validation rules:
+
+         - must be invalid when the separator does not
+           immediately follow the signature
+
+      |obeys|
+
+         - must not be added to a record while invalid
+         - must be fixed when invalid
+
+      A conforming practice excludes an invalid ~ and
+      may also report it.
+
+      .. seealso::
+
+	 - :term:`Attribute [conv. 696]`
+	 - :term:`Attribute: Instance -- Separator [conv. 696]`
+	 - :term:`Attribute: Instance -- Signature [conv. 696]`
+	 - :term:`Attribute: Instance -- Value [conv. 696]`
+
+
+   Attribute: Definition [conv. 696]
+
+      |is| a statement
+
+      |contributes| attribute data type: by stating
+      one rule its values must satisfy
+
+      |obeys|
+
+         - must reveal a rule, criterion or fact about
+           the attribute
+	 - must provide verifiable information applicable to
+           attribute instance values
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+	 - :term:`Attribute: Instance -- Value [conv. 696]`
+	 - :term:`Attribute: Data Type [conv. 696]`
+
+
+   Attribute: Instance -- Value [conv. 696]
+
+      |is| the data of an attribute instance
+
+      |contributes| record: by stating what is known
+      about it for one attribute
+
+      |obeys|
+
+         - must be admitted by the data type of its
+           attribute
+         - must not be blank
+         - must take up the rest of the attribute
+           instance after the separator
+         - must not contain the attribute separator
+
+      .. seealso::
+
+	 - :term:`Record: Attribute Name -- Null [conv. 696]`
+
+   Record: Attribute Name -- Null [conv. 696]
+
+      |is| an attribute name without an attribute instance
+
+      |contributes| record: by leaving nothing where
+      nothing is known
+
+      .. seealso::
+
+         - :term:`Attribute: Instance [conv. 696]`
+         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Record Set: Record -- Attribute Name [conv. 696]`
+
+
+   Data Catalog: Record Set -- Record [conv. 696]
+
+      |is| a set of attribute instances
+
+      |contributes| record set: by gathering the
+      values that share one signature
+
+      |includes|
+
+         - signature
+         - attribute instances
+         - attribute names
+
+      |obeys| must not be deleted while a relation
+      attribute holds its signature
 
       .. important::
 
-         A protocol must make ~s distinguishable from the other
-         attributes of a reference catalog.
-
-      .. admonition:: Reasoning
-
-         Reconstructing a connection requires knowing which
-         entry values are record signatures and which data
-         catalog they come from.
+         The system has no schema to keep it together, so
+         a deletion that would break a relation is
+         stopped.
 
       .. seealso::
 
-         - :term:`Attribute (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Entry value (conv. 696)`
-         - :term:`Record signature (conv. 696)`
-         - :term:`Reference catalog (conv. 696)`
+         - :term:`Attribute: Instance -- Value [conv. 696]`
+         - :term:`Record Set: Record -- Attribute Instance [conv. 696]`
+         - :term:`Record Set: Record -- Attribute Name [conv. 696]`
+         - :term:`Record Set: Record -- Signature [conv. 696]`
 
 
+   Record Set: Record -- Attribute Instance [conv. 696]
 
-   Reference catalog (conv. 696)
+      |is| an attribute instance
 
-      ~ is a data catalog whose records are connections between
-      records of other data catalogs. ~ contains one reference
-      attribute per connected data catalog and may contain
-      attributes of its own.
-
-      .. admonition:: Reasoning
-
-         The perspective keeps a connection apart from both
-         sides: neither side has to be chosen in advance as its
-         owner, and the connection can carry findings of its
-         own, such as the price a dealer asks for a car model.
+      |obeys| must carry the signature of the record
 
       .. seealso::
 
-         - :term:`Attribute (conv. 696)`
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Reference attribute (conv. 696)`
+         - :term:`Attribute: Instance [conv. 696]`
+         - :term:`Attribute: Instance -- Signature [conv. 696]`
+         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
 
 
+   Record Set: Record -- Attribute Name [conv. 696]
 
-   Signature length (conv. 696)
+      |is| an attribute name
 
-      ~ is the minimum number of characters from the signature
-      vocabulary that a record signature must contain. A
-      protocol may require an exact length.
+      |contributes| record: by marking where nothing is
+      known, when its attribute holds no attribute
+      instance for the record
 
-      .. admonition:: Reasoning
-
-         A record signature is stable only if it is unique, and
-         a record signature is chosen without looking at the
-         existing data. The ~ must therefore make an accidental
-         collision negligible for the expected number of
-         records, given the size of the signature vocabulary.
+      |obeys| must be present for every attribute of
+      the data catalog, whether or not the attribute
+      holds an attribute instance for the record
 
       .. seealso::
 
-         - :term:`Default signature length (conv. 696)`
-         - :term:`Record signature (conv. 696)`
-         - :term:`Signature vocabulary (conv. 696)`
-         - :term:`Stable record signature (conv. 696)`
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Name [conv. 696]`
+         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Record: Attribute Name -- Null [conv. 696]`
 
 
+   Signature [conv. 696]
 
-   Signature vocabulary (conv. 696)
+      |is| a token
 
-      ~ is a set of unique non-whitespace characters that
-      constitute a record signature.
+      |contributes|
+
+         - record: by identifying it within its data
+           catalog
+         - attribute instance: by tying its value to a
+           record
+
+      |obeys|
+
+         - must consist only of characters from the
+           signature vocabulary
+         - must have exactly the length that a
+           conforming practice defines for signatures
+         - must be stable
+         - must be obtainable without consulting existing
+           signatures
+         - must be long enough to make an accidental
+           collision negligible for the expected number
+           of records
+
+      .. seealso::
+
+         - :term:`Attribute: Instance -- Signature [conv. 696]`
+         - :term:`Record Set: Record -- Signature [conv. 696]`
+         - :term:`Signature: Stable [conv. 696]`
+         - :term:`Signature: Vocabulary [conv. 696]`
+         - :term:`Token [conv. 696]`
+         - :term:`Token: Length [conv. 696]`
+
+
+   Record Set: Record -- Signature [conv. 696]
+
+      |is| a signature
+
+      |obeys| must be unique across all records of a
+      data catalog
+
+      .. seealso::
+
+         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Signature [conv. 696]`
+
+
+   Attribute: Instance -- Signature [conv. 696]
+
+      |is| a signature
+
+      |obeys|
+
+         - must appear in no more than one attribute
+           instance of its attribute
+
+      .. seealso::
+
+         - :term:`Attribute [conv. 696]`
+         - :term:`Attribute: Instance [conv. 696]`
+         - :term:`Attribute: Instance -- Separator [conv. 696]`
+         - :term:`Signature [conv. 696]`
+
+
+   Token: Length [conv. 696]
+
+      |is| a number
+
+      |contributes|
+
+         - attribute code: by fixing how many characters
+           it has
+         - signature: by fixing how many characters it
+           has
+
+      .. seealso::
+
+         - :term:`Attribute: Code [conv. 696]`
+         - :term:`Signature [conv. 696]`
+	 - :term:`Token [conv. 696]`
+
+
+   Data Catalog: Record Set [conv. 696]
+
+      |is| a set
+
+      |contributes| data catalog: by deciding which
+      records belong in it
+
+      |includes|
+
+         - records
+
+      |obeys|
+
+         - must exist within one data catalog
+         - must hold records of one kind only
+
+      .. seealso::
+
+	 - :term:`Data Catalog [conv. 696]`
+	 - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+	 - :term:`Record Set: Record -- Signature [conv. 696]`
+
+   Signature: Vocabulary [conv. 696]
+
+      |is| a set of unique non-whitespace characters
+
+      |contributes| signature: by limiting the
+      characters it may contain
+
+      |obeys|
+
+         - must contain no digits
+         - must be defined by a conforming practice
 
       .. important::
 
-         ~ must not include any character of the effective
-         component separator.
+         A token made only of digits is easily read as a
+         number: tools drop its leading zeros, and people
+         and agents assume an order that the token must not
+         have.
 
       .. seealso::
 
-         - :term:`Component separator (conv. 696)`
-         - :term:`Default signature vocabulary (conv. 696)`
-         - :term:`Effective value (conv. 696)`
-         - :term:`Record signature (conv. 696)`
+         - :term:`Attribute: Instance -- Separator [conv. 696]`
+         - :term:`Signature [conv. 696]`
 
 
+   Stable [conv. 696]
 
-   Stable attribute code (conv. 696)
+      |is| a property
 
-      ~ is a property of an attribute code: the attribute code
-      **must not** be associated with any meaningful
-      information, so that there is never a reason to update
-      the attribute code to catch up with attribute updates.
+      |contributes| by keeping references to each of the
+      following valid while the data changes:
 
-      The only property permitted for a ~ is `uniqueness`:
-      within an attribute catalog, no attribute code may be
-      associated with more than one attribute name.
+         - attribute code
+         - data catalog name
+         - signature
 
-         .. include:: ./partials/ordered-not-stable.txt
-
-      .. seealso::
-
-         - :term:`Attribute catalog (conv. 696)`
-         - :term:`Attribute code (conv. 696)`
-         - :term:`Attribute name (conv. 696)`
-
-
-
-   Stable record signature (conv. 696)
-
-      ~ is a property of a record signature: the record
-      signature **must not** be associated with any meaningful
-      information, so that there is never a reason to update
-      the record signature to catch up with data updates.
-
-      The only property permitted for a ~ is `uniqueness`:
-      within a data catalog, a record signature identifies no
-      more than one record.
-
-         .. include:: ./partials/ordered-not-stable.txt
-
-      .. admonition:: Reasoning
-
-         The perspective leaves uniqueness to whoever builds on
-         the design. This convention requires it: a reference
-         catalog pairs the attribute entries of its reference
-         attributes by record signature, and pairing is only
-         possible if a record signature identifies one record.
-         Requiring `uniqueness` in every data catalog keeps
-         reference catalogs structurally identical to all other
-         data catalogs.
+      |obeys| must not be associated with any meaningful
+      information, so that there is never a reason to
+      update it when the data changes
 
       .. seealso::
 
-         - :term:`Data catalog (conv. 696)`
-         - :term:`Record signature (conv. 696)`
-         - :term:`Reference attribute (conv. 696)`
-         - :term:`Reference catalog (conv. 696)`
+         - :term:`Attribute: Code -- Stable [conv. 696]`
+         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Signature: Stable [conv. 696]`
+
+
+   Attribute: Code -- Stable [conv. 696]
+
+      |is| the stable property of an attribute code
+
+      |contributes| attribute: by letting its name
+      change without renaming its file
+
+      .. seealso::
+
+         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Attribute: Code [conv. 696]`
+         - :term:`Attribute: Name [conv. 696]`
+	 - :term:`Data Catalog [conv. 696]`
+	 - :term:`Stable [conv. 696]`
+
+
+   Signature: Stable [conv. 696]
+
+      |is| the stable property of a signature
+
+      |contributes| relation catalog: by keeping
+      connections valid while records change
+
+      .. seealso::
+
+         - :term:`Signature [conv. 696]`
+         - :term:`Stable [conv. 696]`
+         - :term:`Relation Attribute [conv. 696]`
+         - :term:`Relation Catalog [conv. 696]`
+
+Methods
+============================================================
+
+.. glossary::
+   :sorted:
+
+   Organize Data [conv. 696]
+
+      1. data library: initialize
+      #. attribute catalog: initialize and set up
+      #. registry catalog: initialize and set up
+      #. data catalogs: create
+      #. attributes: register
+      #. attributes: create
+      #. attribute instances: add
+      #. relation catalogs: create for each many-to-many
+         relation
+
+      .. seealso::
+
+         - :term:`Attribute: Create [conv. 696]`
+         - :term:`Attribute Catalog: Initialize [conv. 696]`
+         - :term:`Attribute Catalog: Set Up [conv. 696]`
+         - :term:`Attribute Instance: Add [conv. 696]`
+         - :term:`Data Catalog: Create [conv. 696]`
+         - :term:`Data Library: Initialize [conv. 696]`
+         - :term:`Registry Catalog: Initialize [conv. 696]`
+         - :term:`Registry Catalog: Set Up [conv. 696]`
+         - :term:`Relation Catalog: Create [conv. 696]`
+
+
+   Data Library: Initialize [conv. 696]
+
+      1. data library: create
+
+
+   Attribute Catalog: Initialize [conv. 696]
+
+      |do|
+
+         - data library: check that it has been initialized
+         - attribute catalog: create in the data library
+
+      .. seealso::
+
+         - :term:`Data Library: Initialize [conv. 696]`
+
+
+   Attribute Catalog: Set Up [conv. 696]
+
+      1. attribute codes: construct for the code, name,
+         definition and data source attributes
+      #. attributes: create the code, name, definition
+         and data source attributes
+      #. attribute codes: add to the code attribute, one
+         record for each of the four attributes
+      #. attribute names: add to the name attribute, for
+         the same records
+      #. attribute definitions: add to the definition
+         attribute, for the same records
+
+      .. seealso::
+
+         - :term:`Attribute: Create [conv. 696]`
+         - :term:`Attribute Code: Construct [conv. 696]`
+         - :term:`Attribute Instance: Add [conv. 696]`
+
+
+   Registry Catalog: Initialize [conv. 696]
+
+      1. registry catalog: create in the data library
+
+
+   Registry Catalog: Set Up [conv. 696]
+
+      1. attributes: register the catalog name attribute
+         and the title attribute
+      #. attributes: create the catalog name attribute
+         and the title attribute
+      #. data catalogs: register the registry catalog and
+         the attribute catalog
+      #. attribute instance: add to the data source
+         attribute, making the registry catalog the data
+         source of the data source attribute
+
+      .. seealso::
+
+         - :term:`Attribute: Create [conv. 696]`
+         - :term:`Attribute Instance: Add [conv. 696]`
+
+
+   Data Catalog: Create [conv. 696]
+
+      1. data catalog name: choose by the naming
+         convention of the conforming practice
+      #. data catalog: add to the data library under that
+         name
+      #. data catalog: register
+
+
+   Attribute: Create [conv. 696]
+
+      1. attribute: add to its data catalog under its
+         attribute code
+
+
+   Attribute Instance: Add [conv. 696]
+
+      1. signature: find the signature of the record, or
+         construct one for a new record
+      #. value: verify against the data type of the
+         attribute
+      #. attribute instance: compose from that signature,
+         the separator and the value
+      #. attribute instance: add to the attribute after
+         an attribute separator, unless the attribute
+         already holds an attribute instance with that
+         signature
+
+      .. seealso::
+
+         - :term:`Signature: Construct [conv. 696]`
+
+
+   Relation Catalog: Create [conv. 696]
+
+      1. data catalog: create
+      #. relation attributes: register, one for each
+         connected data catalog
+      #. relation attributes: create
+
+      .. seealso::
+
+         - :term:`Attribute: Create [conv. 696]`
+         - :term:`Data Catalog: Create [conv. 696]`
+
+
+   Attribute Code: Construct [conv. 696]
+
+      1. attribute code: draw at random from the
+         attribute code vocabulary
+      #. attribute code: draw again while the code
+         attribute already holds it
+
+
+   Signature: Construct [conv. 696]
+
+      1. signature: draw at random from the signature
+         vocabulary
+
+
+   Attribute: Validate [conv. 696]
+
+      1. validation rules: apply each to the attribute
+      #. attribute: treat as invalid when one of them is
+         not met
+
+
+   Attribute Instance: Validate [conv. 696]
+
+      1. validation rules: apply each to the attribute
+         instance
+      #. attribute instance: treat as invalid when one of
+         them is not met
+
+
+   Attribute: Read [conv. 696]
+
+      1. attribute: validate
+      #. attribute instances: read
+      #. attribute instances: validate
+
+      .. seealso::
+
+         - :term:`Attribute Instance: Validate [conv. 696]`
+         - :term:`Attribute: Validate [conv. 696]`
+
+
+   Value: Read [conv. 696]
+
+      1. attribute: read
+      #. attribute instance: find the one that carries
+         the signature of the record
+      #. value: take from that attribute instance, or
+         take nothing when the attribute holds no
+         attribute instance for the record
+
+      .. seealso::
+
+         - :term:`Attribute: Read [conv. 696]`
+
+
+   Record: Read [conv. 696]
+
+      1. attributes: read every attribute of the data
+         catalog
+      #. attribute names: look up in the attribute
+         catalog by attribute code
+      #. values: take, for each attribute, the one that
+         carries the signature of the record
+      #. record: assemble from the signature, the
+         attribute names and the values, leaving nothing
+         under an attribute name that has no value
+
+      .. seealso::
+
+         - :term:`Attribute: Read [conv. 696]`
+         - :term:`Value: Read [conv. 696]`
+
+
+   Record Set: Read [conv. 696]
+
+      1. attributes: read every attribute of the data
+         catalog
+      #. signatures: collect from all their attribute
+         instances
+      #. records: read one for each signature
+
+      .. seealso::
+
+         - :term:`Attribute: Read [conv. 696]`
+         - :term:`Record: Read [conv. 696]`
 
 
 
@@ -647,3 +1161,4 @@ Definitions
 
 .. include:: ./variables/common.txt
 .. include:: ./variables/names.txt
+.. include:: ./variables/guards.txt

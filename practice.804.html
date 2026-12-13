@@ -1,0 +1,409 @@
+<!DOCTYPE html>
+<html lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta property="og:title" content="Keel Symbolic Notation" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="practice.804.html" />
+<meta property="og:site_name" content="Writing Precisely" />
+<meta property="og:description" content="Purpose This practice states how spellings of Symbolic Notation for Records are written in documents: how they are marked in text, how symbols are told apart from literals, and how an implementatio..." />
+<meta property="og:image:width" content="1146" />
+<meta property="og:image:height" content="600" />
+<meta property="og:image" content="_images/social_previews/summary_practice.804_9dc9ad9e.png" />
+<meta property="og:image:alt" content="Purpose This practice states how spellings of Symbolic Notation for Records are written in documents: how they are marked in text, how symbols are told apart from literals, and how an implementatio..." />
+<meta name="description" content="Purpose This practice states how spellings of Symbolic Notation for Records are written in documents: how they are marked in text, how symbols are told apart from literals, and how an implementatio..." />
+<meta name="twitter:card" content="summary_large_image" />
+<title>Keel Symbolic Notation - Writing • Precisely</title><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="prev" title="Lab69" href="practice.681.html"><script data-cfasync="false">(function(){
+    const m = localStorage.getItem("breeze-mode") || "auto";
+    const d = document.documentElement.dataset;
+    d.mode = m;
+    d.theme = m === "auto"
+      ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+      : m;
+  })();
+  </script><link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" /><link rel="stylesheet" type="text/css" href="_static/styles/breeze.css?v=7c62c100" /><script defer="defer" src="_static/scripts/breeze.js?v=dac9f8c6"></script></head>
+<body>
+  
+  
+  <div class="bz-skip-to-content"><a href="#bz-main-content">Skip to main content</a></div><header class="bz-header-main">
+  <div class="bz-header-start"><a class="bz-header-brand" href="index.html">
+  
+  
+  <span>Writing • Precisely</span>
+</a>
+  </div>
+  <div class="bz-header-end"><div id="docsearch" class="bz-search-button">
+  <a
+    href="search.html#q"
+    aria-label="Search the docs"
+    data-tooltip="Search the docs"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 -1 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+      />
+    </svg>
+    <span>Search</span>
+    <kbd>Ctrl+K</kbd>
+  </a>
+</div><div class="bz-theme-switcher">
+  <button aria-label="Switch theme" data-tooltip="Switch theme">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-light" fill="currentColor">
+      <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0ZM3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8Zm13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8Zm-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13Zm3.536-1.464a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-dark" fill="currentColor">
+      <path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z"></path>
+    </svg>
+  </button>
+</div>
+  </div>
+</header><nav class="bz-header-tabs" aria-label="Primary Navigation"><label
+  class="bz-sidebar-primary-toggle"
+  for="bz-sidebar-primary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle site navigation"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75h16.5M3.75 12H12m-8.25 5.25h12.5"
+    />
+  </svg>
+</label><ul><li class="toctree-l1"><a class="reference internal" href="index.perspective.html">Perspectives</a></li><li class="toctree-l1"><a class="reference internal" href="index.proposition.html">Propositions</a></li><li class="toctree-l1"><a class="reference internal" href="index.convention.html">Conventions</a></li><li class="toctree-l1 current"><a class="reference internal" href="index.practice.html">Practices</a></li></ul><div class="bz-dropdown">
+    <button aria-haspopup="true" aria-expanded="false">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+        >
+          <circle cx="12" cy="12" r="1" />
+          <circle cx="19" cy="12" r="1" />
+          <circle cx="5" cy="12" r="1" />
+        </g>
+      </svg>
+    </button>
+    <ul role="menu" aria-hidden="true"></ul>
+  </div>
+</nav><hr class="bz-header-hr">
+  <div class="bz-content"><aside class="bz-sidebar-primary" data-drawer="bz-sidebar-primary">
+  
+  
+    <nav class="bz-sidebar-nav" aria-label="Section Navigation"><ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="practice.715.html">Term Lattice</a></li>
+<li class="toctree-l1"><a class="reference internal" href="practice.277.html">Keel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="practice.681.html">Lab69</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Keel Symbolic Notation</a></li>
+</ul>
+</nav>
+  
+
+</aside><main id="bz-main-content"><header class="bz-article-header">
+  
+  
+    <nav class="bz-breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li class="bz-breadcrumbs-home">
+      <a href="index.html" aria-label="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8.543 2.232a.75.75 0 0 0-1.085 0l-5.25 5.5A.75.75 0 0 0 2.75 9H4v4a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1a1 1 0 1 1 2 0v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1V9h1.25a.75.75 0 0 0 .543-1.268l-5.25-5.5Z" />
+        </svg>
+      </a>
+    </li><li class="bz-breadcrumbs-parent">
+      <a href="index.practice.html">Practices</a>
+    </li><li class="bz-breadcrumbs-current">
+      <span>Keel Symbolic Notation</span>
+    </li>
+  </ol>
+</nav>
+  
+<label
+  class="bz-sidebar-secondary-toggle"
+  for="bz-sidebar-secondary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle table of contents"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75H20.25 M11.25 12H20.25 M7.75 17.25H20.25"
+    />
+  </svg>
+</label></header><article class="bz-article-main" role="main"><div class="bz-page-actions" role="group" aria-label="Page actions">
+  <button data-copy-source="_sources/practice.804.rst.txt">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+    <span>Copy page</span>
+  </button>
+  <div class="bz-dropdown">
+    <button
+      aria-label="More actions"
+      aria-haspopup="true"
+      aria-expanded="false"
+    ></button>
+    <ul role="menu" aria-hidden="true">
+      <li>
+        <a href="#" role="menuitem" data-copy-source="_sources/practice.804.rst.txt">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+          <span>Copy page</span>
+        </a>
+      </li>
+      <li>
+        <a href="_sources/practice.804.rst.txt" role="menuitem" class="bz-page-actions-external" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3a2 2 0 0 1 2-2h9.982a2 2 0 0 1 1.414.586l4.018 4.018A2 2 0 0 1 21 7.018V21a2 2 0 0 1-2 2H4.75a.75.75 0 0 1 0-1.5H19a.5.5 0 0 0 .5-.5V8.5h-4a2 2 0 0 1-2-2v-4H5a.5.5 0 0 0-.5.5v6.25a.75.75 0 0 1-1.5 0Zm12-.5v4a.5.5 0 0 0 .5.5h4a.5.5 0 0 0-.146-.336l-4.018-4.018A.5.5 0 0 0 15 2.5Z"></path><path d="M4.53 12.24a.75.75 0 0 1-.039 1.06l-2.639 2.45 2.64 2.45a.75.75 0 1 1-1.022 1.1l-3.23-3a.75.75 0 0 1 0-1.1l3.23-3a.75.75 0 0 1 1.06.04Zm3.979 1.06a.75.75 0 1 1 1.02-1.1l3.231 3a.75.75 0 0 1 0 1.1l-3.23 3a.75.75 0 1 1-1.021-1.1l2.639-2.45-2.64-2.45Z"></path></svg>
+          <span>View source</span>
+        </a>
+      </li></ul>
+  </div>
+</div><section id="keel-symbolic-notation">
+<span id="writing-precisely-practice-804"></span><h1>Keel Symbolic Notation<a class="headerlink" href="#keel-symbolic-notation" title="Link to this heading">#</a></h1>
+<blockquote class="highlights">
+<div><p>Purpose</p>
+<p>This practice states how spellings of
+<a class="reference internal" href="convention.162.html#writing-precisely-convention-162"><span class="std std-ref">Symbolic Notation for Records</span></a> are written in
+documents: how they are marked in text, how symbols are
+told apart from literals, and how an implementation
+spells its records with its own separators.</p>
+<p>It implements <a class="reference internal" href="proposition.313.html#writing-precisely-proposition-313"><span class="std std-ref">Simple Data Storage Model</span></a>
+through <a class="reference internal" href="convention.162.html#writing-precisely-convention-162"><span class="std std-ref">Symbolic Notation for Records</span></a>.</p>
+</div></blockquote>
+<section id="definitions">
+<h2>Definitions<a class="headerlink" href="#definitions" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Implementation-Spelling-pr.-804">Implementation Spelling [pr. 804]<a class="headerlink" href="#term-Implementation-Spelling-pr.-804" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a spelling in which the separators are written
+as literals: the concrete separators of one
+implementation, while names and values stay symbols</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must name the implementation whose separators it
+uses</p></li>
+<li><p>may leave out the symbol of the primary separator
+when that separator is the end of a line</p></li>
+</ul>
+</div></blockquote>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 40.0%" />
+<col style="width: 60.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Spelling</p></th>
+<th class="head"><p>Implementation spelling in Keel</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">NTV$</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">|</span> <span class="pre">V</span></code></p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">NT$</span> <span class="pre">TV$</span> <span class="pre">T$</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">|</span></code>, then <code class="docutils literal notranslate"><span class="pre">|</span> <span class="pre">V</span></code>, then <code class="docutils literal notranslate"><span class="pre">|</span></code></p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">NTTV$</span></code></p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">||</span> <span class="pre">V</span></code></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Literal-pr.-804"><span class="xref std std-term">Literal [pr. 804]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Spelling-pr.-804"><span class="xref std std-term">Spelling [pr. 804]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Literal-pr.-804">Literal [pr. 804]<a class="headerlink" href="#term-Literal-pr.-804" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a literal</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be one of the following:</p>
+<ul>
+<li><p>a word or phrase in lower case, such as
+<code class="docutils literal notranslate"><span class="pre">seq</span> <span class="pre">name</span></code> or <code class="docutils literal notranslate"><span class="pre">item</span> <span class="pre">1</span></code></p></li>
+<li><p>a concrete separator of an implementation, such
+as <code class="docutils literal notranslate"><span class="pre">|</span></code></p></li>
+<li><p>a number</p></li>
+</ul>
+</li>
+<li><p>must not be a capital <code class="docutils literal notranslate"><span class="pre">N</span></code>, <code class="docutils literal notranslate"><span class="pre">V</span></code> or <code class="docutils literal notranslate"><span class="pre">T</span></code> on its
+own, or a <code class="docutils literal notranslate"><span class="pre">$</span></code> on its own</p></li>
+<li><p>must keep the whitespace inside it</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition-example admonition">
+<p class="admonition-title">Example</p>
+<p><code class="docutils literal notranslate"><span class="pre">seq</span> <span class="pre">id</span> <span class="pre">T</span> <span class="pre">123</span> <span class="pre">$</span></code> spells a record whose name is
+<code class="docutils literal notranslate"><span class="pre">seq</span> <span class="pre">id</span></code> and whose value is <code class="docutils literal notranslate"><span class="pre">123</span></code>.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.162.html#term-Literal-conv.-162"><span class="xref std std-term">Literal [conv. 162]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.162.html#term-Symbol-conv.-162"><span class="xref std std-term">Symbol [conv. 162]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Spelling-pr.-804">Spelling [pr. 804]<a class="headerlink" href="#term-Spelling-pr.-804" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a spelling</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be written as an inline literal in running
+text: <code class="docutils literal notranslate"><span class="pre">NTV$</span></code></p></li>
+<li><p>may hold whitespace between symbols for
+alignment; that whitespace is not part of the
+spelling</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.162.html#term-Spelling-conv.-162"><span class="xref std std-term">Spelling [conv. 162]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Spelling-Sequence-pr.-804">Spelling Sequence [pr. 804]<a class="headerlink" href="#term-Spelling-Sequence-pr.-804" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a spelling sequence</p>
+<p><strong>OBEYS</strong>: may separate its spellings with a single space:
+<code class="docutils literal notranslate"><span class="pre">NT$</span> <span class="pre">T$</span></code></p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.162.html#term-Spelling-Sequence-conv.-162"><span class="xref std std-term">Spelling Sequence [conv. 162]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="methods">
+<h2>Methods<a class="headerlink" href="#methods" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Implementation-Spelling-Write-pr.-804">Implementation Spelling: Write [pr. 804]<a class="headerlink" href="#term-Implementation-Spelling-Write-pr.-804" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>record: spell by the notation – as {spelling}</p></li>
+<li><p>each separator symbol in {spelling}: replace with
+the concrete separator of the implementation</p></li>
+<li><p>primary separator symbol: leave out when the
+implementation ends a record with the end of a
+line</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Implementation-Spelling-pr.-804"><span class="xref std std-term">Implementation Spelling [pr. 804]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.162.html#term-Record-Spell-conv.-162"><span class="xref std std-term">Record: Spell [conv. 162]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="h-ref">
+<h2>+ References<a class="headerlink" href="#h-ref" title="Link to this heading">#</a></h2>
+<p class="rubric">Basis</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.162.html#writing-precisely-convention-162"><span class="std std-ref">Symbolic Notation for Records</span></a></p></li>
+<li><p><a class="reference internal" href="proposition.313.html#writing-precisely-proposition-313"><span class="std std-ref">Simple Data Storage Model</span></a></p></li>
+</ul>
+<p class="rubric">Used by</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="practice.277.html#writing-precisely-practice-277"><span class="std std-ref">Keel</span></a></p></li>
+</ul>
+</section>
+<section id="h-page-info">
+<h2>+ Page Info<a class="headerlink" href="#h-page-info" title="Link to this heading">#</a></h2>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 75.0%" />
+<col style="width: 25.0%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><p>Version</p></td>
+<td><p>0.1</p></td>
+</tr>
+<tr class="row-even"><td><p>Revision</p></td>
+<td><p>2026-12-13</p></td>
+</tr>
+<tr class="row-odd"><td><p>Written.by</p></td>
+<td><p>Borys Belinsky (<a class="reference external" href="mailto:borys&#46;belinsky&#37;&#52;&#48;protonmail&#46;com">borys<span>&#46;</span>belinsky<span>&#64;</span>protonmail<span>&#46;</span>com</a>)</p></td>
+</tr>
+<tr class="row-even"><td><p>Assisted.by</p></td>
+<td><p>Anthropic Claude, Opus 5.5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+</article><footer class="bz-article-footer">
+  
+  
+    <nav class="bz-related-pages" aria-label="Related pages navigation"><a class="bz-related-pages-previous" href="practice.681.html" rel="prev">
+    <span>Previous</span><span class="bz-related-pages-title">Lab69</span></a></nav>
+  
+
+</footer><aside class="bz-sidebar-secondary" data-drawer="bz-sidebar-secondary">
+  
+  
+    <nav class="bz-sidebar-toc" aria-label="Table of contents">
+  <p>On this page</p><ul>
+<li><a class="reference internal" href="#definitions">Definitions</a></li>
+<li><a class="reference internal" href="#methods">Methods</a></li>
+<li><a class="reference internal" href="#h-ref">+ References</a></li>
+<li><a class="reference internal" href="#h-page-info">+ Page Info</a></li>
+</ul></nav>
+  
+    
+
+
+  
+    
+  
+    
+  
+
+</aside></main>
+  </div>
+<footer class="bz-footer">
+  <div class="bz-footer-copyright"><p class="bz-copyright">© Copyright 2026 Borys Belinsky (borys.belinsky@protonmail.com). Content licensed under CC BY 4.0.</p><p>
+    
+    
+    
+      Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a href="https://github.com/aksiome/breeze">Breeze theme</a>.
+    
+  </p>
+</div>
+</footer><a href="#" class="bz-back-to-top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>
+    </svg>
+    <span>Back to top</span>
+  </a>
+  <label class="bz-overlay bz-overlay-primary" for="bz-sidebar-primary"></label>
+  <label class="bz-overlay bz-overlay-secondary" for="bz-sidebar-secondary"></label>
+  <input type="checkbox" name="bz-sidebar-primary" id="bz-sidebar-primary" aria-label="Toggle section navigation">
+  <input type="checkbox" name="bz-sidebar-secondary" id="bz-sidebar-secondary" aria-label="Toggle table of contents"><script src="_static/documentation_options.js?v=5929fcd5"></script><script src="_static/doctools.js?v=fd6eb6e6"></script><script src="_static/sphinx_highlight.js?v=6ffebe34"></script></body>
+</html>

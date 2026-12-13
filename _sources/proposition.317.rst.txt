@@ -14,7 +14,7 @@ Extracting Net Value of Text
    that the text claims to provide, in a form that suits the
    purpose of extraction.
 
-Context
+Capabilities
 ============================================================
 
 1. While evaluating a text, I can tell which terms the

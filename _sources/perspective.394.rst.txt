@@ -26,7 +26,7 @@ terms. The system owns them, but it does not own their
 definitions, which rest on what the reader already
 knows. Instead of defining foundation terms, the system
 introduces them in a dedicated, formalized space, using
-:term:`expected terms <Expected term (conv. 274)>` carefully
+:term:`expected terms <Expected Term [conv. 274]>` carefully
 chosen for this particular system. In this way, a closed
 term system gives them a stable base. Without it, foundation
 terms invite different readings, and since every other term

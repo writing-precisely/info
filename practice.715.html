@@ -1,0 +1,1642 @@
+<!DOCTYPE html>
+<html lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta property="og:title" content="Term Lattice" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="practice.715.html" />
+<meta property="og:site_name" content="Writing Precisely" />
+<meta property="og:description" content="Purpose This practice defines the term lattice: an implementation of the order defined in Document Types of a Closed Term System that prescribes the sections of each of its document types and the s..." />
+<meta property="og:image:width" content="1146" />
+<meta property="og:image:height" content="600" />
+<meta property="og:image" content="_images/social_previews/summary_practice.715_213edf95.png" />
+<meta property="og:image:alt" content="Purpose This practice defines the term lattice: an implementation of the order defined in Document Types of a Closed Term System that prescribes the sections of each of its document types and the s..." />
+<meta name="description" content="Purpose This practice defines the term lattice: an implementation of the order defined in Document Types of a Closed Term System that prescribes the sections of each of its document types and the s..." />
+<meta name="twitter:card" content="summary_large_image" />
+<title>Term Lattice - Writing • Precisely</title><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Keel" href="practice.277.html"><link rel="prev" title="Practices" href="index.practice.html"><script data-cfasync="false">(function(){
+    const m = localStorage.getItem("breeze-mode") || "auto";
+    const d = document.documentElement.dataset;
+    d.mode = m;
+    d.theme = m === "auto"
+      ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+      : m;
+  })();
+  </script><link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" /><link rel="stylesheet" type="text/css" href="_static/styles/breeze.css?v=7c62c100" /><script defer="defer" src="_static/scripts/breeze.js?v=dac9f8c6"></script></head>
+<body>
+  
+  
+  <div class="bz-skip-to-content"><a href="#bz-main-content">Skip to main content</a></div><header class="bz-header-main">
+  <div class="bz-header-start"><a class="bz-header-brand" href="index.html">
+  
+  
+  <span>Writing • Precisely</span>
+</a>
+  </div>
+  <div class="bz-header-end"><div id="docsearch" class="bz-search-button">
+  <a
+    href="search.html#q"
+    aria-label="Search the docs"
+    data-tooltip="Search the docs"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 -1 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+      />
+    </svg>
+    <span>Search</span>
+    <kbd>Ctrl+K</kbd>
+  </a>
+</div><div class="bz-theme-switcher">
+  <button aria-label="Switch theme" data-tooltip="Switch theme">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-light" fill="currentColor">
+      <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0ZM3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8Zm13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8Zm-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13Zm3.536-1.464a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-dark" fill="currentColor">
+      <path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z"></path>
+    </svg>
+  </button>
+</div>
+  </div>
+</header><nav class="bz-header-tabs" aria-label="Primary Navigation"><label
+  class="bz-sidebar-primary-toggle"
+  for="bz-sidebar-primary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle site navigation"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75h16.5M3.75 12H12m-8.25 5.25h12.5"
+    />
+  </svg>
+</label><ul><li class="toctree-l1"><a class="reference internal" href="index.perspective.html">Perspectives</a></li><li class="toctree-l1"><a class="reference internal" href="index.proposition.html">Propositions</a></li><li class="toctree-l1"><a class="reference internal" href="index.convention.html">Conventions</a></li><li class="toctree-l1 current"><a class="reference internal" href="index.practice.html">Practices</a></li></ul><div class="bz-dropdown">
+    <button aria-haspopup="true" aria-expanded="false">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+        >
+          <circle cx="12" cy="12" r="1" />
+          <circle cx="19" cy="12" r="1" />
+          <circle cx="5" cy="12" r="1" />
+        </g>
+      </svg>
+    </button>
+    <ul role="menu" aria-hidden="true"></ul>
+  </div>
+</nav><hr class="bz-header-hr">
+  <div class="bz-content"><aside class="bz-sidebar-primary" data-drawer="bz-sidebar-primary">
+  
+  
+    <nav class="bz-sidebar-nav" aria-label="Section Navigation"><ul class="current">
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Term Lattice</a></li>
+<li class="toctree-l1"><a class="reference internal" href="practice.277.html">Keel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="practice.681.html">Lab69</a></li>
+<li class="toctree-l1"><a class="reference internal" href="practice.804.html">Keel Symbolic Notation</a></li>
+</ul>
+</nav>
+  
+
+</aside><main id="bz-main-content"><header class="bz-article-header">
+  
+  
+    <nav class="bz-breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li class="bz-breadcrumbs-home">
+      <a href="index.html" aria-label="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8.543 2.232a.75.75 0 0 0-1.085 0l-5.25 5.5A.75.75 0 0 0 2.75 9H4v4a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1a1 1 0 1 1 2 0v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1V9h1.25a.75.75 0 0 0 .543-1.268l-5.25-5.5Z" />
+        </svg>
+      </a>
+    </li><li class="bz-breadcrumbs-parent">
+      <a href="index.practice.html">Practices</a>
+    </li><li class="bz-breadcrumbs-current">
+      <span>Term Lattice</span>
+    </li>
+  </ol>
+</nav>
+  
+<label
+  class="bz-sidebar-secondary-toggle"
+  for="bz-sidebar-secondary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle table of contents"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75H20.25 M11.25 12H20.25 M7.75 17.25H20.25"
+    />
+  </svg>
+</label></header><article class="bz-article-main" role="main"><div class="bz-page-actions" role="group" aria-label="Page actions">
+  <button data-copy-source="_sources/practice.715.rst.txt">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+    <span>Copy page</span>
+  </button>
+  <div class="bz-dropdown">
+    <button
+      aria-label="More actions"
+      aria-haspopup="true"
+      aria-expanded="false"
+    ></button>
+    <ul role="menu" aria-hidden="true">
+      <li>
+        <a href="#" role="menuitem" data-copy-source="_sources/practice.715.rst.txt">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+          <span>Copy page</span>
+        </a>
+      </li>
+      <li>
+        <a href="_sources/practice.715.rst.txt" role="menuitem" class="bz-page-actions-external" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3a2 2 0 0 1 2-2h9.982a2 2 0 0 1 1.414.586l4.018 4.018A2 2 0 0 1 21 7.018V21a2 2 0 0 1-2 2H4.75a.75.75 0 0 1 0-1.5H19a.5.5 0 0 0 .5-.5V8.5h-4a2 2 0 0 1-2-2v-4H5a.5.5 0 0 0-.5.5v6.25a.75.75 0 0 1-1.5 0Zm12-.5v4a.5.5 0 0 0 .5.5h4a.5.5 0 0 0-.146-.336l-4.018-4.018A.5.5 0 0 0 15 2.5Z"></path><path d="M4.53 12.24a.75.75 0 0 1-.039 1.06l-2.639 2.45 2.64 2.45a.75.75 0 1 1-1.022 1.1l-3.23-3a.75.75 0 0 1 0-1.1l3.23-3a.75.75 0 0 1 1.06.04Zm3.979 1.06a.75.75 0 1 1 1.02-1.1l3.231 3a.75.75 0 0 1 0 1.1l-3.23 3a.75.75 0 1 1-1.021-1.1l2.639-2.45-2.64-2.45Z"></path></svg>
+          <span>View source</span>
+        </a>
+      </li></ul>
+  </div>
+</div><section id="term-lattice">
+<span id="writing-precisely-practice-715"></span><h1>Term Lattice<a class="headerlink" href="#term-lattice" title="Link to this heading">#</a></h1>
+<blockquote class="highlights">
+<div><p>Purpose</p>
+<p>This practice defines the term lattice: an implementation
+of the order defined in <a class="reference internal" href="convention.433.html#writing-precisely-convention-433"><span class="std std-ref">Document Types of a Closed Term System</span></a>
+that prescribes the sections of each of its document types
+and the semantic load of each section.</p>
+</div></blockquote>
+<section id="definitions">
+<h2>Definitions<a class="headerlink" href="#definitions" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Action-pr.-715">Action [pr. 715]<a class="headerlink" href="#term-Action-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of a capability, introduced by “I can”</p>
+<p><strong>CONTRIBUTES</strong>: capability: by naming what the solution
+makes possible</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Answer-pr.-715">Answer [pr. 715]<a class="headerlink" href="#term-Answer-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a case study</p>
+<p><strong>CONTRIBUTES</strong>: case statement: by answering its
+questions</p>
+<p><strong>INCLUDES</strong>: topics</p>
+<p><strong>OBEYS</strong>: must be divided into topics, and the topics no
+further</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Case-Statement-pr.-715"><span class="xref std std-term">Case Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Case-Study-conv.-433"><span class="xref std std-term">Case Study [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Question-pr.-715"><span class="xref std std-term">Question [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Topic-pr.-715"><span class="xref std std-term">Topic [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Assumptions-pr.-715">Assumptions [pr. 715]<a class="headerlink" href="#term-Assumptions-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a proposition</p>
+<p><strong>CONTRIBUTES</strong>: proposition statement: by supporting it
+through requirements, permissions, restrictions and
+premises</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Permission-pr.-715"><span class="xref std std-term">Permission [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Premise-pr.-715"><span class="xref std std-term">Premise [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Proposition-conv.-433"><span class="xref std std-term">Proposition [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Proposition-Statement-pr.-715"><span class="xref std std-term">Proposition Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Requirement-pr.-715"><span class="xref std std-term">Requirement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Restriction-pr.-715"><span class="xref std std-term">Restriction [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Basis-pr.-715">Basis [pr. 715]<a class="headerlink" href="#term-Basis-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a document whose tier another document reads as
+its catalog of expected terms</p>
+<p><strong>OBEYS</strong>: must be listed under Basis in the references
+of the document that reads it</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Document-conv.-433"><span class="xref std std-term">Document [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.274.html#term-Expected-Term-conv.-274"><span class="xref std std-term">Expected Term [conv. 274]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Tier-conv.-433"><span class="xref std std-term">Tier [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Capabilities-pr.-715">Capabilities [pr. 715]<a class="headerlink" href="#term-Capabilities-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a proposition</p>
+<p><strong>CONTRIBUTES</strong>: proposition statement: by listing what
+its solution makes possible</p>
+<p><strong>INCLUDES</strong>: capabilities</p>
+<p><strong>OBEYS</strong>: must hold one capability per element</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Proposition-conv.-433"><span class="xref std std-term">Proposition [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Proposition-Statement-pr.-715"><span class="xref std std-term">Proposition Statement [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Capability-pr.-715">Capability [pr. 715]<a class="headerlink" href="#term-Capability-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an element of the capabilities</p>
+<p><strong>CONTRIBUTES</strong>: capabilities: by stating one thing the
+solution makes possible</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>situation</p></li>
+<li><p>action</p></li>
+<li><p>relief</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Action-pr.-715"><span class="xref std std-term">Action [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capabilities-pr.-715"><span class="xref std std-term">Capabilities [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relief-pr.-715"><span class="xref std std-term">Relief [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Situation-pr.-715"><span class="xref std std-term">Situation [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Case-Statement-pr.-715">Case Statement [pr. 715]<a class="headerlink" href="#term-Case-Statement-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the statement of a case study</p>
+<p><strong>INCLUDES</strong>: questions</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must hold one or more questions</p></li>
+<li><p>may begin with a prerequisite</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Case-Study-conv.-433"><span class="xref std std-term">Case Study [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Prerequisite-pr.-715"><span class="xref std std-term">Prerequisite [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Question-pr.-715"><span class="xref std std-term">Question [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Contributes-pr.-715">Contributes [pr. 715]<a class="headerlink" href="#term-Contributes-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a facet, introduced by <code class="docutils literal notranslate"><span class="pre">|contributes|</span></code></p>
+<p><strong>CONTRIBUTES</strong>: entry: by declaring how the term
+contributes to another term of the same system,
+written as “term: by …”</p>
+<p>See <a class="reference internal" href="perspective.672.html#writing-precisely-perspective-672"><span class="std std-ref">Closed Term System</span></a> for what a
+contribution is.</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Guard-pr.-715"><span class="xref std std-term">Guard [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Definitions-pr.-715">Definitions [pr. 715]<a class="headerlink" href="#term-Definitions-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a convention or a practice</p>
+<p><strong>INCLUDES</strong>: entries</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Convention-conv.-433"><span class="xref std std-term">Convention [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Practice-conv.-433"><span class="xref std std-term">Practice [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Dependency-pr.-715">Dependency [pr. 715]<a class="headerlink" href="#term-Dependency-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a term that a definition relies on to explain its
+own</p>
+<p><strong>OBEYS</strong>: must be identified in the definition by a
+pointer to the term’s entry</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Reliance-pr.-715"><span class="xref std std-term">Reliance [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-See-Also-pr.-715"><span class="xref std std-term">See Also [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.274.html#term-Term-conv.-274"><span class="xref std std-term">Term [conv. 274]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Do-pr.-715">Do [pr. 715]<a class="headerlink" href="#term-Do-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of a method, introduced by <code class="docutils literal notranslate"><span class="pre">|do|</span></code></p>
+<p><strong>INCLUDES</strong>: steps</p>
+<p><strong>OBEYS</strong>: must list its steps in order</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Guard-pr.-715"><span class="xref std std-term">Guard [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Method-pr.-715"><span class="xref std std-term">Method [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Step-pr.-715"><span class="xref std std-term">Step [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Entry-pr.-715">Entry [pr. 715]<a class="headerlink" href="#term-Entry-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an element of the definitions</p>
+<p><strong>CONTRIBUTES</strong>: definitions: by pairing a term with its
+definition, given as facets</p>
+<p><strong>INCLUDES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>term</p></li>
+<li><p>facets</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: may carry, before its see also facet, notes in
+<code class="docutils literal notranslate"><span class="pre">important</span></code> blocks and examples in <code class="docutils literal notranslate"><span class="pre">admonition</span></code>
+blocks</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Definitions-pr.-715"><span class="xref std std-term">Definitions [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-See-Also-pr.-715"><span class="xref std std-term">See Also [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.274.html#term-Term-conv.-274"><span class="xref std std-term">Term [conv. 274]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Example-pr.-715">Example [pr. 715]<a class="headerlink" href="#term-Example-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an element of the examples</p>
+<p><strong>CONTRIBUTES</strong>: practice: by showing its terms at work in
+one complete instance</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be introduced by a rubric that names what it
+shows</p></li>
+<li><p>must give the instance first, then explain it in
+the terms of the practice and its basis</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Examples-pr.-715"><span class="xref std std-term">Examples [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Practice-conv.-433"><span class="xref std std-term">Practice [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Examples-pr.-715">Examples [pr. 715]<a class="headerlink" href="#term-Examples-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a practice, between its definitions
+and its methods</p>
+<p><strong>INCLUDES</strong>: examples</p>
+<p><strong>OBEYS</strong>: may be left out</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Definitions-pr.-715"><span class="xref std std-term">Definitions [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Example-pr.-715"><span class="xref std std-term">Example [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Methods-pr.-715"><span class="xref std std-term">Methods [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Practice-conv.-433"><span class="xref std std-term">Practice [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Facet-pr.-715">Facet [pr. 715]<a class="headerlink" href="#term-Facet-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of an entry, introduced by a guard</p>
+<p><strong>CONTRIBUTES</strong>: entry: by stating one kind of information
+about the term</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must appear only where it applies to the term</p></li>
+<li><p>must follow the order is, contributes, includes,
+obeys, see also</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Contributes-pr.-715"><span class="xref std std-term">Contributes [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Guard-pr.-715"><span class="xref std std-term">Guard [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Includes-pr.-715"><span class="xref std std-term">Includes [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Is-pr.-715"><span class="xref std std-term">Is [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Obeys-pr.-715"><span class="xref std std-term">Obeys [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-See-Also-pr.-715"><span class="xref std std-term">See Also [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Finding-pr.-715">Finding [pr. 715]<a class="headerlink" href="#term-Finding-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an element of the findings</p>
+<p><strong>CONTRIBUTES</strong>: case study: by giving a verdict on one
+element of the basis</p>
+<p><strong>OBEYS</strong>: must point to the topic of the answer that
+supports it</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Answer-pr.-715"><span class="xref std std-term">Answer [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Findings-pr.-715"><span class="xref std std-term">Findings [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Topic-pr.-715"><span class="xref std std-term">Topic [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Verdict-pr.-715"><span class="xref std std-term">Verdict [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Findings-pr.-715">Findings [pr. 715]<a class="headerlink" href="#term-Findings-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a case study</p>
+<p><strong>INCLUDES</strong>: findings</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Case-Study-conv.-433"><span class="xref std std-term">Case Study [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Finding-pr.-715"><span class="xref std std-term">Finding [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Guard-pr.-715">Guard [pr. 715]<a class="headerlink" href="#term-Guard-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a marker in the source of a document, written as
+a substitution such as <code class="docutils literal notranslate"><span class="pre">|is|</span></code></p>
+<p><strong>CONTRIBUTES</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>entry: by introducing one of its facets</p></li>
+<li><p>method: by introducing one of its parts</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: must render in capitals, followed by a colon</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Do-pr.-715"><span class="xref std std-term">Do [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Impel-pr.-715"><span class="xref std std-term">Impel [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Method-pr.-715"><span class="xref std std-term">Method [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Impel-pr.-715">Impel [pr. 715]<a class="headerlink" href="#term-Impel-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of a method, introduced by <code class="docutils literal notranslate"><span class="pre">|impel|</span></code></p>
+<p><strong>CONTRIBUTES</strong>: method: by listing the procedures it
+enables</p>
+<p><strong>OBEYS</strong>: may be left out when the method enables no
+procedure</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Do-pr.-715"><span class="xref std std-term">Do [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Guard-pr.-715"><span class="xref std std-term">Guard [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Method-pr.-715"><span class="xref std std-term">Method [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Includes-pr.-715">Includes [pr. 715]<a class="headerlink" href="#term-Includes-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a facet, introduced by <code class="docutils literal notranslate"><span class="pre">|includes|</span></code></p>
+<p><strong>CONTRIBUTES</strong>: entry: by listing the defined terms
+without which the term cannot be initialized</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Guard-pr.-715"><span class="xref std std-term">Guard [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Is-pr.-715">Is [pr. 715]<a class="headerlink" href="#term-Is-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a facet, introduced by <code class="docutils literal notranslate"><span class="pre">|is|</span></code></p>
+<p><strong>CONTRIBUTES</strong>: entry: by naming what kind of thing the
+term is in practical terms, not in the terms of a
+strict definition</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Guard-pr.-715"><span class="xref std std-term">Guard [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Method-pr.-715">Method [pr. 715]<a class="headerlink" href="#term-Method-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an element of the methods</p>
+<p><strong>CONTRIBUTES</strong>: document: by naming an action on a term
+and stating how it is performed</p>
+<p><strong>INCLUDES</strong>: do</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be named “Term: Action”, after the term it
+acts on and the action it describes</p></li>
+<li><p>may carry an impel part after its do part</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Do-pr.-715"><span class="xref std std-term">Do [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Impel-pr.-715"><span class="xref std std-term">Impel [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Methods-pr.-715"><span class="xref std std-term">Methods [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.274.html#term-Term-conv.-274"><span class="xref std std-term">Term [conv. 274]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Methods-pr.-715">Methods [pr. 715]<a class="headerlink" href="#term-Methods-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a convention or a practice</p>
+<p><strong>INCLUDES</strong>: methods</p>
+<p><strong>OBEYS</strong>: must be present in a practice, and may be left
+out of a convention</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Convention-conv.-433"><span class="xref std std-term">Convention [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Method-pr.-715"><span class="xref std std-term">Method [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Practice-conv.-433"><span class="xref std std-term">Practice [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Notation-pr.-715">Notation [pr. 715]<a class="headerlink" href="#term-Notation-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a document whose notation another document uses to
+write spellings, without reading its tier as a catalog</p>
+<p><strong>OBEYS</strong>: must be listed under Notation in the references
+of the document that uses it</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Document-conv.-433"><span class="xref std std-term">Document [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Tier-conv.-433"><span class="xref std std-term">Tier [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Used-By-pr.-715"><span class="xref std std-term">Used By [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Obeys-pr.-715">Obeys [pr. 715]<a class="headerlink" href="#term-Obeys-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a facet, introduced by <code class="docutils literal notranslate"><span class="pre">|obeys|</span></code></p>
+<p><strong>CONTRIBUTES</strong>: entry: by listing the rules the term must
+satisfy</p>
+<p><strong>OBEYS</strong>: must begin each rule with “must”, “must not” or
+“may”</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Guard-pr.-715"><span class="xref std std-term">Guard [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Opportunity-Statement-pr.-715">Opportunity Statement [pr. 715]<a class="headerlink" href="#term-Opportunity-Statement-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a proposition statement</p>
+<p><strong>CONTRIBUTES</strong>: proposition: by asking whether a
+capability is possible, as a question that the solution
+must answer, and then giving the solution in general
+form</p>
+<p><strong>OBEYS</strong>: must criticize nothing: what motivates the
+question stays in the origin</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Origin-pr.-715"><span class="xref std std-term">Origin [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Proposition-conv.-433"><span class="xref std std-term">Proposition [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Proposition-Statement-pr.-715"><span class="xref std std-term">Proposition Statement [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Origin-pr.-715">Origin [pr. 715]<a class="headerlink" href="#term-Origin-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the perspective that a proposition is based on</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be listed in the references of the
+proposition as a link without a rubric, ahead of
+any rubric</p></li>
+<li><p>must not be copied into the proposition</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A perspective is not a document type of the order
+and has no tier, but it is part of the system: a
+proposition cannot be based on an idea that no
+perspective has captured.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Order-conv.-433"><span class="xref std std-term">Order [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Proposition-conv.-433"><span class="xref std std-term">Proposition [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Tier-conv.-433"><span class="xref std std-term">Tier [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Outlook-pr.-715">Outlook [pr. 715]<a class="headerlink" href="#term-Outlook-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a case study</p>
+<p><strong>CONTRIBUTES</strong>: case study: by recording what the case
+suggests beyond its lattice</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must hold no verdicts</p></li>
+<li><p>may be left out when the case suggests nothing
+beyond its lattice</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Case-Study-conv.-433"><span class="xref std std-term">Case Study [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Verdict-pr.-715"><span class="xref std std-term">Verdict [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Permission-pr.-715">Permission [pr. 715]<a class="headerlink" href="#term-Permission-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an assumption</p>
+<p><strong>CONTRIBUTES</strong>: proposition statement: by stating what
+may be done but is not required</p>
+<p><strong>OBEYS</strong>: must be written with “may”</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Assumptions-pr.-715"><span class="xref std std-term">Assumptions [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Premise-pr.-715">Premise [pr. 715]<a class="headerlink" href="#term-Premise-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an assumption</p>
+<p><strong>CONTRIBUTES</strong>: proposition statement: by stating what
+is or cannot be, whatever anyone does</p>
+<p><strong>OBEYS</strong>: must be written with “is” or “cannot”</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Assumptions-pr.-715"><span class="xref std std-term">Assumptions [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Prerequisite-pr.-715">Prerequisite [pr. 715]<a class="headerlink" href="#term-Prerequisite-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a general rule or observation</p>
+<p><strong>CONTRIBUTES</strong>: case statement: by giving the reader what
+its questions need to make sense</p>
+<p><strong>OBEYS</strong>: must be shared by all questions of its case
+statement</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Case-Statement-pr.-715"><span class="xref std std-term">Case Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Question-pr.-715"><span class="xref std std-term">Question [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Problem-Statement-pr.-715">Problem Statement [pr. 715]<a class="headerlink" href="#term-Problem-Statement-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a proposition statement</p>
+<p><strong>CONTRIBUTES</strong>: proposition: by naming a desired outcome,
+the obstacle that prevents it, and the solution in
+general form</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Proposition-conv.-433"><span class="xref std std-term">Proposition [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Proposition-Statement-pr.-715"><span class="xref std std-term">Proposition Statement [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Proposition-Statement-pr.-715">Proposition Statement [pr. 715]<a class="headerlink" href="#term-Proposition-Statement-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the statement of a proposition, one of the
+following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>problem statement</p></li>
+<li><p>opportunity statement</p></li>
+</ul>
+</div></blockquote>
+<p><strong>CONTRIBUTES</strong>: proposition: by framing its solution</p>
+<p><strong>OBEYS</strong>: must be exactly one in each proposition</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Opportunity-Statement-pr.-715"><span class="xref std std-term">Opportunity Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Problem-Statement-pr.-715"><span class="xref std std-term">Problem Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Proposition-conv.-433"><span class="xref std std-term">Proposition [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Purpose-pr.-715">Purpose [pr. 715]<a class="headerlink" href="#term-Purpose-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the statement of a convention or a practice</p>
+<p><strong>CONTRIBUTES</strong>: document: by naming what it defines</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Convention-conv.-433"><span class="xref std std-term">Convention [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Practice-conv.-433"><span class="xref std std-term">Practice [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Question-pr.-715">Question [pr. 715]<a class="headerlink" href="#term-Question-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an element of a case statement</p>
+<p><strong>CONTRIBUTES</strong>: case study: by asking how an agent
+performs the action of a capability</p>
+<p><strong>OBEYS</strong>: must share the prerequisite of its case
+statement with all other questions of it</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Action-pr.-715"><span class="xref std std-term">Action [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Case-Statement-pr.-715"><span class="xref std std-term">Case Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Prerequisite-pr.-715"><span class="xref std std-term">Prerequisite [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-References-pr.-715">References [pr. 715]<a class="headerlink" href="#term-References-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a section of a document</p>
+<p><strong>CONTRIBUTES</strong>: document: by listing the documents it
+relates to</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must list the origin of a proposition as a link
+without a rubric</p></li>
+<li><p>must list every other document under the rubric
+of its kind, in the order Basis, Trust, Notation,
+Used by</p></li>
+<li><p>may leave out a rubric that lists no document</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Notation-pr.-715"><span class="xref std std-term">Notation [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Origin-pr.-715"><span class="xref std std-term">Origin [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Trust-pr.-715"><span class="xref std std-term">Trust [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Used-By-pr.-715"><span class="xref std std-term">Used By [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Reliance-pr.-715">Reliance [pr. 715]<a class="headerlink" href="#term-Reliance-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the set of dependencies of one definition</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Dependency-pr.-715"><span class="xref std std-term">Dependency [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Relief-pr.-715">Relief [pr. 715]<a class="headerlink" href="#term-Relief-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of a capability, introduced by “without
+having to”</p>
+<p><strong>CONTRIBUTES</strong>: capability: by naming the burden the
+action removes</p>
+<p><strong>OBEYS</strong>: must name a burden that the action removes, not
+a benefit it adds</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Action-pr.-715"><span class="xref std std-term">Action [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Requirement-pr.-715">Requirement [pr. 715]<a class="headerlink" href="#term-Requirement-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an assumption</p>
+<p><strong>CONTRIBUTES</strong>: proposition statement: by stating what
+must be done</p>
+<p><strong>OBEYS</strong>: must be written with “must”</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Assumptions-pr.-715"><span class="xref std std-term">Assumptions [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Restriction-pr.-715">Restriction [pr. 715]<a class="headerlink" href="#term-Restriction-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an assumption</p>
+<p><strong>CONTRIBUTES</strong>: proposition statement: by stating what
+must not be done</p>
+<p><strong>OBEYS</strong>: must be written with “must not”</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Assumptions-pr.-715"><span class="xref std std-term">Assumptions [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-See-Also-pr.-715">See Also [pr. 715]<a class="headerlink" href="#term-See-Also-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a facet, written as a <code class="docutils literal notranslate"><span class="pre">seealso</span></code> block</p>
+<p><strong>CONTRIBUTES</strong>: entry: by pointing to the entries of the
+other terms mentioned in the definition</p>
+<p><strong>OBEYS</strong>: must close the entry</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Dependency-pr.-715"><span class="xref std std-term">Dependency [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Situation-pr.-715">Situation [pr. 715]<a class="headerlink" href="#term-Situation-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of a capability, introduced by “While”</p>
+<p><strong>CONTRIBUTES</strong>: capability: by naming when the action
+takes place</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Action-pr.-715"><span class="xref std std-term">Action [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Step-pr.-715">Step [pr. 715]<a class="headerlink" href="#term-Step-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an element of a do part, written as “term:
+action”</p>
+<p><strong>CONTRIBUTES</strong>: method: by naming the term the step acts
+on and the action the method performs on it</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Do-pr.-715"><span class="xref std std-term">Do [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Method-pr.-715"><span class="xref std std-term">Method [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Step-Reference-pr.-715"><span class="xref std std-term">Step Reference [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Step-Reference-pr.-715">Step Reference [pr. 715]<a class="headerlink" href="#term-Step-Reference-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a name that a step gives its result, written as
+“– as {name}” at the end of the step</p>
+<p><strong>CONTRIBUTES</strong>: step: by letting a later step use the
+result as {name}</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Step-pr.-715"><span class="xref std std-term">Step [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Term-Lattice-pr.-715">Term Lattice [pr. 715]<a class="headerlink" href="#term-Term-Lattice-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an implementation of an order</p>
+<p><strong>CONTRIBUTES</strong>: order: by prescribing the sections of
+each of its document types and the semantic load of
+each section</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#term-Document-Type-conv.-433"><span class="xref std std-term">Document Type [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Order-conv.-433"><span class="xref std std-term">Order [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Topic-pr.-715">Topic [pr. 715]<a class="headerlink" href="#term-Topic-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a part of the answer</p>
+<p><strong>OBEYS</strong>: must serve at least one question of the case
+statement</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Answer-pr.-715"><span class="xref std std-term">Answer [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Case-Statement-pr.-715"><span class="xref std std-term">Case Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Question-pr.-715"><span class="xref std std-term">Question [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Trust-pr.-715">Trust [pr. 715]<a class="headerlink" href="#term-Trust-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a document whose definitions another document
+accepts for the terms it uses, without reading its tier
+as a catalog</p>
+<p><strong>OBEYS</strong>: must be listed under Trust in the references of
+the document that accepts it</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Tier-conv.-433"><span class="xref std std-term">Tier [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Used-By-pr.-715">Used By [pr. 715]<a class="headerlink" href="#term-Used-By-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a document that relies on another document without
+reading it as its basis</p>
+<p><strong>OBEYS</strong>: may be listed under Used by in the references
+of the document it relies on</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Notation-pr.-715"><span class="xref std std-term">Notation [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Verdict-pr.-715">Verdict [pr. 715]<a class="headerlink" href="#term-Verdict-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the result of applying one element of the basis to
+the case, one of the following:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>holds</p></li>
+<li><p>fails</p></li>
+<li><p>gap</p></li>
+<li><p>open</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A gap means the basis lacks a term or rule the case
+needs. Open means the case raises a question the
+basis cannot settle either way.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Finding-pr.-715"><span class="xref std std-term">Finding [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="methods">
+<h2>Methods<a class="headerlink" href="#methods" title="Link to this heading">#</a></h2>
+<p>The methods describe how to compose each document type of
+the term lattice so that its sections carry what this
+practice prescribes. The subsections follow the order of
+<a class="reference internal" href="convention.433.html#writing-precisely-convention-433"><span class="std std-ref">Document Types of a Closed Term System</span></a>: proposition, convention,
+practice and case study, followed by methods that apply to
+more than one document type. Within a subsection, the methods
+follow the sections of the document type.</p>
+<p>This arrangement is the order of reading, not the order of
+work. An agent may start with any document type, provided
+that every document reads its basis. Where a method
+implements a capability of
+<a class="reference internal" href="proposition.169.html#writing-precisely-proposition-169"><span class="std std-ref">Reliability of Closed Term Systems</span></a>, the method names
+it.</p>
+<section id="composing-a-proposition">
+<h3>Composing a Proposition<a class="headerlink" href="#composing-a-proposition" title="Link to this heading">#</a></h3>
+<dl class="glossary">
+<dt id="term-Origin-Name-pr.-715">Origin: Name [pr. 715]<a class="headerlink" href="#term-Origin-Name-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>origin: list in the references as a link without
+a rubric</p></li>
+<li><p>perspective: leave its text out of the proposition</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Origin-pr.-715"><span class="xref std std-term">Origin [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Proposition-Statement-Write-pr.-715">Proposition Statement: Write [pr. 715]<a class="headerlink" href="#term-Proposition-Statement-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>proposition statement: choose a problem statement
+if something desired cannot happen because of an
+obstacle, or an opportunity statement if something
+may become possible that was not possible before
+– as {statement}</p></li>
+<li><p>{statement}: for a problem statement, name the
+desired outcome, then the obstacle that prevents
+it; for an opportunity statement, ask whether the
+capability is possible, and leave what motivates
+the question to the origin</p></li>
+<li><p>solution: close {statement} with it, in general
+form</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>The solution is what makes the proposition unique.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Opportunity-Statement-pr.-715"><span class="xref std std-term">Opportunity Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Origin-pr.-715"><span class="xref std std-term">Origin [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Problem-Statement-pr.-715"><span class="xref std std-term">Problem Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Proposition-Statement-pr.-715"><span class="xref std std-term">Proposition Statement [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Foundation-Term-Introduce-pr.-715">Foundation Term: Introduce [pr. 715]<a class="headerlink" href="#term-Foundation-Term-Introduce-pr.-715" title="Link to this term">#</a></dt><dd><p>Implements capability 1.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>terms of the proposition: treat each that is
+neither general language nor declared in a trusted
+tier as a foundation term – as {foundation terms}</p></li>
+<li><p>{foundation terms}: declare each in the proposition
+statement or in a capability, using only expected
+terms</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.274.html#term-Expected-Term-conv.-274"><span class="xref std std-term">Expected Term [conv. 274]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Foundation-Term-conv.-433"><span class="xref std std-term">Foundation Term [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Proposition-Statement-pr.-715"><span class="xref std std-term">Proposition Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Trust-pr.-715"><span class="xref std std-term">Trust [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Capabilities-Write-pr.-715">Capabilities: Write [pr. 715]<a class="headerlink" href="#term-Capabilities-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>capabilities: write one for each part of the
+solution that the proposition statement names</p></li>
+<li><p>capability: begin the situation with “While”, the
+action with “I can”, and the relief with “without
+having to”</p></li>
+<li><p>relief: name a burden that the action removes, not
+a benefit it adds</p></li>
+<li><p>capabilities: keep on one level, so that none is a
+part of another</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Action-pr.-715"><span class="xref std std-term">Action [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capabilities-pr.-715"><span class="xref std std-term">Capabilities [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relief-pr.-715"><span class="xref std std-term">Relief [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Situation-pr.-715"><span class="xref std std-term">Situation [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Assumptions-Write-pr.-715">Assumptions: Write [pr. 715]<a class="headerlink" href="#term-Assumptions-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>assumption: write each as exactly one of a
+requirement (“must”), a permission (“may”), a
+restriction (“must not”) or a premise (“is” or
+“cannot”)</p></li>
+<li><p>assumption: split each that combines two of them</p></li>
+<li><p>limits: keep under assumptions those that hold
+across all capabilities, and move a limit that
+concerns one capability into its relief</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Assumptions-pr.-715"><span class="xref std std-term">Assumptions [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Permission-pr.-715"><span class="xref std std-term">Permission [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Premise-pr.-715"><span class="xref std std-term">Premise [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Relief-pr.-715"><span class="xref std std-term">Relief [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Requirement-pr.-715"><span class="xref std std-term">Requirement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Restriction-pr.-715"><span class="xref std std-term">Restriction [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Proposition-Verify-pr.-715">Proposition: Verify [pr. 715]<a class="headerlink" href="#term-Proposition-Verify-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>proposition statement: check that there is exactly
+one</p></li>
+<li><p>capabilities: check that each has a situation, an
+action and a relief</p></li>
+<li><p>assumptions: check that each is exactly one of a
+requirement, a permission, a restriction or a
+premise</p></li>
+<li><p>references: check that they list one origin, may
+list trust, and list no basis</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Assumptions-pr.-715"><span class="xref std std-term">Assumptions [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capabilities-pr.-715"><span class="xref std std-term">Capabilities [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Proposition-Statement-pr.-715"><span class="xref std std-term">Proposition Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="composing-a-convention">
+<h3>Composing a Convention<a class="headerlink" href="#composing-a-convention" title="Link to this heading">#</a></h3>
+<dl class="glossary">
+<dt id="term-Proposition-Read-pr.-715">Proposition: Read [pr. 715]<a class="headerlink" href="#term-Proposition-Read-pr.-715" title="Link to this term">#</a></dt><dd><p>Implements capability 3.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>proposition: list under Basis in the references;
+a convention has exactly one</p></li>
+<li><p>terms of the proposition’s tier: use without
+declaring them again</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Proposition-conv.-433"><span class="xref std std-term">Proposition [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Tier-conv.-433"><span class="xref std std-term">Tier [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Convention-Verify-pr.-715">Convention: Verify [pr. 715]<a class="headerlink" href="#term-Convention-Verify-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>convention: check that it has a purpose and
+definitions</p></li>
+<li><p>basis: check that it is exactly one proposition</p></li>
+<li><p>dependencies: check that each points to an entry in
+the convention’s own definitions, in the tier of its
+basis, or in a trusted tier</p></li>
+<li><p>capabilities of the basis: check that each is
+served by at least one definition or method of the
+convention</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Capability-pr.-715"><span class="xref std std-term">Capability [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Convention-conv.-433"><span class="xref std std-term">Convention [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Dependency-pr.-715"><span class="xref std std-term">Dependency [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Term-Verify-pr.-715"><span class="xref std std-term">Term: Verify [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="composing-a-practice">
+<h3>Composing a Practice<a class="headerlink" href="#composing-a-practice" title="Link to this heading">#</a></h3>
+<dl class="glossary">
+<dt id="term-Conventions-Read-pr.-715">Conventions: Read [pr. 715]<a class="headerlink" href="#term-Conventions-Read-pr.-715" title="Link to this term">#</a></dt><dd><p>Implements capability 3.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>conventions: list one or more under Basis in the
+references, and the proposition that they
+implement, too, where the practice reads it</p></li>
+<li><p>terms of their tiers: use without declaring them
+again</p></li>
+<li><p>term that two conventions of the basis declare
+differently: state in an entry which declaration
+the practice follows</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Convention-conv.-433"><span class="xref std std-term">Convention [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Tier-conv.-433"><span class="xref std std-term">Tier [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Examples-Write-pr.-715">Examples: Write [pr. 715]<a class="headerlink" href="#term-Examples-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>instance: choose one that shows the terms of the
+practice at work – as {instance}</p></li>
+<li><p>example: introduce with a rubric that names what
+{instance} shows</p></li>
+<li><p>{instance}: give as a literal block or a table</p></li>
+<li><p>{instance}: explain in the terms of the practice and
+its basis</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Example-pr.-715"><span class="xref std std-term">Example [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Examples-pr.-715"><span class="xref std std-term">Examples [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Method-Write-pr.-715">Method: Write [pr. 715]<a class="headerlink" href="#term-Method-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>method: name by the term it acts on and the action
+it describes, as “Term: Action”</p></li>
+<li><p>methods: arrange in an order that the reader can
+follow, and explain the arrangement in a preamble
+if it is not evident</p></li>
+<li><p>capability: name the one that a method implements,
+where naming it helps the reader</p></li>
+</ul>
+</div></blockquote>
+<p><strong>IMPEL</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>step: write</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Method-pr.-715"><span class="xref std std-term">Method [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Methods-pr.-715"><span class="xref std std-term">Methods [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Step-Write-pr.-715"><span class="xref std std-term">Step: Write [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Practice-Verify-pr.-715">Practice: Verify [pr. 715]<a class="headerlink" href="#term-Practice-Verify-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>practice: check that it has a purpose, definitions
+and methods</p></li>
+<li><p>basis: check that it is one or more conventions,
+and possibly the proposition that they implement</p></li>
+<li><p>dependencies: check that each points to an entry in
+the practice’s own definitions, in a tier of its
+basis, or in a trusted tier</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Dependency-pr.-715"><span class="xref std std-term">Dependency [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Practice-conv.-433"><span class="xref std std-term">Practice [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Term-Verify-pr.-715"><span class="xref std std-term">Term: Verify [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="composing-a-case-study">
+<h3>Composing a Case Study<a class="headerlink" href="#composing-a-case-study" title="Link to this heading">#</a></h3>
+<dl class="glossary">
+<dt id="term-Case-Statement-Write-pr.-715">Case Statement: Write [pr. 715]<a class="headerlink" href="#term-Case-Statement-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>prerequisite: state first, if the questions need a
+general rule or observation to make sense</p></li>
+<li><p>question: ask how an agent performs the action of
+a capability</p></li>
+<li><p>questions: ask several only if they share the
+prerequisite, and write separate case studies
+otherwise</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Case-Statement-pr.-715"><span class="xref std std-term">Case Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Prerequisite-pr.-715"><span class="xref std std-term">Prerequisite [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Question-pr.-715"><span class="xref std std-term">Question [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Answer-Write-pr.-715">Answer: Write [pr. 715]<a class="headerlink" href="#term-Answer-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>answer: divide into topics, and the topics no
+further</p></li>
+<li><p>topics: let each serve at least one question, and
+serve every question by at least one topic</p></li>
+<li><p>terms: use only those from the tiers of the basis,
+those the case statement declares, and general
+language</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Answer-pr.-715"><span class="xref std std-term">Answer [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Question-pr.-715"><span class="xref std std-term">Question [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Topic-pr.-715"><span class="xref std std-term">Topic [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Finding-Record-pr.-715">Finding: Record [pr. 715]<a class="headerlink" href="#term-Finding-Record-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>element of the basis: record a finding for each
+that the answer touches, with its verdict and a
+pointer to the topic that supports it</p></li>
+<li><p>verdict: choose “fails” if the element gives a
+wrong or contradictory result, “gap” if the basis
+lacks what the case needs, and “open” if the case
+raises a question the basis cannot settle</p></li>
+<li><p>gap: leave unsupplied; what it reveals belongs to
+the document that lacks it</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Finding-pr.-715"><span class="xref std std-term">Finding [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Topic-pr.-715"><span class="xref std std-term">Topic [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Verdict-pr.-715"><span class="xref std std-term">Verdict [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Outlook-Write-pr.-715">Outlook: Write [pr. 715]<a class="headerlink" href="#term-Outlook-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>outlook: record what the case suggests beyond its
+lattice, without verdicts</p></li>
+<li><p>outlook: leave out if the case suggests nothing
+beyond its lattice</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Outlook-pr.-715"><span class="xref std std-term">Outlook [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Verdict-pr.-715"><span class="xref std std-term">Verdict [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Case-Study-Verify-pr.-715">Case Study: Verify [pr. 715]<a class="headerlink" href="#term-Case-Study-Verify-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>case statement: check that it has one or more
+questions, each asking how an agent performs the
+action of a capability, and at most one
+prerequisite they share</p></li>
+<li><p>topics: check that each serves at least one
+question, and that each question is served by at
+least one topic</p></li>
+<li><p>findings: check that each gives a verdict on one
+element of the basis and points to the topic that
+supports it</p></li>
+<li><p>basis: check that all its documents are connected
+through bases</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Case-Statement-pr.-715"><span class="xref std std-term">Case Statement [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Case-Study-conv.-433"><span class="xref std std-term">Case Study [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Finding-pr.-715"><span class="xref std std-term">Finding [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Topic-pr.-715"><span class="xref std std-term">Topic [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="methods-for-more-than-one-document-type">
+<h3>Methods for More Than One Document Type<a class="headerlink" href="#methods-for-more-than-one-document-type" title="Link to this heading">#</a></h3>
+<dl class="glossary">
+<dt id="term-Purpose-Write-pr.-715">Purpose: Write [pr. 715]<a class="headerlink" href="#term-Purpose-Write-pr.-715" title="Link to this term">#</a></dt><dd><p>In a convention or a practice.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>purpose: name what the document defines, in one or
+two sentences</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Purpose-pr.-715"><span class="xref std std-term">Purpose [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Entry-Write-pr.-715">Entry: Write [pr. 715]<a class="headerlink" href="#term-Entry-Write-pr.-715" title="Link to this term">#</a></dt><dd><p>Implements capability 2. In a convention or a
+practice.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>term: write an entry for it in a convention if it
+is needed to understand what the system is, and in
+a practice if it is needed to write or check a
+document</p></li>
+<li><p>entry: let it answer “what is it?” in a convention,
+and “what does it consist of, and what goes
+where?” in a practice</p></li>
+<li><p>reliance: check that it lies within the document’s
+own entries, the tiers of its basis, trusted tiers
+and general language, and otherwise report the
+missing term as a gap in the basis</p></li>
+</ul>
+</div></blockquote>
+<p><strong>IMPEL</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>facet: write</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-Write-pr.-715"><span class="xref std std-term">Facet: Write [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Reliance-pr.-715"><span class="xref std std-term">Reliance [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Facet-Write-pr.-715">Facet: Write [pr. 715]<a class="headerlink" href="#term-Facet-Write-pr.-715" title="Link to this term">#</a></dt><dd><p>In a convention or a practice.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>entry: give it only the facets that apply to its
+term, in the order is, contributes, includes, obeys</p></li>
+<li><p>obeys facet: write each rule as one element that
+begins with “must”, “must not” or “may”</p></li>
+<li><p>entry: close with a see also facet</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Entry-pr.-715"><span class="xref std std-term">Entry [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Facet-pr.-715"><span class="xref std std-term">Facet [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Obeys-pr.-715"><span class="xref std std-term">Obeys [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-See-Also-pr.-715"><span class="xref std std-term">See Also [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Step-Write-pr.-715">Step: Write [pr. 715]<a class="headerlink" href="#term-Step-Write-pr.-715" title="Link to this term">#</a></dt><dd><p>In a convention or a practice.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>steps: list under a do part, in order; a
+convention may number its steps instead</p></li>
+<li><p>step: write as “term: action”</p></li>
+<li><p>step whose result a later step uses: end with “–
+as {name}”, and use {name} in the later step</p></li>
+<li><p>procedures that the method enables: list under an
+impel part, if there are any</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Do-pr.-715"><span class="xref std std-term">Do [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Impel-pr.-715"><span class="xref std std-term">Impel [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Step-pr.-715"><span class="xref std std-term">Step [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Step-Reference-pr.-715"><span class="xref std std-term">Step Reference [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Dependency-Point-To-pr.-715">Dependency: Point To [pr. 715]<a class="headerlink" href="#term-Dependency-Point-To-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>dependency: point to its entry in the see also
+facet of each definition that relies on it</p></li>
+<li><p>pointer: let it carry the suffix of its entry,
+“[conv. NNN]” for a convention and “[pr. NNN]” for
+a practice</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Dependency-pr.-715"><span class="xref std std-term">Dependency [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-See-Also-pr.-715"><span class="xref std std-term">See Also [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-References-Write-pr.-715">References: Write [pr. 715]<a class="headerlink" href="#term-References-Write-pr.-715" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>origin: in a proposition, list as a link without a
+rubric</p></li>
+<li><p>other documents: list each under the rubric of its
+kind, in the order Basis, Trust, Notation, Used by,
+and leave out a rubric that lists no document</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Notation-pr.-715"><span class="xref std std-term">Notation [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Origin-pr.-715"><span class="xref std std-term">Origin [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Trust-pr.-715"><span class="xref std std-term">Trust [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Used-By-pr.-715"><span class="xref std std-term">Used By [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Term-Verify-pr.-715">Term: Verify [pr. 715]<a class="headerlink" href="#term-Term-Verify-pr.-715" title="Link to this term">#</a></dt><dd><p>Implements capability 4.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>document: verify against its own type, reading no
+documents other than those listed in its references</p></li>
+<li><p>terms of the document: check that each is declared
+in its own entries or in a tier of its basis or
+trust, or is general language; in a proposition,
+foundation terms are allowed, too</p></li>
+<li><p>any other term: treat as an error</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Basis-pr.-715"><span class="xref std std-term">Basis [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Foundation-Term-conv.-433"><span class="xref std std-term">Foundation Term [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-References-pr.-715"><span class="xref std std-term">References [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Trust-pr.-715"><span class="xref std std-term">Trust [pr. 715]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Level-Of-Detail-Read-pr.-715">Level Of Detail: Read [pr. 715]<a class="headerlink" href="#term-Level-Of-Detail-Read-pr.-715" title="Link to this term">#</a></dt><dd><p>Implements capability 5.</p>
+<p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>suffix of the term’s entry: read; “[conv. NNN]”
+names a convention, “[pr. NNN]” a practice – as
+{document type}</p></li>
+<li><p>level of detail: take the position of {document
+type} in the order</p></li>
+<li><p>term without a suffix: read as general language or
+as a foundation term of the proposition, which is
+the most general level</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Because a pointer carries the suffix of its entry,
+the level of every dependency can be read without
+opening the document that declares it.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Dependency-pr.-715"><span class="xref std std-term">Dependency [pr. 715]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Foundation-Term-conv.-433"><span class="xref std std-term">Foundation Term [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Level-Of-Detail-conv.-433"><span class="xref std std-term">Level Of Detail [conv. 433]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.433.html#term-Order-conv.-433"><span class="xref std std-term">Order [conv. 433]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+</section>
+<section id="h-ref">
+<h2>+ References<a class="headerlink" href="#h-ref" title="Link to this heading">#</a></h2>
+<p class="rubric">Basis</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.433.html#writing-precisely-convention-433"><span class="std std-ref">Document Types of a Closed Term System</span></a></p></li>
+<li><p><a class="reference internal" href="proposition.169.html#writing-precisely-proposition-169"><span class="std std-ref">Reliability of Closed Term Systems</span></a></p></li>
+</ul>
+<p class="rubric">Trust</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.274.html#writing-precisely-convention-274"><span class="std std-ref">Expected and Provided Terms</span></a></p></li>
+</ul>
+</section>
+<section id="h-page-info">
+<h2>+ Page Info<a class="headerlink" href="#h-page-info" title="Link to this heading">#</a></h2>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 75.0%" />
+<col style="width: 25.0%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><p>Version</p></td>
+<td><p>0.2</p></td>
+</tr>
+<tr class="row-even"><td><p>Revision</p></td>
+<td><p>2026-12-13</p></td>
+</tr>
+<tr class="row-odd"><td><p>Written.by</p></td>
+<td><p>Borys Belinsky (<a class="reference external" href="mailto:borys&#46;belinsky&#37;&#52;&#48;protonmail&#46;com">borys<span>&#46;</span>belinsky<span>&#64;</span>protonmail<span>&#46;</span>com</a>)</p></td>
+</tr>
+<tr class="row-even"><td><p>Assisted.by</p></td>
+<td><p>Anthropic Claude, Opus 5.5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+</article><footer class="bz-article-footer">
+  
+  
+    <nav class="bz-related-pages" aria-label="Related pages navigation"><a class="bz-related-pages-previous" href="index.practice.html" rel="prev">
+    <span>Previous</span><span class="bz-related-pages-title">Practices</span></a><a class="bz-related-pages-next" href="practice.277.html" rel="next">
+    <span>Next</span>
+    <span class="bz-related-pages-title">Keel</span>
+  </a></nav>
+  
+
+</footer><aside class="bz-sidebar-secondary" data-drawer="bz-sidebar-secondary">
+  
+  
+    <nav class="bz-sidebar-toc" aria-label="Table of contents">
+  <p>On this page</p><ul>
+<li><a class="reference internal" href="#definitions">Definitions</a></li>
+<li><a class="reference internal" href="#methods">Methods</a><ul>
+<li><a class="reference internal" href="#composing-a-proposition">Composing a Proposition</a></li>
+<li><a class="reference internal" href="#composing-a-convention">Composing a Convention</a></li>
+<li><a class="reference internal" href="#composing-a-practice">Composing a Practice</a></li>
+<li><a class="reference internal" href="#composing-a-case-study">Composing a Case Study</a></li>
+<li><a class="reference internal" href="#methods-for-more-than-one-document-type">Methods for More Than One Document Type</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#h-ref">+ References</a></li>
+<li><a class="reference internal" href="#h-page-info">+ Page Info</a></li>
+</ul></nav>
+  
+    
+
+
+  
+    
+  
+    
+  
+
+</aside></main>
+  </div>
+<footer class="bz-footer">
+  <div class="bz-footer-copyright"><p class="bz-copyright">© Copyright 2026 Borys Belinsky (borys.belinsky@protonmail.com). Content licensed under CC BY 4.0.</p><p>
+    
+    
+    
+      Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a href="https://github.com/aksiome/breeze">Breeze theme</a>.
+    
+  </p>
+</div>
+</footer><a href="#" class="bz-back-to-top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>
+    </svg>
+    <span>Back to top</span>
+  </a>
+  <label class="bz-overlay bz-overlay-primary" for="bz-sidebar-primary"></label>
+  <label class="bz-overlay bz-overlay-secondary" for="bz-sidebar-secondary"></label>
+  <input type="checkbox" name="bz-sidebar-primary" id="bz-sidebar-primary" aria-label="Toggle section navigation">
+  <input type="checkbox" name="bz-sidebar-secondary" id="bz-sidebar-secondary" aria-label="Toggle table of contents"><script src="_static/documentation_options.js?v=5929fcd5"></script><script src="_static/doctools.js?v=fd6eb6e6"></script><script src="_static/sphinx_highlight.js?v=6ffebe34"></script></body>
+</html>

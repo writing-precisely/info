@@ -1,0 +1,1021 @@
+<!DOCTYPE html>
+<html lang="en" data-content_root="./">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta property="og:title" content="Keel" />
+<meta property="og:type" content="website" />
+<meta property="og:url" content="practice.277.html" />
+<meta property="og:site_name" content="Writing Precisely" />
+<meta property="og:description" content="Purpose Keel writes data as lines of text that a person reads at a glance and a parser classifies line by line, with no quoting and no escaping. It implements Simple Data Storage Model through Simp..." />
+<meta property="og:image:width" content="1146" />
+<meta property="og:image:height" content="600" />
+<meta property="og:image" content="_images/social_previews/summary_practice.277_dd1f031d.png" />
+<meta property="og:image:alt" content="Purpose Keel writes data as lines of text that a person reads at a glance and a parser classifies line by line, with no quoting and no escaping. It implements Simple Data Storage Model through Simp..." />
+<meta name="description" content="Purpose Keel writes data as lines of text that a person reads at a glance and a parser classifies line by line, with no quoting and no escaping. It implements Simple Data Storage Model through Simp..." />
+<meta name="twitter:card" content="summary_large_image" />
+<title>Keel - Writing • Precisely</title><link rel="index" title="Index" href="genindex.html"><link rel="search" title="Search" href="search.html"><link rel="next" title="Lab69" href="practice.681.html"><link rel="prev" title="Term Lattice" href="practice.715.html"><script data-cfasync="false">(function(){
+    const m = localStorage.getItem("breeze-mode") || "auto";
+    const d = document.documentElement.dataset;
+    d.mode = m;
+    d.theme = m === "auto"
+      ? (matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light")
+      : m;
+  })();
+  </script><link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8e8a900e" /><link rel="stylesheet" type="text/css" href="_static/styles/breeze.css?v=7c62c100" /><script defer="defer" src="_static/scripts/breeze.js?v=dac9f8c6"></script></head>
+<body>
+  
+  
+  <div class="bz-skip-to-content"><a href="#bz-main-content">Skip to main content</a></div><header class="bz-header-main">
+  <div class="bz-header-start"><a class="bz-header-brand" href="index.html">
+  
+  
+  <span>Writing • Precisely</span>
+</a>
+  </div>
+  <div class="bz-header-end"><div id="docsearch" class="bz-search-button">
+  <a
+    href="search.html#q"
+    aria-label="Search the docs"
+    data-tooltip="Search the docs"
+  >
+    <svg
+      xmlns="http://www.w3.org/2000/svg"
+      fill="none"
+      viewBox="0 -1 24 24"
+      stroke-width="1.5"
+      stroke="currentColor"
+    >
+      <path
+        stroke-linecap="round"
+        stroke-linejoin="round"
+        d="m21 21-5.197-5.197m0 0A7.5 7.5 0 1 0 5.196 5.196a7.5 7.5 0 0 0 10.607 10.607Z"
+      />
+    </svg>
+    <span>Search</span>
+    <kbd>Ctrl+K</kbd>
+  </a>
+</div><div class="bz-theme-switcher">
+  <button aria-label="Switch theme" data-tooltip="Switch theme">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-light" fill="currentColor">
+      <path d="M8 12a4 4 0 1 1 0-8 4 4 0 0 1 0 8Zm0-1.5a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5Zm5.657-8.157a.75.75 0 0 1 0 1.061l-1.061 1.06a.749.749 0 0 1-1.275-.326.749.749 0 0 1 .215-.734l1.06-1.06a.75.75 0 0 1 1.06 0Zm-9.193 9.193a.75.75 0 0 1 0 1.06l-1.06 1.061a.75.75 0 1 1-1.061-1.06l1.06-1.061a.75.75 0 0 1 1.061 0ZM8 0a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0V.75A.75.75 0 0 1 8 0ZM3 8a.75.75 0 0 1-.75.75H.75a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 3 8Zm13 0a.75.75 0 0 1-.75.75h-1.5a.75.75 0 0 1 0-1.5h1.5A.75.75 0 0 1 16 8Zm-8 5a.75.75 0 0 1 .75.75v1.5a.75.75 0 0 1-1.5 0v-1.5A.75.75 0 0 1 8 13Zm3.536-1.464a.75.75 0 0 1 1.06 0l1.061 1.06a.75.75 0 0 1-1.06 1.061l-1.061-1.06a.75.75 0 0 1 0-1.061ZM2.343 2.343a.75.75 0 0 1 1.061 0l1.06 1.061a.751.751 0 0 1-.018 1.042.751.751 0 0 1-1.042.018l-1.06-1.06a.75.75 0 0 1 0-1.06Z"></path>
+    </svg>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" class="only-dark" fill="currentColor">
+      <path d="M9.598 1.591a.749.749 0 0 1 .785-.175 7.001 7.001 0 1 1-8.967 8.967.75.75 0 0 1 .961-.96 5.5 5.5 0 0 0 7.046-7.046.75.75 0 0 1 .175-.786Zm1.616 1.945a7 7 0 0 1-7.678 7.678 5.499 5.499 0 1 0 7.678-7.678Z"></path>
+    </svg>
+  </button>
+</div>
+  </div>
+</header><nav class="bz-header-tabs" aria-label="Primary Navigation"><label
+  class="bz-sidebar-primary-toggle"
+  for="bz-sidebar-primary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle site navigation"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75h16.5M3.75 12H12m-8.25 5.25h12.5"
+    />
+  </svg>
+</label><ul><li class="toctree-l1"><a class="reference internal" href="index.perspective.html">Perspectives</a></li><li class="toctree-l1"><a class="reference internal" href="index.proposition.html">Propositions</a></li><li class="toctree-l1"><a class="reference internal" href="index.convention.html">Conventions</a></li><li class="toctree-l1 current"><a class="reference internal" href="index.practice.html">Practices</a></li></ul><div class="bz-dropdown">
+    <button aria-haspopup="true" aria-expanded="false">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+        <g
+          fill="none"
+          stroke="currentColor"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          stroke-width="2"
+        >
+          <circle cx="12" cy="12" r="1" />
+          <circle cx="19" cy="12" r="1" />
+          <circle cx="5" cy="12" r="1" />
+        </g>
+      </svg>
+    </button>
+    <ul role="menu" aria-hidden="true"></ul>
+  </div>
+</nav><hr class="bz-header-hr">
+  <div class="bz-content"><aside class="bz-sidebar-primary" data-drawer="bz-sidebar-primary">
+  
+  
+    <nav class="bz-sidebar-nav" aria-label="Section Navigation"><ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="practice.715.html">Term Lattice</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">Keel</a></li>
+<li class="toctree-l1"><a class="reference internal" href="practice.681.html">Lab69</a></li>
+<li class="toctree-l1"><a class="reference internal" href="practice.804.html">Keel Symbolic Notation</a></li>
+</ul>
+</nav>
+  
+
+</aside><main id="bz-main-content"><header class="bz-article-header">
+  
+  
+    <nav class="bz-breadcrumbs" aria-label="Breadcrumb">
+  <ol>
+    <li class="bz-breadcrumbs-home">
+      <a href="index.html" aria-label="Home">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="currentColor">
+          <path d="M8.543 2.232a.75.75 0 0 0-1.085 0l-5.25 5.5A.75.75 0 0 0 2.75 9H4v4a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1v-1a1 1 0 1 1 2 0v1a1 1 0 0 0 1 1h1a1 1 0 0 0 1-1V9h1.25a.75.75 0 0 0 .543-1.268l-5.25-5.5Z" />
+        </svg>
+      </a>
+    </li><li class="bz-breadcrumbs-parent">
+      <a href="index.practice.html">Practices</a>
+    </li><li class="bz-breadcrumbs-current">
+      <span>Keel</span>
+    </li>
+  </ol>
+</nav>
+  
+<label
+  class="bz-sidebar-secondary-toggle"
+  for="bz-sidebar-secondary"
+  role="button"
+  tabindex="0"
+  aria-label="Toggle table of contents"
+>
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path
+      fill="none"
+      stroke="currentColor"
+      stroke-linecap="round"
+      stroke-linejoin="round"
+      stroke-width="2"
+      d="M3.75 6.75H20.25 M11.25 12H20.25 M7.75 17.25H20.25"
+    />
+  </svg>
+</label></header><article class="bz-article-main" role="main"><div class="bz-page-actions" role="group" aria-label="Page actions">
+  <button data-copy-source="_sources/practice.277.rst.txt">
+    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+    <span>Copy page</span>
+  </button>
+  <div class="bz-dropdown">
+    <button
+      aria-label="More actions"
+      aria-haspopup="true"
+      aria-expanded="false"
+    ></button>
+    <ul role="menu" aria-hidden="true">
+      <li>
+        <a href="#" role="menuitem" data-copy-source="_sources/practice.277.rst.txt">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M7.024 3.75c0-.966.784-1.75 1.75-1.75H20.25c.966 0 1.75.784 1.75 1.75v11.498a1.75 1.75 0 0 1-1.75 1.75H8.774a1.75 1.75 0 0 1-1.75-1.75Zm1.75-.25a.25.25 0 0 0-.25.25v11.498c0 .139.112.25.25.25H20.25a.25.25 0 0 0 .25-.25V3.75a.25.25 0 0 0-.25-.25Z"></path><path d="M1.995 10.749a1.75 1.75 0 0 1 1.75-1.751H5.25a.75.75 0 1 1 0 1.5H3.745a.25.25 0 0 0-.25.25L3.5 20.25c0 .138.111.25.25.25h9.5a.25.25 0 0 0 .25-.25v-1.51a.75.75 0 1 1 1.5 0v1.51A1.75 1.75 0 0 1 13.25 22h-9.5A1.75 1.75 0 0 1 2 20.25l-.005-9.501Z"></path></svg>
+          <span>Copy page</span>
+        </a>
+      </li>
+      <li>
+        <a href="_sources/practice.277.rst.txt" role="menuitem" class="bz-page-actions-external" target="_blank" rel="noopener">
+          <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" viewBox="0 0 24 24" fill="currentColor"><path d="M3 3a2 2 0 0 1 2-2h9.982a2 2 0 0 1 1.414.586l4.018 4.018A2 2 0 0 1 21 7.018V21a2 2 0 0 1-2 2H4.75a.75.75 0 0 1 0-1.5H19a.5.5 0 0 0 .5-.5V8.5h-4a2 2 0 0 1-2-2v-4H5a.5.5 0 0 0-.5.5v6.25a.75.75 0 0 1-1.5 0Zm12-.5v4a.5.5 0 0 0 .5.5h4a.5.5 0 0 0-.146-.336l-4.018-4.018A.5.5 0 0 0 15 2.5Z"></path><path d="M4.53 12.24a.75.75 0 0 1-.039 1.06l-2.639 2.45 2.64 2.45a.75.75 0 1 1-1.022 1.1l-3.23-3a.75.75 0 0 1 0-1.1l3.23-3a.75.75 0 0 1 1.06.04Zm3.979 1.06a.75.75 0 1 1 1.02-1.1l3.231 3a.75.75 0 0 1 0 1.1l-3.23 3a.75.75 0 1 1-1.021-1.1l2.639-2.45-2.64-2.45Z"></path></svg>
+          <span>View source</span>
+        </a>
+      </li></ul>
+  </div>
+</div><section id="keel">
+<span id="writing-precisely-practice-277"></span><h1>Keel<a class="headerlink" href="#keel" title="Link to this heading">#</a></h1>
+<blockquote class="highlights">
+<div><p>Purpose</p>
+<p><cite>Keel</cite> writes data as lines of text that a person reads
+at a glance and a parser classifies line by line, with no
+quoting and no escaping.</p>
+<p>It implements <a class="reference internal" href="proposition.313.html#writing-precisely-proposition-313"><span class="std std-ref">Simple Data Storage Model</span></a>
+through <a class="reference internal" href="convention.325.html#writing-precisely-convention-325"><span class="std std-ref">Simple Data Storage Model</span></a> and
+supports layers 1 and 2. A line ends a record and a
+vertical bar ends a name; nothing else is syntax.</p>
+<p>This suits configuration files and short structured notes
+that people edit by hand and keep under version control.</p>
+</div></blockquote>
+<section id="definitions">
+<h2>Definitions<a class="headerlink" href="#definitions" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Catalog-pr.-277">Catalog [pr. 277]<a class="headerlink" href="#term-Catalog-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a catalog</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must inherit every construct status of the
+catalog of <a class="reference internal" href="convention.325.html#writing-precisely-convention-325"><span class="std std-ref">Simple Data Storage Model</span></a></p></li>
+<li><p>must state how Keel handles each record construct
+that is undefined, unsupported, impossible or
+excluded</p></li>
+<li><p>must skip a record from which no meaning can ever
+be extracted: an impossible or an excluded one</p></li>
+<li><p>must raise an error on a record that may receive a
+meaning later: an undefined or an unsupported one</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Keel skips what can never mean anything, and
+refuses what may mean something later. A skipped
+record loses nothing, because it carries no data. A
+record that a later layer, or a later version of
+Keel, may define is refused and reported, so that a
+reader never silently misreads data written for a
+reader that knows more.</p>
+</div>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 50.0%" />
+<col style="width: 20.0%" />
+<col style="width: 30.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Record construct</p></th>
+<th class="head"><p>Construct status</p></th>
+<th class="head"><p>Keel handling</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>record without a vertical bar</p></td>
+<td><p>impossible</p></td>
+<td><p>skip</p></td>
+</tr>
+<tr class="row-odd"><td><p>comment (<code class="docutils literal notranslate"><span class="pre">|</span> <span class="pre">V</span></code> outside a sequence), in a file
+read at layer 1</p></td>
+<td><p>unsupported</p></td>
+<td><p>error</p></td>
+</tr>
+<tr class="row-even"><td><p>sequence end outside a sequence (<code class="docutils literal notranslate"><span class="pre">|</span></code>)</p></td>
+<td><p>impossible</p></td>
+<td><p>skip</p></td>
+</tr>
+<tr class="row-odd"><td><p>empty sequence (<code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">|</span></code> followed by <code class="docutils literal notranslate"><span class="pre">|</span></code>)</p></td>
+<td><p>excluded</p></td>
+<td><p>skip both records</p></td>
+</tr>
+<tr class="row-even"><td><p>start with first item without a value (<code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">||</span></code>),
+which reads as an empty sequence</p></td>
+<td><p>excluded</p></td>
+<td><p>skip</p></td>
+</tr>
+<tr class="row-odd"><td><p>anonymous start with first item (<code class="docutils literal notranslate"><span class="pre">||</span> <span class="pre">V</span></code>)</p></td>
+<td><p>undefined</p></td>
+<td><p>error</p></td>
+</tr>
+<tr class="row-even"><td><p>start with first item whose value begins with
+a vertical bar (<code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">|||</span> <span class="pre">V</span></code>)</p></td>
+<td><p>undefined</p></td>
+<td><p>error</p></td>
+</tr>
+<tr class="row-odd"><td><p>association (<code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">|</span> <span class="pre">V</span></code> inside a sequence), in
+a file read at layer 1</p></td>
+<td><p>unsupported</p></td>
+<td><p>error</p></td>
+</tr>
+<tr class="row-even"><td><p>start with first item (<code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">||</span> <span class="pre">V</span></code>), in a file
+read at layer 1</p></td>
+<td><p>unsupported</p></td>
+<td><p>error</p></td>
+</tr>
+<tr class="row-odd"><td><p>nested sequence start (<code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">|</span></code> inside a
+sequence), in a file read at layer 1</p></td>
+<td><p>unsupported</p></td>
+<td><p>error</p></td>
+</tr>
+<tr class="row-even"><td><p>nested start with first item (<code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">||</span> <span class="pre">V</span></code> inside a
+sequence), in a file read at layer 1</p></td>
+<td><p>unsupported</p></td>
+<td><p>error</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>An empty sequence is known to be empty only when its
+sequence end arrives. The reader holds the sequence
+start until the first member or the sequence end
+arrives, and then keeps or skips both.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Catalog-conv.-325"><span class="xref std std-term">Catalog [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Construct-Status-conv.-325"><span class="xref std std-term">Construct Status [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Error-pr.-277"><span class="xref std std-term">Error [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Skip-pr.-277"><span class="xref std std-term">Skip [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Undefined-Construct-Resolve-conv.-325"><span class="xref std std-term">Undefined Construct: Resolve [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Close-All-pr.-277">Close All [pr. 277]<a class="headerlink" href="#term-Close-All-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a close all</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be spelled as a blank line</p></li>
+<li><p>must also be read from a line that holds only
+whitespace</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A difference that nobody can see must not change
+the meaning: a line of spaces is a blank line.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>A blank line is not padding: it is a run of primary
+separators and closes every open sequence, at
+layer 1 and at layer 2.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Close-All-conv.-325"><span class="xref std std-term">Close All [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Padding-pr.-277"><span class="xref std std-term">Padding [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Comment-pr.-277">Comment [pr. 277]<a class="headerlink" href="#term-Comment-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a comment</p>
+<p><strong>OBEYS</strong>: must be spelled <code class="docutils literal notranslate"><span class="pre">|</span> <span class="pre">V</span></code> on a line where no
+sequence is open</p>
+<div class="admonition-example admonition">
+<p class="admonition-title">Example</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">|</span> <span class="n">connection</span> <span class="n">settings</span>
+<span class="n">server</span> <span class="o">|</span>
+<span class="n">host</span>   <span class="o">|</span> <span class="n">example</span><span class="o">.</span><span class="n">org</span>
+<span class="n">port</span>   <span class="o">|</span> <span class="mi">8080</span>
+       <span class="o">|</span>
+<span class="o">|</span> <span class="n">the</span> <span class="n">port</span> <span class="n">must</span> <span class="n">be</span> <span class="nb">open</span> <span class="ow">in</span> <span class="n">the</span> <span class="n">firewall</span>
+</pre></div>
+</div>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Comment-conv.-325"><span class="xref std std-term">Comment [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Keel-File-pr.-277"><span class="xref std std-term">Keel File [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Error-pr.-277">Error [pr. 277]<a class="headerlink" href="#term-Error-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the handling of an error</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must leave the record out of the data, as a skip
+does, and read on with the next line</p></li>
+<li><p>must be reported by the reader, with the number and
+the content of the line</p></li>
+<li><p>must set the parse status to <em>parsed with errors</em></p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Here Keel differs from the established formats. A
+JSON parser that meets a fault cannot tell where the
+next value begins, so it rejects the whole document.
+A Keel reader reads line by line and knows where
+every record begins, so a bad line costs only
+itself. The number of the line is always at hand.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Leaving out a refused line can change how the lines
+after it are read. When the line would have opened a
+nested sequence, its members join the enclosing
+sequence, and its sequence end closes the enclosing
+one. The parse status warns the consumer that the
+data may differ from what the producer meant, and
+the details of the error tell it where.</p>
+</div>
+<div class="admonition-example-a-refused-line-at-layer-1 admonition">
+<p class="admonition-title">Example: a refused line at layer 1</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="mi">1</span>  <span class="n">name</span>  <span class="o">|</span> <span class="n">Lab69</span>
+<span class="mi">2</span>  <span class="n">tags</span>  <span class="o">|</span>
+<span class="mi">3</span>  <span class="o">||</span> <span class="n">orphan</span>
+<span class="mi">4</span>        <span class="o">|</span> <span class="n">local</span>
+<span class="mi">5</span>        <span class="o">|</span>
+</pre></div>
+</div>
+<p>The line numbers are not part of the file. A reader
+leaves out line 3, reads <code class="docutils literal notranslate"><span class="pre">tags</span></code> with the item
+<code class="docutils literal notranslate"><span class="pre">local</span></code>, and returns the parse status <em>parsed with
+errors</em> with the error details line 3 and
+<code class="docutils literal notranslate"><span class="pre">||</span> <span class="pre">orphan</span></code>.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-pr.-277"><span class="xref std std-term">Catalog [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Construct-Status-Undefined-conv.-325"><span class="xref std std-term">Construct Status: Undefined [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parse-Status-pr.-277"><span class="xref std std-term">Parse Status [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Skip-pr.-277"><span class="xref std std-term">Skip [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Keel-pr.-277">Keel [pr. 277]<a class="headerlink" href="#term-Keel-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: an implementation</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must support layer 1 and layer 2 of its
+basis convention</p></li>
+<li><p>must use only the separators that this practice
+defines: a Keel file cannot declare other
+separators</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Layer 1 is the simplest possible syntax, and layer 2
+expands on what layer 1 can already spell. Layer 2
+probably exhausts every reasonable possibility.
+Further possibilities, such as custom separators or
+more detailed parsing, may be added with caution,
+to complement the design without losing the shape of
+the system.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Keel has no third-level separator. The plain shape
+spells every record of layers 1 and 2; a third-level
+separator would only add a second spelling of
+records that already have one.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-pr.-277"><span class="xref std std-term">Catalog [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Implementation-conv.-325"><span class="xref std std-term">Implementation [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Keel-File-pr.-277"><span class="xref std std-term">Keel File [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Layer-conv.-325"><span class="xref std std-term">Layer [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Parent-conv.-325"><span class="xref std std-term">Parent [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Keel-Configuration-pr.-277">Keel Configuration [pr. 277]<a class="headerlink" href="#term-Keel-Configuration-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a Keel file that holds the settings agreed
+between a producer and a consumer, such as the
+encoding, the end of a line and the treatment of
+padding</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be encoded in UTF-8</p></li>
+<li><p>must be read with the default settings of this
+practice</p></li>
+<li><p>may be exchanged by a producer and a consumer as
+part of a handshake</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>This revision does not define the names of the
+settings. Until it does, a producer and a consumer
+that exchange a ~ agree on the names themselves.</p>
+</div>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Keel offers the handshake as an option and does not
+prescribe it: given how layer 1 and layer 2 are
+declared, neither of them can define it.</p>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Keel-File-pr.-277"><span class="xref std std-term">Keel File [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Padding-pr.-277"><span class="xref std std-term">Padding [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Primary-Separator-pr.-277"><span class="xref std std-term">Primary Separator [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Keel-File-pr.-277">Keel File [pr. 277]<a class="headerlink" href="#term-Keel-File-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: data stored in a file</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be read entirely at one layer: at layer 2,
+unless its producer and its consumer agree on
+layer 1</p></li>
+<li><p>must be encoded in UTF-8, unless its producer and
+its consumer agree on another encoding</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition important">
+<p class="admonition-title">Important</p>
+<p>Layer 2 is a safe default: data written for layer 1
+reads the same at layer 2. Layer 1 is for a producer
+and a consumer that want the stricter reading.</p>
+</div>
+<div class="admonition-example-layer-1 admonition">
+<p class="admonition-title">Example: layer 1</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span>user  | That's it
+agent | Would you like an extra side of guacamole?
+user  | Yes
+steps |
+      | confirms the cart contents
+      | provides the total and pickup time
+      | asks for payment confirmation
+      |
+</pre></div>
+</div>
+</div>
+<div class="admonition-example-layer-2-a-mixed-sequence admonition">
+<p class="admonition-title">Example: layer 2, a mixed sequence</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">server</span> <span class="o">|</span>
+<span class="n">host</span>   <span class="o">|</span> <span class="n">example</span><span class="o">.</span><span class="n">org</span>
+<span class="n">port</span>   <span class="o">|</span> <span class="mi">8080</span>
+       <span class="o">|</span> <span class="n">up</span> <span class="ow">and</span> <span class="n">running</span>
+       <span class="o">|</span>
+</pre></div>
+</div>
+<p>Associations and items may stand in any order; the
+order in which they are written is kept.</p>
+</div>
+<div class="admonition-example-layer-2 admonition">
+<p class="admonition-title">Example: layer 2</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">|</span> <span class="n">confirmation</span> <span class="n">flow</span> <span class="k">for</span> <span class="n">pickup</span> <span class="n">orders</span>
+<span class="n">update</span>         <span class="o">|</span>
+<span class="n">implementation</span> <span class="o">|</span>
+<span class="n">task</span>           <span class="o">|</span> <span class="n">combine</span> <span class="n">confirmations</span>
+<span class="n">when</span> <span class="n">user</span>      <span class="o">|</span> <span class="n">proceeds</span> <span class="n">to</span> <span class="n">checkout</span>
+<span class="n">then</span> <span class="n">agent</span>     <span class="o">||</span> <span class="n">gives</span> <span class="n">summary</span><span class="p">,</span> <span class="n">total</span> <span class="ow">and</span> <span class="n">pickup</span> <span class="n">time</span>
+               <span class="o">|</span> <span class="n">asks</span> <span class="k">for</span> <span class="n">one</span> <span class="n">confirmation</span>
+               <span class="o">|</span>
+               <span class="o">|</span>
+               <span class="o">|</span>
+</pre></div>
+</div>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Data-conv.-325"><span class="xref std std-term">Data [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Keel-Configuration-pr.-277"><span class="xref std std-term">Keel Configuration [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Layer-1-conv.-325"><span class="xref std std-term">Layer 1 [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Layer-2-conv.-325"><span class="xref std std-term">Layer 2 [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Mode-pr.-277">Mode [pr. 277]<a class="headerlink" href="#term-Mode-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: one of the following modes:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>reading</p></li>
+<li><p>writing</p></li>
+<li><p>storage</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>: may change the spelling, for example the
+padding or the end of a line, but never the records</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Mode-conv.-325"><span class="xref std std-term">Mode [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Mode-Convert-conv.-325"><span class="xref std std-term">Mode: Convert [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Padding-pr.-277"><span class="xref std std-term">Padding [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Padding-pr.-277">Padding [pr. 277]<a class="headerlink" href="#term-Padding-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: whitespace around names, values and separators</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must belong to the reading mode</p></li>
+<li><p>must include the leading and the trailing
+whitespace of a value: a value has no meaningful
+whitespace at its edges</p></li>
+<li><p>may be removed, or treated differently, in the
+writing and the storage modes</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Close-All-pr.-277"><span class="xref std std-term">Close All [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Mode-pr.-277"><span class="xref std std-term">Mode [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Parse-Status-pr.-277">Parse Status [pr. 277]<a class="headerlink" href="#term-Parse-Status-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the outcome that a reader returns together with
+the data:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p><em>parsed</em>: no record raised an error</p></li>
+<li><p><em>parsed with errors</em>: at least one record raised an
+error</p></li>
+</ul>
+</div></blockquote>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be returned with the data of every Keel file</p></li>
+<li><p>must be returned, when it is <em>parsed with errors</em>,
+with the number and the content of every line that
+raised an error</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Error-pr.-277"><span class="xref std std-term">Error [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Keel-File-Read-pr.-277"><span class="xref std std-term">Keel File: Read [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Skip-pr.-277"><span class="xref std std-term">Skip [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Primary-Separator-pr.-277">Primary Separator [pr. 277]<a class="headerlink" href="#term-Primary-Separator-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a primary separator</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must be the end of a line: <code class="docutils literal notranslate"><span class="pre">\n</span></code> or <code class="docutils literal notranslate"><span class="pre">\r\n</span></code></p></li>
+<li><p>must be <code class="docutils literal notranslate"><span class="pre">\n</span></code> only, when the producer and the
+consumer agree on that strict limitation</p></li>
+<li><p>may be left out after the last record of a file</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Primary-Separator-conv.-325"><span class="xref std std-term">Primary Separator [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Secondary-Separator-pr.-277">Secondary Separator [pr. 277]<a class="headerlink" href="#term-Secondary-Separator-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a secondary separator</p>
+<p><strong>OBEYS</strong>: must be a vertical bar (<code class="docutils literal notranslate"><span class="pre">|</span></code>)</p>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Secondary-Separator-conv.-325"><span class="xref std std-term">Secondary Separator [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Skip-pr.-277">Skip [pr. 277]<a class="headerlink" href="#term-Skip-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: the handling of a skippable record</p>
+<p><strong>OBEYS</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>must leave the record out of the data, and read
+the rest of the file as if the record were absent</p></li>
+<li><p>must leave the parse status unchanged: a skipped
+record carries no data, so nothing is lost</p></li>
+<li><p>may be reported by the reader, with the number and
+the content of the line</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Catalog-pr.-277"><span class="xref std std-term">Catalog [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Construct-Status-Impossible-conv.-325"><span class="xref std std-term">Construct Status: Impossible [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Error-pr.-277"><span class="xref std std-term">Error [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Start-With-First-Item-pr.-277">Start With First Item [pr. 277]<a class="headerlink" href="#term-Start-With-First-Item-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>IS</strong>: a start with first item</p>
+<p><strong>OBEYS</strong>: must be spelled <code class="docutils literal notranslate"><span class="pre">N</span> <span class="pre">||</span> <span class="pre">V</span></code></p>
+<div class="admonition-example admonition">
+<p class="admonition-title">Example</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">turns</span> <span class="o">||</span> <span class="n">one</span>
+      <span class="o">|</span> <span class="n">two</span>
+      <span class="o">|</span>
+</pre></div>
+</div>
+</div>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Start-With-First-Item-conv.-325"><span class="xref std std-term">Start With First Item [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="examples">
+<h2>Examples<a class="headerlink" href="#examples" title="Link to this heading">#</a></h2>
+<p>Each example names the layer it needs. A file that needs
+layer 1 reads the same at layer 2.</p>
+<p class="rubric">Settings (layer 1)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">name</span>    <span class="o">|</span> <span class="n">Lab69</span>
+<span class="n">version</span> <span class="o">|</span> <span class="mf">0.1</span>
+<span class="n">owner</span>   <span class="o">|</span> <span class="n">research</span> <span class="n">team</span>
+</pre></div>
+</div>
+<p>Three pairs. Whitespace around names, values and the
+vertical bar is padding, so the bars may be aligned or not.</p>
+<p class="rubric">A list (layer 1)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">tags</span> <span class="o">|</span>
+     <span class="o">|</span> <span class="n">plain</span> <span class="n">text</span>
+     <span class="o">|</span> <span class="n">configuration</span>
+     <span class="o">|</span> <span class="n">local</span>
+     <span class="o">|</span>
+</pre></div>
+</div>
+<p>A sequence start, three items and a sequence end. At layer
+1 a sequence holds items only, so it is always a list.</p>
+<p class="rubric">Names may repeat (layer 1)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">step</span> <span class="o">|</span> <span class="n">collect</span> <span class="n">findings</span>
+<span class="n">step</span> <span class="o">|</span> <span class="n">group</span> <span class="n">them</span>
+<span class="n">step</span> <span class="o">|</span> <span class="n">publish</span>
+</pre></div>
+</div>
+<p>Data is a sequence, not a map: the three pairs keep their
+order, and none of them replaces another.</p>
+<p class="rubric">A value may contain the vertical bar (layer 1)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">pattern</span> <span class="o">|</span> <span class="n">a</span><span class="o">|</span><span class="n">b</span><span class="o">|</span><span class="n">c</span>
+<span class="n">command</span> <span class="o">|</span> <span class="n">grep</span> <span class="s2">"x | y"</span> <span class="n">notes</span><span class="o">.</span><span class="n">txt</span>
+</pre></div>
+</div>
+<p>Only the first vertical bar ends the name. The value of
+<code class="docutils literal notranslate"><span class="pre">pattern</span></code> is <code class="docutils literal notranslate"><span class="pre">a|b|c</span></code>, with no quoting and no escaping.</p>
+<p class="rubric">A blank line closes what is open (layer 1)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">fruits</span> <span class="o">|</span>
+       <span class="o">|</span> <span class="n">apples</span>
+       <span class="o">|</span> <span class="n">pears</span>
+
+<span class="n">vegetables</span> <span class="o">|</span>
+           <span class="o">|</span> <span class="n">carrots</span>
+           <span class="o">|</span>
+</pre></div>
+</div>
+<p>The blank line closes <code class="docutils literal notranslate"><span class="pre">fruits</span></code>, so <code class="docutils literal notranslate"><span class="pre">vegetables</span></code> starts at
+the top level. Closing <code class="docutils literal notranslate"><span class="pre">fruits</span></code> with <code class="docutils literal notranslate"><span class="pre">|</span></code> would mean the
+same.</p>
+<p class="rubric">There is no empty value (layer 1)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">title</span>  <span class="o">|</span>
+<span class="n">author</span> <span class="o">|</span> <span class="n">Ada</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">title</span> <span class="pre">|</span></code> is not a pair with an empty value: it opens a
+sequence. <code class="docutils literal notranslate"><span class="pre">author</span> <span class="pre">|</span> <span class="pre">Ada</span></code> then stands inside that sequence,
+which layer 1 does not support, so a reader at layer 1
+reports an error. To say that the title is unknown, leave
+the record out:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">author</span> <span class="o">|</span> <span class="n">Ada</span>
+</pre></div>
+</div>
+<p class="rubric">An object (layer 2)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">server</span> <span class="o">|</span>
+<span class="n">host</span>   <span class="o">|</span> <span class="n">example</span><span class="o">.</span><span class="n">org</span>
+<span class="n">port</span>   <span class="o">|</span> <span class="mi">8080</span>
+       <span class="o">|</span>
+</pre></div>
+</div>
+<p>A sequence that holds associations. For comparison, JSON
+writes the same data as
+<code class="docutils literal notranslate"><span class="pre">{&quot;server&quot;:</span> <span class="pre">{&quot;host&quot;:</span> <span class="pre">&quot;example.org&quot;,</span> <span class="pre">&quot;port&quot;:</span> <span class="pre">&quot;8080&quot;}}</span></code>;
+in Keel the port is characters too, as every value is.</p>
+<p class="rubric">Nesting (layer 2)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">server</span> <span class="o">|</span>
+<span class="n">host</span>   <span class="o">|</span> <span class="n">example</span><span class="o">.</span><span class="n">org</span>
+<span class="n">tls</span>    <span class="o">|</span>
+<span class="n">cert</span>   <span class="o">|</span> <span class="o">/</span><span class="n">etc</span><span class="o">/</span><span class="n">keel</span><span class="o">/</span><span class="n">cert</span><span class="o">.</span><span class="n">pem</span>
+<span class="n">key</span>    <span class="o">|</span> <span class="o">/</span><span class="n">etc</span><span class="o">/</span><span class="n">keel</span><span class="o">/</span><span class="n">key</span><span class="o">.</span><span class="n">pem</span>
+       <span class="o">|</span>
+<span class="n">port</span>   <span class="o">|</span> <span class="mi">8443</span>
+       <span class="o">|</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">tls</span> <span class="pre">|</span></code> inside <code class="docutils literal notranslate"><span class="pre">server</span></code> starts a nested sequence; the first
+<code class="docutils literal notranslate"><span class="pre">|</span></code> closes <code class="docutils literal notranslate"><span class="pre">tls</span></code>, the second closes <code class="docutils literal notranslate"><span class="pre">server</span></code>. Slashes in a
+value are ordinary characters.</p>
+<p class="rubric">A mixed sequence (layer 2)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">server</span> <span class="o">|</span>
+<span class="n">host</span>   <span class="o">|</span> <span class="n">example</span><span class="o">.</span><span class="n">org</span>
+<span class="n">port</span>   <span class="o">|</span> <span class="mi">8080</span>
+       <span class="o">|</span> <span class="n">up</span> <span class="ow">and</span> <span class="n">running</span>
+       <span class="o">|</span>
+</pre></div>
+</div>
+<p>Associations and an item in one sequence, in any order;
+the order written is kept. JSON has no direct equivalent:
+its objects hold only named members and its arrays only
+unnamed ones.</p>
+<p class="rubric">A sequence that starts with its first item (layer 2)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">colours</span> <span class="o">||</span> <span class="n">red</span>
+        <span class="o">|</span> <span class="n">green</span>
+        <span class="o">|</span> <span class="n">blue</span>
+        <span class="o">|</span>
+</pre></div>
+</div>
+<p><code class="docutils literal notranslate"><span class="pre">colours</span> <span class="pre">||</span> <span class="pre">red</span></code> opens <code class="docutils literal notranslate"><span class="pre">colours</span></code> and adds <code class="docutils literal notranslate"><span class="pre">red</span></code> in one
+record. It reads the same as <code class="docutils literal notranslate"><span class="pre">colours</span> <span class="pre">|</span></code> followed by
+<code class="docutils literal notranslate"><span class="pre">|</span> <span class="pre">red</span></code>.</p>
+<p class="rubric">Several sequences of the same kind (layer 2)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">servers</span> <span class="o">|</span>
+<span class="n">server</span>  <span class="o">|</span>
+<span class="n">host</span>    <span class="o">|</span> <span class="n">a</span><span class="o">.</span><span class="n">example</span><span class="o">.</span><span class="n">org</span>
+        <span class="o">|</span>
+<span class="n">server</span>  <span class="o">|</span>
+<span class="n">host</span>    <span class="o">|</span> <span class="n">b</span><span class="o">.</span><span class="n">example</span><span class="o">.</span><span class="n">org</span>
+        <span class="o">|</span>
+        <span class="o">|</span>
+</pre></div>
+</div>
+<p>Two nested sequences with the same name inside <code class="docutils literal notranslate"><span class="pre">servers</span></code>.
+Names may repeat at every level.</p>
+<p class="rubric">Comments (layer 2)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="o">|</span> <span class="n">database</span> <span class="n">settings</span>
+<span class="n">db</span>   <span class="o">|</span>
+<span class="n">host</span> <span class="o">|</span> <span class="n">localhost</span>
+<span class="n">port</span> <span class="o">|</span> <span class="mi">5432</span>
+     <span class="o">|</span>
+<span class="o">|</span> <span class="n">the</span> <span class="n">replica</span> <span class="ow">is</span> <span class="n">configured</span> <span class="n">separately</span>
+</pre></div>
+</div>
+<p>A record that starts with a vertical bar is a comment only
+where no sequence is open. Inside a sequence the same
+record is an item and belongs to the data:</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="n">db</span>   <span class="o">|</span>
+<span class="n">host</span> <span class="o">|</span> <span class="n">localhost</span>
+     <span class="o">|</span> <span class="n">primary</span> <span class="n">only</span>
+     <span class="o">|</span>
+</pre></div>
+</div>
+<p>Here <code class="docutils literal notranslate"><span class="pre">primary</span> <span class="pre">only</span></code> is an item of <code class="docutils literal notranslate"><span class="pre">db</span></code>, not a comment.</p>
+<p class="rubric">Records that carry their own context (layer 1)</p>
+<div class="highlight-default notranslate"><div class="highlight"><pre><span></span><span class="mi">1042</span> <span class="o">|</span> <span class="mi">2</span> <span class="n">tacos</span>
+<span class="mi">1042</span> <span class="o">|</span> <span class="mi">1</span> <span class="n">guacamole</span>
+<span class="mi">1043</span> <span class="o">|</span> <span class="mi">3</span> <span class="n">burritos</span>
+</pre></div>
+</div>
+<p>Where a stream may lose records, the data can avoid
+sequences altogether: each pair names the order it belongs
+to, so no lost sequence end can move a record into the
+wrong group.</p>
+<p class="rubric">Records that Keel skips or refuses</p>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 40.0%" />
+<col style="width: 60.0%" />
+</colgroup>
+<thead>
+<tr class="row-odd"><th class="head"><p>Line</p></th>
+<th class="head"><p>What a reader does</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">just</span> <span class="pre">some</span> <span class="pre">words</span></code></p></td>
+<td><p>skips it: a record without a vertical bar has no
+meaning</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">|</span></code> where no sequence is open</p></td>
+<td><p>skips it: there is no sequence to close</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">notes</span> <span class="pre">|</span></code> followed by <code class="docutils literal notranslate"><span class="pre">|</span></code></p></td>
+<td><p>skips both: an empty sequence carries nothing</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">||</span> <span class="pre">orphan</span></code></p></td>
+<td><p>leaves it out and reports an error: a sequence without
+a name may receive a meaning in a later layer</p></td>
+</tr>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">port</span> <span class="pre">|</span> <span class="pre">8080</span></code> inside a sequence, read at layer 1</p></td>
+<td><p>leaves it out and reports an error: the file needs
+layer 2</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A skipped line leaves the parse status <em>parsed</em>. A line that
+raises an error makes it <em>parsed with errors</em>, and the
+reader reports the number and the content of the line.</p>
+</section>
+<section id="methods">
+<h2>Methods<a class="headerlink" href="#methods" title="Link to this heading">#</a></h2>
+<dl class="glossary">
+<dt id="term-Keel-File-Read-pr.-277">Keel File: Read [pr. 277]<a class="headerlink" href="#term-Keel-File-Read-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>layer: take from the agreement between the
+producer and the consumer, or take layer 2 when
+there is none – as {layer}</p></li>
+<li><p>keel file: split at the ends of lines – as {lines}</p></li>
+<li><p>padding: remove from each of {lines}, so that a
+line that holds only whitespace becomes a blank
+line</p></li>
+<li><p>{lines}: read as data at {layer}, leaving out each
+record that is skipped or raises an error – as
+{data}</p></li>
+<li><p>errors: collect the number and the content of each
+line that raised an error – as {errors}</p></li>
+<li><p>parse status: set to <em>parsed</em> when {errors} is
+empty, and to <em>parsed with errors</em> otherwise – as
+{status}</p></li>
+<li><p>{data}: return together with {status} and {errors}</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#term-Data-Read-conv.-325"><span class="xref std std-term">Data: Read [conv. 325]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Error-pr.-277"><span class="xref std std-term">Error [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="#term-Parse-Status-pr.-277"><span class="xref std std-term">Parse Status [pr. 277]</span></a></p></li>
+</ul>
+</div>
+</dd>
+<dt id="term-Mode-Convert-pr.-277">Mode: Convert [pr. 277]<a class="headerlink" href="#term-Mode-Convert-pr.-277" title="Link to this term">#</a></dt><dd><p><strong>DO</strong>:</p>
+<blockquote>
+<div><ul class="simple">
+<li><p>keel file: read in the source mode – as {records}</p></li>
+<li><p>{records}: write in the target mode, choosing the
+spelling of that mode</p></li>
+<li><p>records: compare with {records}, and reject the
+conversion when they differ</p></li>
+</ul>
+</div></blockquote>
+<div class="admonition seealso">
+<p class="admonition-title">See also</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="#term-Keel-File-Read-pr.-277"><span class="xref std std-term">Keel File: Read [pr. 277]</span></a></p></li>
+<li><p><a class="reference internal" href="convention.325.html#term-Mode-Convert-conv.-325"><span class="xref std std-term">Mode: Convert [conv. 325]</span></a></p></li>
+</ul>
+</div>
+</dd>
+</dl>
+</section>
+<section id="h-ref">
+<h2>+ References<a class="headerlink" href="#h-ref" title="Link to this heading">#</a></h2>
+<p class="rubric">Basis</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="convention.325.html#writing-precisely-convention-325"><span class="std std-ref">Simple Data Storage Model</span></a></p></li>
+<li><p><a class="reference internal" href="proposition.313.html#writing-precisely-proposition-313"><span class="std std-ref">Simple Data Storage Model</span></a></p></li>
+</ul>
+<p class="rubric">Notation</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="practice.804.html#writing-precisely-practice-804"><span class="std std-ref">Keel Symbolic Notation</span></a></p></li>
+</ul>
+<p class="rubric">Used by</p>
+<ul class="simple">
+<li><p><a class="reference internal" href="practice.681.html#writing-precisely-practice-681"><span class="std std-ref">Lab69</span></a></p></li>
+</ul>
+</section>
+<section id="h-page-info">
+<h2>+ Page Info<a class="headerlink" href="#h-page-info" title="Link to this heading">#</a></h2>
+<div class="table colwidths-given docutils container">
+<table class="docutils align-default">
+<colgroup>
+<col style="width: 75.0%" />
+<col style="width: 25.0%" />
+</colgroup>
+<tbody>
+<tr class="row-odd"><td><p>Version</p></td>
+<td><p>0.1</p></td>
+</tr>
+<tr class="row-even"><td><p>Revision</p></td>
+<td><p>2026-12-13</p></td>
+</tr>
+<tr class="row-odd"><td><p>Written.by</p></td>
+<td><p>Borys Belinsky (<a class="reference external" href="mailto:borys&#46;belinsky&#37;&#52;&#48;protonmail&#46;com">borys<span>&#46;</span>belinsky<span>&#64;</span>protonmail<span>&#46;</span>com</a>)</p></td>
+</tr>
+<tr class="row-even"><td><p>Assisted.by</p></td>
+<td><p>Anthropic Claude, Opus 5.5</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+
+</article><footer class="bz-article-footer">
+  
+  
+    <nav class="bz-related-pages" aria-label="Related pages navigation"><a class="bz-related-pages-previous" href="practice.715.html" rel="prev">
+    <span>Previous</span><span class="bz-related-pages-title">Term Lattice</span></a><a class="bz-related-pages-next" href="practice.681.html" rel="next">
+    <span>Next</span>
+    <span class="bz-related-pages-title">Lab69</span>
+  </a></nav>
+  
+
+</footer><aside class="bz-sidebar-secondary" data-drawer="bz-sidebar-secondary">
+  
+  
+    <nav class="bz-sidebar-toc" aria-label="Table of contents">
+  <p>On this page</p><ul>
+<li><a class="reference internal" href="#definitions">Definitions</a></li>
+<li><a class="reference internal" href="#examples">Examples</a></li>
+<li><a class="reference internal" href="#methods">Methods</a></li>
+<li><a class="reference internal" href="#h-ref">+ References</a></li>
+<li><a class="reference internal" href="#h-page-info">+ Page Info</a></li>
+</ul></nav>
+  
+    
+
+
+  
+    
+  
+    
+  
+
+</aside></main>
+  </div>
+<footer class="bz-footer">
+  <div class="bz-footer-copyright"><p class="bz-copyright">© Copyright 2026 Borys Belinsky (borys.belinsky@protonmail.com). Content licensed under CC BY 4.0.</p><p>
+    
+    
+    
+      Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a href="https://github.com/aksiome/breeze">Breeze theme</a>.
+    
+  </p>
+</div>
+</footer><a href="#" class="bz-back-to-top">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+      <path d="m5 12 7-7 7 7"/><path d="M12 19V5"/>
+    </svg>
+    <span>Back to top</span>
+  </a>
+  <label class="bz-overlay bz-overlay-primary" for="bz-sidebar-primary"></label>
+  <label class="bz-overlay bz-overlay-secondary" for="bz-sidebar-secondary"></label>
+  <input type="checkbox" name="bz-sidebar-primary" id="bz-sidebar-primary" aria-label="Toggle section navigation">
+  <input type="checkbox" name="bz-sidebar-secondary" id="bz-sidebar-secondary" aria-label="Toggle table of contents"><script src="_static/documentation_options.js?v=5929fcd5"></script><script src="_static/doctools.js?v=fd6eb6e6"></script><script src="_static/sphinx_highlight.js?v=6ffebe34"></script></body>
+</html>
