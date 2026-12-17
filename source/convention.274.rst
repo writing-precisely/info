@@ -7,7 +7,7 @@ Expected and Provided Terms
 .. highlights:: Purpose
 
    This convention defines a method for evaluating a text by
-   what it actually explains: the text is analyzed through
+   what it actually explains: the text is analysed through
    its terms.
 
 
@@ -80,8 +80,8 @@ Definitions
 
    Balancing [conv. 274]
 
-      ~ is organizing text in such a way that those parts
-      that are recognized to be on the same level
+      ~ is organising text in such a way that those parts
+      that are recognised to be on the same level
       (structurally or semantically) must carry a comparable
       degree of detail.
 
@@ -239,14 +239,14 @@ Definitions
    Derived Term [conv. 274]
 
       ~ is an expected term that enters the verified term
-      catalog as a part of another term without being
+      catalogue as a part of another term without being
       introduced by itself.
 
 
       .. seealso::
 
          - :term:`Broader Substitute [conv. 274]`
-         - :term:`Verified Term Catalog [conv. 274]`
+         - :term:`Verified Term Catalogue [conv. 274]`
 
 
    Distinguishing Feature [conv. 274]
@@ -452,7 +452,7 @@ Definitions
    Provided Term [conv. 274]
 
       ~ is a term the author defines in the text via the
-      recognized definition forms.
+      recognised definition forms.
 
       .. note::
 
@@ -486,7 +486,7 @@ Definitions
 
       .. important::
 
-         A ~ serves the verified term catalog: analyzing ~s reveals
+         A ~ serves the verified term catalogue: analysing ~s reveals
          terms that are missing or misused. The name of a ~
          can itself be a hedge or a misused expected term.
 
@@ -494,7 +494,7 @@ Definitions
 
          - :term:`Hedge [conv. 274]`
          - :term:`Statement [conv. 274]`
-         - :term:`Verified Term Catalog [conv. 274]`
+         - :term:`Verified Term Catalogue [conv. 274]`
 
 
    Statement [conv. 274]
@@ -533,19 +533,19 @@ Definitions
          - :term:`Expected Term [conv. 274]`
          - :term:`Insider Term [conv. 274]`
          - :term:`Provided Term [conv. 274]`
-         - :term:`Verified Term Catalog [conv. 274]`
+         - :term:`Verified Term Catalogue [conv. 274]`
 
 
    Term Association [conv. 274]
 
       ~ is the label a term receives in the verified term
-      catalog: expected term or provided term.
+      catalogue: expected term or provided term.
 
       .. seealso::
 
          - :term:`Expected Term [conv. 274]`
          - :term:`Provided Term [conv. 274]`
-         - :term:`Verified Term Catalog [conv. 274]`
+         - :term:`Verified Term Catalogue [conv. 274]`
 
 
    Unabridged Term Register [conv. 274]
@@ -558,9 +558,9 @@ Definitions
 
          - :term:`Pseudo-Term [conv. 274]`
          - :term:`Unverified Term [conv. 274]`
-         - :term:`Verified Term Catalog [conv. 274]`
+         - :term:`Verified Term Catalogue [conv. 274]`
 
-   Verified Term Catalog [conv. 274]
+   Verified Term Catalogue [conv. 274]
 
       ~ is the record of the terms that have passed
       verification, each with its term association.

@@ -1,5 +1,5 @@
 
-Keep in mind that sequential numbers are **not** recognized
+Keep in mind that sequential numbers are **not** recognised
 as stable because they feature the `ordered` property in
 addition to `unique`, which negatively affects the stability
 due to the complicated logic for assigning next identifiers.

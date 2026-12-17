@@ -14,7 +14,7 @@ available.
 Artificial intelligence was introduced to the world at large
 through quite a modest user interface: a prompt area to "ask
 anything you want", the response area for intelligent
-responses, and simple ways to organize conversations. This
+responses, and simple ways to organise conversations. This
 contradicts the expectation based on experience of using
 modern software.
 
@@ -23,7 +23,7 @@ modern software.
 It Is Unique
 ============================================================
 
-As soon as we realize that artificial intelligence is a
+As soon as we realise that artificial intelligence is a
 unique phenomenon that functions on principles totally
 different from what constitutes conventional software, we
 shatter not only the idea of user interface but also the
@@ -36,7 +36,7 @@ formal expressions, such as in programming languages, that
 you have to learn specifically. Everyday language with all
 its irregularity, ambiguity, and vagueness will suffice. AI
 will understand you and respond by answering hard questions,
-analyzing complex ideas, even constructing software along
+analysing complex ideas, even constructing software along
 with a sophisticated user interface.
 
 .. _writing-precisely.perspective.528-93:
@@ -77,7 +77,7 @@ system with all the uncertainty that comes with changes.
 
 We must discipline ourselves to use the language as a tool
 and apply a well defined protocol for controlling the AI by
-restricting it to a specific role, by analyzing and giving
+restricting it to a specific role, by analysing and giving
 feedback, and by seeking ambiguity and vagueness across
 instructions. The discipline works as long as the language
 is precise, AI stays within the boundaries of the assigned

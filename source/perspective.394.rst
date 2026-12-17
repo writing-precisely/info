@@ -25,7 +25,7 @@ are terms the system cannot define. These are foundation
 terms. The system owns them, but it does not own their
 definitions, which rest on what the reader already
 knows. Instead of defining foundation terms, the system
-introduces them in a dedicated, formalized space, using
+introduces them in a dedicated, formalised space, using
 :term:`expected terms <Expected Term [conv. 274]>` carefully
 chosen for this particular system. In this way, a closed
 term system gives them a stable base. Without it, foundation
@@ -48,7 +48,7 @@ Levels of Detail
 The consistency of the levels of detail deals with another
 problem: without it, the structure of the system becomes
 obscure. What does an online store consist of? A product
-catalog, a shopping cart, a checkout, and a message queue.
+catalogue, a shopping cart, a checkout, and a message queue.
 Each of these terms can be well defined, and the list looks
 complete. Yet the message queue is how the checkout passes
 orders on for processing: it is not a part of the store next
@@ -92,11 +92,11 @@ another section, a link leads to a document whose level the
 reader knows before starting to read.
 
 
-Tiers: Term Catalogs in Document Types
+Tiers: Term Catalogues in Document Types
 ============================================================
 
 When a closed term system is implemented in a set of
-documents, the level of detail becomes its organizing
+documents, the level of detail becomes its organising
 principle. Suppose the level of detail is applied
 consistently per document, and each document is treated as
 an instance of a document type: a set of predefined sections
@@ -111,11 +111,11 @@ specific document type form a closed term system, too: terms
 defined in instances of more general document types are known
 to its reader and work within it as expected terms. Provided
 the level of detail covers the whole document, the terms in
-the catalog can be evaluated as expected or provided terms,
+the catalogue can be evaluated as expected or provided terms,
 which reveals problems such as missing term relations or
 :ref:`excessive details <writing-precisely.perspective.452-91>`.
 
-The catalog of terms defined in one instance constitutes a
+The catalogue of terms defined in one instance constitutes a
 separate tier within the closed term system being designed.
 If each term is defined in only one instance, it belongs to
 exactly one tier, and the document type of that instance
@@ -136,7 +136,7 @@ ones.
 
 When an order is instantiated, the instances of its document
 types form a closed term system as the product, and their
-term catalogs become its tiers.
+term catalogues become its tiers.
 
 
 |h.ref|

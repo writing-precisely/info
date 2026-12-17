@@ -55,7 +55,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [pr. 277]`
+         - :term:`Catalogue [pr. 277]`
          - :term:`Implementation [conv. 325]`
          - :term:`Keel File [pr. 277]`
          - :term:`Layer [conv. 325]`
@@ -312,7 +312,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [pr. 277]`
+         - :term:`Catalogue [pr. 277]`
          - :term:`Construct Status: Impossible [conv. 325]`
          - :term:`Error [pr. 277]`
 
@@ -366,7 +366,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [pr. 277]`
+         - :term:`Catalogue [pr. 277]`
          - :term:`Construct Status: Undefined [conv. 325]`
          - :term:`Parse Status [pr. 277]`
          - :term:`Skip [pr. 277]`
@@ -395,14 +395,14 @@ Definitions
          - :term:`Skip [pr. 277]`
 
 
-   Catalog [pr. 277]
+   Catalogue [pr. 277]
 
-      |is| a catalog
+      |is| a catalogue
 
       |obeys|
 
          - must inherit every construct status of the
-           catalog of :ref:`writing-precisely.convention.325`
+           catalogue of :ref:`writing-precisely.convention.325`
          - must state how Keel handles each record construct
            that is undefined, unsupported, impossible or
            excluded
@@ -478,7 +478,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Construct Status [conv. 325]`
          - :term:`Error [pr. 277]`
          - :term:`Skip [pr. 277]`

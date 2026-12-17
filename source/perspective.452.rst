@@ -67,7 +67,7 @@ Target Audience Expansion
 ============================================================
 
 Place the target audience into the confines of the text as
-the reader's scope to realize that this scope is not static.
+the reader's scope to realise that this scope is not static.
 As soon as the reader consumes the next concept from the text
 scope, the concept travels to the reader's scope. It is now
 known to the reader.

@@ -41,7 +41,7 @@ let alone complex data structures. Even a shopping list is
 out of scope.
 
 Names and values, heading and prose, list items
-are examples when information is organized around
+are examples when information is organised around
 pairs. One element of a pair is associated with capturing
 the purpose, label, or name of data and the other element
 holds the associated value.
@@ -79,7 +79,7 @@ and the same name multiple times.
 
 There is no way to require the order of pairs.
 
-Layer 1 recognizes only correctly formed pairs and ignores
+Layer 1 recognises only correctly formed pairs and ignores
 everything else. As such, it is very easy to implement.
 
 Additional capabilities must be encoded in special names or

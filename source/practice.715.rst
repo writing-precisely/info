@@ -70,7 +70,7 @@ Definitions
    Basis [pr. 715]
 
       |is| a document whose tier another document reads as
-      its catalog of expected terms
+      its catalogue of expected terms
 
       |obeys| must be listed under Basis in the references
       of the document that reads it
@@ -362,7 +362,7 @@ Definitions
       |is| a facet, introduced by ``|includes|``
 
       |contributes| entry: by listing the defined terms
-      without which the term cannot be initialized
+      without which the term cannot be initialised
 
       .. seealso::
 
@@ -428,7 +428,7 @@ Definitions
    Notation [pr. 715]
 
       |is| a document whose notation another document uses to
-      write spellings, without reading its tier as a catalog
+      write spellings, without reading its tier as a catalogue
 
       |obeys| must be listed under Notation in the references
       of the document that uses it
@@ -467,7 +467,7 @@ Definitions
       must answer, and then giving the solution in general
       form
 
-      |obeys| must criticize nothing: what motivates the
+      |obeys| must criticise nothing: what motivates the
       question stays in the origin
 
       .. seealso::
@@ -798,7 +798,7 @@ Definitions
 
       |is| a document whose definitions another document
       accepts for the terms it uses, without reading its tier
-      as a catalog
+      as a catalogue
 
       |obeys| must be listed under Trust in the references of
       the document that accepts it

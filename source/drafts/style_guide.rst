@@ -37,9 +37,9 @@ Terms
 
       .. admonition:: Example
 
-	 Attribute Catalog [conv. 696]
+	 Attribute Catalogue [conv. 696]
 
-	    Refers to the term *Attribute Catalog* which is defined in
+	    Refers to the term *Attribute Catalogue* which is defined in
 	    *convention* with the identifier **696**.
 
       .. seealso::

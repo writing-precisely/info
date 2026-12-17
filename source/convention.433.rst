@@ -35,10 +35,10 @@ Definitions
 
    Closed Term System [conv. 433]
 
-      |is| a catalog of terms
+      |is| a catalogue of terms
 
       |obeys| must define every term through other terms of
-      the catalog or through terms of more general document
+      the catalogue or through terms of more general document
       types
 
       .. seealso::
@@ -193,7 +193,7 @@ Definitions
 
    Tier [conv. 433]
 
-      |is| the catalog of terms that one document defines
+      |is| the catalogue of terms that one document defines
 
       |obeys| must be a closed term system
 

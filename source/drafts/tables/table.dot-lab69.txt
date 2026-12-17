@@ -8,8 +8,8 @@
 	 * - name
 	   - human-readable reference
 	   - yes
-	 * - attribute.catalog
-	   - reference to a catalog that defines applicable
+	 * - attribute.catalogue
+	   - reference to a catalogue that defines applicable
              attribute codes and names.
 	   - no
 	 * - attribute.separator

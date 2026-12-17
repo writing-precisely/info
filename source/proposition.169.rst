@@ -46,7 +46,7 @@ Assumptions
    defines a kind of relation must be followed by every agent
    that works with the system.
 2. Each document type must read the document type above it as
-   its catalog of expected terms, and requires only that
+   its catalogue of expected terms, and requires only that
    those terms be defined.
 3. Foundation terms may be introduced only in the dedicated
    place, so that a term that is neither defined nor expected

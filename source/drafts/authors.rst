@@ -36,7 +36,7 @@ ask, it fills every gap with a plausible guess. So the real
 point of control is not the prompt but the texts the agent
 works from. If they define the product precisely, a human
 and an agent can shape it together. That's the idea at the
-center of this site: well-defined text as the
+centre of this site: well-defined text as the
 :ref:`interface between a human and AI
 <writing-precisely.perspective.528>`.
 

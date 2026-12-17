@@ -18,7 +18,7 @@ Writing Precisely
    3. **Concise**: The relevant text must only include the
       details which belong to the current context.
 
-   This discipline realizes these intentions via its own
+   This discipline realises these intentions via its own
    methods and tools.
 
    The goal of `Precise writing` is to produce text as a
