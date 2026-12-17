@@ -13,7 +13,7 @@ the data.
 
 .. highlights:: Opportunity
 
-   Can a minimalistic data storage model
+   Can a minimalistic data storage model:
 
       - provide features comparable to those of established
         plain text formats, such as JSON, YAML and TOML:
@@ -51,7 +51,7 @@ Capabilities
    layer my data needs, without having to implement the
    whole model.
 7. While choosing an implementation, I can see from its
-   catalog what it supports and how it handles every
+   catalogue what it supports and how it handles every
    possible record, without having to read its parser.
 8. While moving data between reading, writing and storage,
    I can change how it is spelled, without having to accept

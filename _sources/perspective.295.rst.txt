@@ -96,7 +96,7 @@ conventions.
 Record Identifiers Have Only Two Features
 ------------------------------------------------------------
 
-A `record indentifier` has only two properties: it may not
+A `record identifier` has only two properties: it may not
 contain the `separator` and it must be unique in an
 attribute file. *Uniqueness* is required to enable
 :ref:`relations <writing-precisely.perspective.295-98>`.

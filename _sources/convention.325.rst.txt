@@ -49,7 +49,7 @@ Definitions
          - :term:`Record Construct [conv. 325]`
 
 
-   Catalog [conv. 325]
+   Catalogue [conv. 325]
 
       |is| the table of every possible record construct with
       its construct status at each layer
@@ -254,7 +254,7 @@ Definitions
          - impossible
          - excluded
 
-      |contributes| catalog: by stating, for each record
+      |contributes| catalogue: by stating, for each record
       construct, whether a layer gives it a meaning, and
       whether any meaning can be extracted from it
 
@@ -263,7 +263,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Construct Status: Defined [conv. 325]`
          - :term:`Construct Status: Excluded [conv. 325]`
          - :term:`Construct Status: Impossible [conv. 325]`
@@ -293,9 +293,9 @@ Definitions
 
       |contributes|
 
-         - catalog of this convention: by showing how the
+         - catalogue of this convention: by showing how the
            record constructs are distributed across layers
-         - catalog of an implementation: by marking a record
+         - catalogue of an implementation: by marking a record
            construct that its parent defines but the
            implementation does not handle
 
@@ -312,7 +312,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Construct Status [conv. 325]`
          - :term:`Implementation [conv. 325]`
          - :term:`Layer [conv. 325]`
@@ -346,7 +346,7 @@ Definitions
 
       |is| a construct status
 
-      |contributes| catalog: by marking a record construct
+      |contributes| catalogue: by marking a record construct
       from which the logic of the model extracts no meaning
       at any layer
 
@@ -375,7 +375,7 @@ Definitions
 
       |is| a construct status
 
-      |contributes| catalog: by marking a record construct
+      |contributes| catalogue: by marking a record construct
       whose only meaning would be missing data
 
       |obeys| must not be defined by any implementation
@@ -541,11 +541,11 @@ Definitions
       |includes|
 
          - parent
-         - catalog
+         - catalogue
 
       |obeys|
 
-         - must inherit the catalog and the construct
+         - must inherit the catalogue and the construct
            statuses of its parent
          - must choose its primary and secondary separators
          - must resolve every undefined record construct
@@ -567,7 +567,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Construct Status [conv. 325]`
          - :term:`Construct Status: Impossible [conv. 325]`
          - :term:`Extension Boundary [conv. 325]`
@@ -600,7 +600,7 @@ Definitions
 
       |contributes|
 
-         - catalog: by placing each record construct at the
+         - catalogue: by placing each record construct at the
            level where it is defined
          - implementation: by letting it use the lowest ~
            it needs
@@ -637,7 +637,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Data [conv. 325]`
          - :term:`Layer 1 [conv. 325]`
          - :term:`Layer 2 [conv. 325]`
@@ -876,12 +876,12 @@ Definitions
          - this convention
          - another implementation
 
-      |contributes| implementation: by passing it a catalog
+      |contributes| implementation: by passing it a catalogue
       and construct statuses to inherit
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Implementation [conv. 325]`
 
 
@@ -993,13 +993,13 @@ Definitions
       secondary separators and a value it holds and by the
       parser state in which it appears
 
-      |contributes| catalog: by being its entry
+      |contributes| catalogue: by being its entry
 
       |obeys| must have one construct status at each layer
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Construct Status [conv. 325]`
          - :term:`Parser State [conv. 325]`
          - :term:`Record [conv. 325]`
@@ -1192,7 +1192,7 @@ Methods
            separator, and whether a second secondary
            separator follows it immediately
          - parser state: read -- as {state}
-         - record construct: look up in the catalog for
+         - record construct: look up in the catalogue for
            what the record holds and {state} -- as
            {construct}
          - parser state: update by {construct}
@@ -1203,7 +1203,7 @@ Methods
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Parser Boundary [conv. 325]`
          - :term:`Undefined Construct: Resolve [conv. 325]`
 
@@ -1215,7 +1215,7 @@ Methods
          - record construct: give it a distinct role, treat
            it as an error, or treat it as a skippable record
            -- as {resolution}
-         - catalog: record {resolution}
+         - catalogue: record {resolution}
 
       .. seealso::
 
@@ -1227,7 +1227,7 @@ Methods
       |do|
 
          - parent: choose -- as {parent}
-         - catalog: inherit from {parent} with its construct
+         - catalogue: inherit from {parent} with its construct
            statuses
          - primary and secondary separators: choose
          - undefined constructs: resolve each

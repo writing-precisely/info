@@ -10,7 +10,7 @@ Symbolic Notation for Records
    records of :ref:`writing-precisely.convention.325`: one
    symbol for each element of a record, so that the shape of
    any record can be spelled without choosing concrete
-   separators. The notation lets a catalog list every
+   separators. The notation lets a catalogue list every
    possible record once, for this convention and for every
    implementation alike.
 
@@ -67,7 +67,7 @@ Definitions
       |is| a set of symbols with the rules for spelling
       records with them
 
-      |contributes| catalog: by giving each record construct
+      |contributes| catalogue: by giving each record construct
       a spelling that holds for every implementation
 
       |includes|
@@ -95,7 +95,7 @@ Definitions
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Implementation [conv. 325]`
          - :term:`Literal [conv. 162]`
          - :term:`Spelling [conv. 162]`
@@ -263,7 +263,7 @@ Methods
 
       .. seealso::
 
-         - :term:`Catalog [conv. 325]`
+         - :term:`Catalogue [conv. 325]`
          - :term:`Parser State [conv. 325]`
          - :term:`Spelling [conv. 162]`
 

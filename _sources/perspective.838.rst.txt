@@ -177,7 +177,7 @@ In software, *code* is broader than *source code*. It covers
 a program's behaviour, its algorithms, and its structure —
 not the symbols in files processed by the toolchain. |+doc|
 as a product is the content: the information and the means
-of organizing it for readers. The logic and structure which
+of organising it for readers. The logic and structure which
 are used to reason about what software does — that's what
 makes |a_code| a product, too.
 
@@ -189,7 +189,7 @@ beneficiary: the author.
 
 .. _writing-precisely.perspective.838-16:
 
-code|doc: Effective Immeditely
+code|doc: Effective Immediately
 ============================================================
 
 A practice proven for |a_code| carries a value that |doc|
@@ -207,7 +207,7 @@ Variables
 Modules
 
    In |a_code|, modules group what belongs together and
-   separates what does not. |+doc| is broken down into
+   separate what does not. |+doc| is broken down into
    sections; what modularity adds is the criterion: a
    section must hold a selection of related ideas and
    nothing more.

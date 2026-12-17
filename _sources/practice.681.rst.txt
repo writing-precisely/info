@@ -15,8 +15,8 @@ Lab69
    tokens are drawn from twelve consonants that no reader
    takes for a word.
 
-   A data library holds up to 20,736 data catalogs and 1,728
-   attributes; a data catalog of up to 100,000 records keeps
+   A data library holds up to 20,736 data catalogues and 1,728
+   attributes; a data catalogue of up to 100,000 records keeps
    the chance of a signature collision below 0.1%.
 
    This suits investigations, experiments and research whose
@@ -35,16 +35,16 @@ Definitions
       |includes|
 
          - configuration file
-         - attribute catalog
-         - data catalogs
+         - attribute catalogue
+         - data catalogues
 
       |obeys| must include exactly one configuration file
 
       .. seealso::
 
-         - :term:`Data Catalog [pr. 681]`
+         - :term:`Data Catalogue [pr. 681]`
          - :term:`Data Library [conv. 696]`
-         - :term:`Data Library: Attribute Catalog [pr. 681]`
+         - :term:`Data Library: Attribute Catalogue [pr. 681]`
 
    Configuration File [pr. 681]
 
@@ -52,7 +52,7 @@ Definitions
 
       |contributes| meta data storage
 
-         - in data catalogs
+         - in data catalogues
          - in the data library
 
       .. seealso::
@@ -64,36 +64,36 @@ Definitions
 
       |is| a configuration file
 
-      |contributes| data catalogs: by providing defaults
+      |contributes| data catalogues: by providing defaults
 
       |obeys| must be placed in the root of the data library
 
       .. seealso::
 
          - :term:`Configuration File [pr. 681]`
-         - :term:`Data Library: Attribute Catalog [pr. 681]`
+         - :term:`Data Library: Attribute Catalogue [pr. 681]`
 
 
-   Data Library: Attribute Catalog [pr. 681]
+   Data Library: Attribute Catalogue [pr. 681]
 
-      |is| an attribute catalog
+      |is| an attribute catalogue
 
       |obeys|
 
          - must be named in the configuration file
-         - must be the only attribute catalog of its data
+         - must be the only attribute catalogue of its data
            library
 
       .. seealso::
 
-         - :term:`Data Library: Attribute Catalog [conv. 696]`
+         - :term:`Data Library: Attribute Catalogue [conv. 696]`
          - :term:`Data Library: Configuration File [pr. 681]`
 
 
 
-   Data Catalog [pr. 681]
+   Data Catalogue [pr. 681]
 
-      |is| a data catalog
+      |is| a data catalogue
 
       |includes|
 
@@ -102,19 +102,19 @@ Definitions
 
       |obeys|
 
-         - must have a valid data catalog name
+         - must have a valid data catalogue name
          - must hold its own configuration file
 
       .. seealso::
 
          - :term:`Attribute [pr. 681]`
-         - :term:`Data Catalog [conv. 696]`
-         - :term:`Data Catalog: Name [pr. 681]`
+         - :term:`Data Catalogue [conv. 696]`
+         - :term:`Data Catalogue: Name [pr. 681]`
 
 
-   Data Catalog: Name [pr. 681]
+   Data Catalogue: Name [pr. 681]
 
-      |is| a data catalog name
+      |is| a data catalogue name
 
       |obeys|
 
@@ -125,19 +125,19 @@ Definitions
 
       .. seealso::
 
-         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
 	 - :term:`Data Library [conv. 696]`
 
 
-   Data Catalog: Title [pr. 681]
+   Data Catalogue: Title [pr. 681]
 
-      |is| a data catalog title
+      |is| a data catalogue title
 
       |obeys| must be kept in the configuration file
 
       .. seealso::
 
-         - :term:`Data Catalog: Title [conv. 696]`
+         - :term:`Data Catalogue: Title [conv. 696]`
 
 
    Attribute [pr. 681]
@@ -278,14 +278,14 @@ Methods
 
          - make a directory
 
-      |impel| (initialize)
+      |impel| (initialise)
 
          - configuration file
-	 - attribute catalog
+	 - attribute catalogue
 
       .. seealso::
 
-	 - :term:`Attribute Catalog: Initialize [conv. 696]`
+	 - :term:`Attribute Catalogue: Initialise [conv. 696]`
 
 
    Data Library: Open [pr. 681]
@@ -293,44 +293,44 @@ Methods
       |do|
 
          - configuration file: open -- as {conf-data}
-	 - attribute catalog: read name from {conf-data}
-	 - data catalogs: read
+	 - attribute catalogue: read name from {conf-data}
+	 - data catalogues: read
 
       |impel|
 
-         - data catalog: create
+         - data catalogue: create
 
       .. seealso::
 
-	 - :term:`Data Catalog: Create [pr. 681]`
+	 - :term:`Data Catalogue: Create [pr. 681]`
 
 
-   Attribute Catalog: Initialize [pr. 681]
+   Attribute Catalogue: Initialise [pr. 681]
 
       |do|
 
-         - data catalog name: create random -- as {name}
-	 - data library: attribute catalog -- add with {name}
+         - data catalogue name: create random -- as {name}
+	 - data library: attribute catalogue -- add with {name}
 	 - configuration file: create -- as {conf-file}
-	 - configuration file: attribute catalog -- record {name}
+	 - configuration file: attribute catalogue -- record {name}
 
       .. seealso::
 
-         - :term:`Attribute Catalog: Initialize [conv. 696]`
+         - :term:`Attribute Catalogue: Initialise [conv. 696]`
 
 
-   Data Catalog: Create [pr. 681]
+   Data Catalogue: Create [pr. 681]
 
       |do|
 
-         - data catalog name: create random -- as {name}
+         - data catalogue name: create random -- as {name}
 	 - data library: add with {name}
 	 - configuration file: create
 	 - configuration file: record {name}
 
       .. seealso::
 
-         - :term:`Data Catalog: Create [conv. 696]`
+         - :term:`Data Catalogue: Create [conv. 696]`
 
 
 |h.ref|

@@ -32,7 +32,7 @@ Capabilities
 Assumptions
 ============================================================
 
-1. A text must be analyzable as a catalog of interrelated
+1. A text must be analysable as a catalogue of interrelated
    terms, so that the method can tell which terms the text
    defines and which terms the reader is expected to know.
 2. The author must define every term the text provides, not

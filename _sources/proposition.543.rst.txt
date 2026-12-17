@@ -29,7 +29,7 @@ Capabilities
 2. While gaining knowledge during exploration, I can add and
    change the structure of the data without having to rework
    what I have already stored.
-3. While analyzing information, I can read and edit data
+3. While analysing information, I can read and edit data
    directly with a text editor without having to use
    interfaces or tools that decide what I may and may not do.
 4. While shaping a storage for a particular kind of

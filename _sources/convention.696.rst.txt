@@ -15,9 +15,9 @@ Definitions
 .. glossary::
    :sorted:
 
-   Attribute Catalog [conv. 696]
+   Attribute Catalogue [conv. 696]
 
-      |is| a data catalog
+      |is| a data catalogue
 
       |contributes| attribute: by registering its
       code, name, definition and data source
@@ -42,16 +42,16 @@ Definitions
          - :term:`Attribute: Code [conv. 696]`
          - :term:`Attribute: Name [conv. 696]`
          - :term:`Attribute: Definition [conv. 696]`
-         - :term:`Attribute Catalog: Code Attribute [conv. 696]`
-         - :term:`Attribute Catalog: Name Attribute [conv. 696]`
-         - :term:`Attribute Catalog: Definition Attribute [conv. 696]`
-         - :term:`Attribute Catalog: Data Source Attribute [conv. 696]`
+         - :term:`Attribute Catalogue: Code Attribute [conv. 696]`
+         - :term:`Attribute Catalogue: Name Attribute [conv. 696]`
+         - :term:`Attribute Catalogue: Definition Attribute [conv. 696]`
+         - :term:`Attribute Catalogue: Data Source Attribute [conv. 696]`
          - :term:`Attribute: Data Source [conv. 696]`
-         - :term:`Data Catalog [conv. 696]`
-         - :term:`Data Catalog: Record Set [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
+         - :term:`Data Catalogue: Record Set [conv. 696]`
 
 
-   Attribute Catalog: Code Attribute [conv. 696]
+   Attribute Catalogue: Code Attribute [conv. 696]
 
       |is| an attribute
 
@@ -61,10 +61,10 @@ Definitions
 
          - :term:`Attribute [conv. 696]`
          - :term:`Attribute: Code [conv. 696]`
-         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Attribute Catalogue [conv. 696]`
 
 
-   Attribute Catalog: Name Attribute [conv. 696]
+   Attribute Catalogue: Name Attribute [conv. 696]
 
       |is| an attribute
 
@@ -74,10 +74,10 @@ Definitions
 
          - :term:`Attribute [conv. 696]`
          - :term:`Attribute: Name [conv. 696]`
-         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Attribute Catalogue [conv. 696]`
 
 
-   Attribute Catalog: Definition Attribute [conv. 696]
+   Attribute Catalogue: Definition Attribute [conv. 696]
 
       |is| an attribute
 
@@ -87,27 +87,27 @@ Definitions
 
          - :term:`Attribute [conv. 696]`
          - :term:`Attribute: Definition [conv. 696]`
-         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Attribute Catalogue [conv. 696]`
 
 
-   Attribute Catalog: Data Source Attribute [conv. 696]
+   Attribute Catalogue: Data Source Attribute [conv. 696]
 
       |is| a relation attribute
 
-      |obeys| must have the registry catalog as its data
+      |obeys| must have the registry catalogue as its data
       source
 
       .. seealso::
 
          - :term:`Attribute: Data Source [conv. 696]`
-         - :term:`Attribute Catalog [conv. 696]`
-         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Attribute Catalogue [conv. 696]`
+         - :term:`Registry Catalogue [conv. 696]`
          - :term:`Relation Attribute [conv. 696]`
 
 
    Attribute: Data Source [conv. 696]
 
-      |is| a data catalog
+      |is| a data catalogue
 
       |contributes| attribute: by supplying the records
       whose signatures it may hold as values
@@ -116,19 +116,19 @@ Definitions
 
          - must be the only data source of its attribute
          - must be registered in the data source
-           attribute of the attribute catalog by the
-           signature of its record in the registry catalog
+           attribute of the attribute catalogue by the
+           signature of its record in the registry catalogue
 
-      One data catalog may be the ~ of any number of
+      One data catalogue may be the ~ of any number of
       attributes. An attribute without a ~ holds values
       of its own.
 
       .. seealso::
 
          - :term:`Attribute [conv. 696]`
-         - :term:`Attribute Catalog: Data Source Attribute [conv. 696]`
-         - :term:`Data Catalog [conv. 696]`
-         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Attribute Catalogue: Data Source Attribute [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
+         - :term:`Registry Catalogue [conv. 696]`
          - :term:`Relation Attribute [conv. 696]`
          - :term:`Signature [conv. 696]`
 
@@ -147,13 +147,13 @@ Definitions
            practice defines for attribute codes
 	 - must be stable
 	 - must be associated with only one attribute name
-	 - must be unique in its attribute catalog
+	 - must be unique in its attribute catalogue
 
       .. seealso::
 
          - :term:`Attribute: Code -- Vocabulary [conv. 696]`
          - :term:`Attribute: Code -- Stable [conv. 696]`
-	 - :term:`Data Catalog [conv. 696]`
+	 - :term:`Data Catalogue [conv. 696]`
 	 - :term:`Token [conv. 696]`
 	 - :term:`Token: Length [conv. 696]`
 
@@ -186,17 +186,17 @@ Definitions
       |contributes| record: by representing the
       attribute when the record is assembled
 
-      |obeys| must be unique in its attribute catalog
+      |obeys| must be unique in its attribute catalogue
 
       .. seealso::
 
          - :term:`Attribute [conv. 696]`
-         - :term:`Attribute Catalog [conv. 696]`
-	 - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Attribute Catalogue [conv. 696]`
+	 - :term:`Data Catalogue: Record Set -- Record [conv. 696]`
 	 - :term:`Token [conv. 696]`
 
 
-   Data Catalog [conv. 696]
+   Data Catalogue [conv. 696]
 
       |is| a directory
 
@@ -213,17 +213,17 @@ Definitions
 
       .. seealso::
 
-         - :term:`Data Catalog: Name [conv. 696]`
-         - :term:`Data Catalog: Title [conv. 696]`
-         - :term:`Data Catalog: Record Set [conv. 696]`
+         - :term:`Data Catalogue: Name [conv. 696]`
+         - :term:`Data Catalogue: Title [conv. 696]`
+         - :term:`Data Catalogue: Record Set [conv. 696]`
          - :term:`Data Library [conv. 696]`
 
 
-   Data Catalog: Name [conv. 696]
+   Data Catalogue: Name [conv. 696]
 
       |is| a token
 
-      |contributes| data catalog: by naming its
+      |contributes| data catalogue: by naming its
       directory
 
       |obeys|
@@ -235,35 +235,35 @@ Definitions
       .. important::
 
 	 A conforming practice that gives up stable names
-	 accepts that renaming a data catalog also means
-	 updating its name in the registry catalog.
+	 accepts that renaming a data catalogue also means
+	 updating its name in the registry catalogue.
 
       .. seealso::
 
-         - :term:`Data Catalog [conv. 696]`
-         - :term:`Data Library: Data Catalog [conv. 696]`
-         - :term:`Registry Catalog: Catalog Name Attribute [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
+         - :term:`Data Library: Data Catalogue [conv. 696]`
+         - :term:`Registry Catalogue: Catalogue Name Attribute [conv. 696]`
          - :term:`Stable [conv. 696]`
          - :term:`Token [conv. 696]`
 
 
-   Data Catalog: Title [conv. 696]
+   Data Catalogue: Title [conv. 696]
 
       |is| a token
 
-      |contributes| data catalog: by naming it for the
+      |contributes| data catalogue: by naming it for the
       reader
 
       |obeys| must be kept within its data library: in
-      the registry catalog, or in another form that a
+      the registry catalogue, or in another form that a
       conforming practice defines
 
       .. seealso::
 
-         - :term:`Data Catalog [conv. 696]`
-         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
+         - :term:`Data Catalogue: Name [conv. 696]`
          - :term:`Data Library [conv. 696]`
-         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Registry Catalogue [conv. 696]`
          - :term:`Token [conv. 696]`
 
 
@@ -274,7 +274,7 @@ Definitions
          - the definition of the attribute, when the
            attribute has one definition
          - all definitions of the attribute, when
-           definitions are kept in their own data catalog
+           definitions are kept in their own data catalogue
          - the structure of its data source, for a
            relation attribute
 
@@ -300,9 +300,9 @@ Definitions
 
       |includes|
 
-         - attribute catalog
-         - registry catalog
-         - data catalogs
+         - attribute catalogue
+         - registry catalogue
+         - data catalogues
 
       |obeys| must be self-contained: nothing needed to
       read its data lies outside it, except what a
@@ -310,59 +310,59 @@ Definitions
 
       .. seealso::
 
-         - :term:`Data Library: Attribute Catalog [conv. 696]`
-         - :term:`Data Library: Data Catalog [conv. 696]`
-         - :term:`Data Library: Registry Catalog [conv. 696]`
+         - :term:`Data Library: Attribute Catalogue [conv. 696]`
+         - :term:`Data Library: Data Catalogue [conv. 696]`
+         - :term:`Data Library: Registry Catalogue [conv. 696]`
 
 
-   Data Library: Attribute Catalog [conv. 696]
+   Data Library: Attribute Catalogue [conv. 696]
 
-      |is| an attribute catalog
+      |is| an attribute catalogue
 
-      |obeys| must be the only attribute catalog of its
+      |obeys| must be the only attribute catalogue of its
       data library, unless a conforming practice
       declares otherwise
 
       .. seealso::
 
-         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Attribute Catalogue [conv. 696]`
          - :term:`Data Library [conv. 696]`
 
 
-   Data Library: Registry Catalog [conv. 696]
+   Data Library: Registry Catalogue [conv. 696]
 
-      |is| a registry catalog
+      |is| a registry catalogue
 
-      |obeys| must be the only registry catalog of its
+      |obeys| must be the only registry catalogue of its
       data library
 
       .. seealso::
 
          - :term:`Data Library [conv. 696]`
-         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Registry Catalogue [conv. 696]`
 
 
-   Data Library: Data Catalog [conv. 696]
+   Data Library: Data Catalogue [conv. 696]
 
-      |is| a data catalog
+      |is| a data catalogue
 
       |obeys| must be named by the naming convention
-      shared by all data catalogs of its library, which
+      shared by all data catalogues of its library, which
       a conforming practice defines
 
       .. seealso::
 
-         - :term:`Data Catalog [conv. 696]`
-         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
+         - :term:`Data Catalogue: Name [conv. 696]`
          - :term:`Data Library [conv. 696]`
 
 
-   Relation Catalog [conv. 696]
+   Relation Catalogue [conv. 696]
 
-      |is| a data catalog
+      |is| a data catalogue
 
       |contributes| record: by connecting it with
-      records of other data catalogs in a many-to-many
+      records of other data catalogues in a many-to-many
       relation
 
       |obeys| must hold only relation attributes
@@ -371,75 +371,75 @@ Definitions
 
 	 A ~ is purely technical: its records carry no
 	 information of their own and exist only to connect
-	 records of other data catalogs.
+	 records of other data catalogues.
 
       .. seealso::
 
          - :term:`Attribute [conv. 696]`
-         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
          - :term:`Relation Attribute [conv. 696]`
 
 
-   Registry Catalog [conv. 696]
+   Registry Catalogue [conv. 696]
 
-      |is| a data catalog
+      |is| a data catalogue
 
       |contributes|
 
-         - data catalog: by registering its name and
+         - data catalogue: by registering its name and
            title
          - attribute data source: by supplying the
            signature through which an attribute points to
            its data source
          - data library: by keeping the description of
-           its data catalogs within it
+           its data catalogues within it
 
       |includes|
 
-         - catalog name attribute
+         - catalogue name attribute
          - title attribute
 
       |obeys|
 
-         - must register every data catalog of its data
+         - must register every data catalogue of its data
            library
          - must be identified by a conforming practice
 
       .. seealso::
 
-         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
          - :term:`Attribute: Data Source [conv. 696]`
-         - :term:`Data Catalog: Title [conv. 696]`
+         - :term:`Data Catalogue: Title [conv. 696]`
          - :term:`Data Library [conv. 696]`
-         - :term:`Registry Catalog: Catalog Name Attribute [conv. 696]`
-         - :term:`Registry Catalog: Title Attribute [conv. 696]`
+         - :term:`Registry Catalogue: Catalogue Name Attribute [conv. 696]`
+         - :term:`Registry Catalogue: Title Attribute [conv. 696]`
 
 
-   Registry Catalog: Catalog Name Attribute [conv. 696]
+   Registry Catalogue: Catalogue Name Attribute [conv. 696]
 
       |is| an attribute
 
-      |obeys| must hold data catalog names as values
+      |obeys| must hold data catalogue names as values
 
       .. seealso::
 
          - :term:`Attribute [conv. 696]`
-         - :term:`Data Catalog: Name [conv. 696]`
-         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Data Catalogue: Name [conv. 696]`
+         - :term:`Registry Catalogue [conv. 696]`
 
 
-   Registry Catalog: Title Attribute [conv. 696]
+   Registry Catalogue: Title Attribute [conv. 696]
 
       |is| an attribute
 
-      |obeys| must hold data catalog titles as
+      |obeys| must hold data catalogue titles as
       values
 
       .. seealso::
 
          - :term:`Attribute [conv. 696]`
-         - :term:`Data Catalog: Title [conv. 696]`
-         - :term:`Registry Catalog [conv. 696]`
+         - :term:`Data Catalogue: Title [conv. 696]`
+         - :term:`Registry Catalogue [conv. 696]`
 
 
    Relation Attribute [conv. 696]
@@ -449,9 +449,9 @@ Definitions
       |contributes|
 
          - record: by pointing to a record in another
-           data catalog
-         - relation catalog: by pointing to the records
-           of one connected data catalog
+           data catalogue
+         - relation catalogue: by pointing to the records
+           of one connected data catalogue
 
       |obeys| must hold signatures of the records of its
       data source as values
@@ -460,7 +460,7 @@ Definitions
 
          - :term:`Attribute [conv. 696]`
          - :term:`Attribute: Data Source [conv. 696]`
-         - :term:`Relation Catalog [conv. 696]`
+         - :term:`Relation Catalogue [conv. 696]`
          - :term:`Signature [conv. 696]`
 
    Attribute: Instance -- Separator [conv. 696]
@@ -510,8 +510,8 @@ Definitions
 
          - attribute code
          - attribute name
-         - data catalog name
-         - data catalog title
+         - data catalogue name
+         - data catalogue title
          - separator
          - signature
 
@@ -523,15 +523,15 @@ Definitions
          - :term:`Attribute: Code [conv. 696]`
          - :term:`Attribute: Instance -- Separator [conv. 696]`
          - :term:`Attribute: Name [conv. 696]`
-         - :term:`Data Catalog: Name [conv. 696]`
-         - :term:`Data Catalog: Title [conv. 696]`
+         - :term:`Data Catalogue: Name [conv. 696]`
+         - :term:`Data Catalogue: Title [conv. 696]`
          - :term:`Signature [conv. 696]`
          - :term:`Token: Length [conv. 696]`
 
 
    Attribute [conv. 696]
 
-      |is| a file in a data catalog
+      |is| a file in a data catalogue
 
       |contributes| record: by providing values that
       its data type admits
@@ -560,7 +560,7 @@ Definitions
       .. seealso::
 
          - :term:`Attribute: Separator [conv. 696]`
-         - :term:`Data Catalog [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
          - :term:`Attribute: Data Source [conv. 696]`
          - :term:`Relation Attribute [conv. 696]`
          - :term:`Attribute: Instance [conv. 696]`
@@ -674,11 +674,11 @@ Definitions
       .. seealso::
 
          - :term:`Attribute: Instance [conv. 696]`
-         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Data Catalogue: Record Set -- Record [conv. 696]`
          - :term:`Record Set: Record -- Attribute Name [conv. 696]`
 
 
-   Data Catalog: Record Set -- Record [conv. 696]
+   Data Catalogue: Record Set -- Record [conv. 696]
 
       |is| a set of attribute instances
 
@@ -718,7 +718,7 @@ Definitions
 
          - :term:`Attribute: Instance [conv. 696]`
          - :term:`Attribute: Instance -- Signature [conv. 696]`
-         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Data Catalogue: Record Set -- Record [conv. 696]`
 
 
    Record Set: Record -- Attribute Name [conv. 696]
@@ -730,14 +730,14 @@ Definitions
       instance for the record
 
       |obeys| must be present for every attribute of
-      the data catalog, whether or not the attribute
+      the data catalogue, whether or not the attribute
       holds an attribute instance for the record
 
       .. seealso::
 
          - :term:`Attribute [conv. 696]`
          - :term:`Attribute: Name [conv. 696]`
-         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Data Catalogue: Record Set -- Record [conv. 696]`
          - :term:`Record: Attribute Name -- Null [conv. 696]`
 
 
@@ -748,7 +748,7 @@ Definitions
       |contributes|
 
          - record: by identifying it within its data
-           catalog
+           catalogue
          - attribute instance: by tying its value to a
            record
 
@@ -780,12 +780,12 @@ Definitions
       |is| a signature
 
       |obeys| must be unique across all records of a
-      data catalog
+      data catalogue
 
       .. seealso::
 
-         - :term:`Data Catalog [conv. 696]`
-         - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+         - :term:`Data Catalogue [conv. 696]`
+         - :term:`Data Catalogue: Record Set -- Record [conv. 696]`
          - :term:`Signature [conv. 696]`
 
 
@@ -824,11 +824,11 @@ Definitions
 	 - :term:`Token [conv. 696]`
 
 
-   Data Catalog: Record Set [conv. 696]
+   Data Catalogue: Record Set [conv. 696]
 
       |is| a set
 
-      |contributes| data catalog: by deciding which
+      |contributes| data catalogue: by deciding which
       records belong in it
 
       |includes|
@@ -837,13 +837,13 @@ Definitions
 
       |obeys|
 
-         - must exist within one data catalog
+         - must exist within one data catalogue
          - must hold records of one kind only
 
       .. seealso::
 
-	 - :term:`Data Catalog [conv. 696]`
-	 - :term:`Data Catalog: Record Set -- Record [conv. 696]`
+	 - :term:`Data Catalogue [conv. 696]`
+	 - :term:`Data Catalogue: Record Set -- Record [conv. 696]`
 	 - :term:`Record Set: Record -- Signature [conv. 696]`
 
    Signature: Vocabulary [conv. 696]
@@ -879,7 +879,7 @@ Definitions
       following valid while the data changes:
 
          - attribute code
-         - data catalog name
+         - data catalogue name
          - signature
 
       |obeys| must not be associated with any meaningful
@@ -889,7 +889,7 @@ Definitions
       .. seealso::
 
          - :term:`Attribute: Code -- Stable [conv. 696]`
-         - :term:`Data Catalog: Name [conv. 696]`
+         - :term:`Data Catalogue: Name [conv. 696]`
          - :term:`Signature: Stable [conv. 696]`
 
 
@@ -902,10 +902,10 @@ Definitions
 
       .. seealso::
 
-         - :term:`Attribute Catalog [conv. 696]`
+         - :term:`Attribute Catalogue [conv. 696]`
          - :term:`Attribute: Code [conv. 696]`
          - :term:`Attribute: Name [conv. 696]`
-	 - :term:`Data Catalog [conv. 696]`
+	 - :term:`Data Catalogue [conv. 696]`
 	 - :term:`Stable [conv. 696]`
 
 
@@ -913,7 +913,7 @@ Definitions
 
       |is| the stable property of a signature
 
-      |contributes| relation catalog: by keeping
+      |contributes| relation catalogue: by keeping
       connections valid while records change
 
       .. seealso::
@@ -921,7 +921,7 @@ Definitions
          - :term:`Signature [conv. 696]`
          - :term:`Stable [conv. 696]`
          - :term:`Relation Attribute [conv. 696]`
-         - :term:`Relation Catalog [conv. 696]`
+         - :term:`Relation Catalogue [conv. 696]`
 
 Methods
 ============================================================
@@ -929,49 +929,49 @@ Methods
 .. glossary::
    :sorted:
 
-   Organize Data [conv. 696]
+   Organise Data [conv. 696]
 
-      1. data library: initialize
-      #. attribute catalog: initialize and set up
-      #. registry catalog: initialize and set up
-      #. data catalogs: create
+      1. data library: initialise
+      #. attribute catalogue: initialise and set up
+      #. registry catalogue: initialise and set up
+      #. data catalogues: create
       #. attributes: register
       #. attributes: create
       #. attribute instances: add
-      #. relation catalogs: create for each many-to-many
+      #. relation catalogues: create for each many-to-many
          relation
 
       .. seealso::
 
          - :term:`Attribute: Create [conv. 696]`
-         - :term:`Attribute Catalog: Initialize [conv. 696]`
-         - :term:`Attribute Catalog: Set Up [conv. 696]`
+         - :term:`Attribute Catalogue: Initialise [conv. 696]`
+         - :term:`Attribute Catalogue: Set Up [conv. 696]`
          - :term:`Attribute Instance: Add [conv. 696]`
-         - :term:`Data Catalog: Create [conv. 696]`
-         - :term:`Data Library: Initialize [conv. 696]`
-         - :term:`Registry Catalog: Initialize [conv. 696]`
-         - :term:`Registry Catalog: Set Up [conv. 696]`
-         - :term:`Relation Catalog: Create [conv. 696]`
+         - :term:`Data Catalogue: Create [conv. 696]`
+         - :term:`Data Library: Initialise [conv. 696]`
+         - :term:`Registry Catalogue: Initialise [conv. 696]`
+         - :term:`Registry Catalogue: Set Up [conv. 696]`
+         - :term:`Relation Catalogue: Create [conv. 696]`
 
 
-   Data Library: Initialize [conv. 696]
+   Data Library: Initialise [conv. 696]
 
       1. data library: create
 
 
-   Attribute Catalog: Initialize [conv. 696]
+   Attribute Catalogue: Initialise [conv. 696]
 
       |do|
 
-         - data library: check that it has been initialized
-         - attribute catalog: create in the data library
+         - data library: check that it has been initialised
+         - attribute catalogue: create in the data library
 
       .. seealso::
 
-         - :term:`Data Library: Initialize [conv. 696]`
+         - :term:`Data Library: Initialise [conv. 696]`
 
 
-   Attribute Catalog: Set Up [conv. 696]
+   Attribute Catalogue: Set Up [conv. 696]
 
       1. attribute codes: construct for the code, name,
          definition and data source attributes
@@ -991,21 +991,21 @@ Methods
          - :term:`Attribute Instance: Add [conv. 696]`
 
 
-   Registry Catalog: Initialize [conv. 696]
+   Registry Catalogue: Initialise [conv. 696]
 
-      1. registry catalog: create in the data library
+      1. registry catalogue: create in the data library
 
 
-   Registry Catalog: Set Up [conv. 696]
+   Registry Catalogue: Set Up [conv. 696]
 
-      1. attributes: register the catalog name attribute
+      1. attributes: register the catalogue name attribute
          and the title attribute
-      #. attributes: create the catalog name attribute
+      #. attributes: create the catalogue name attribute
          and the title attribute
-      #. data catalogs: register the registry catalog and
-         the attribute catalog
+      #. data catalogues: register the registry catalogue and
+         the attribute catalogue
       #. attribute instance: add to the data source
-         attribute, making the registry catalog the data
+         attribute, making the registry catalogue the data
          source of the data source attribute
 
       .. seealso::
@@ -1014,18 +1014,18 @@ Methods
          - :term:`Attribute Instance: Add [conv. 696]`
 
 
-   Data Catalog: Create [conv. 696]
+   Data Catalogue: Create [conv. 696]
 
-      1. data catalog name: choose by the naming
+      1. data catalogue name: choose by the naming
          convention of the conforming practice
-      #. data catalog: add to the data library under that
+      #. data catalogue: add to the data library under that
          name
-      #. data catalog: register
+      #. data catalogue: register
 
 
    Attribute: Create [conv. 696]
 
-      1. attribute: add to its data catalog under its
+      1. attribute: add to its data catalogue under its
          attribute code
 
 
@@ -1047,17 +1047,17 @@ Methods
          - :term:`Signature: Construct [conv. 696]`
 
 
-   Relation Catalog: Create [conv. 696]
+   Relation Catalogue: Create [conv. 696]
 
-      1. data catalog: create
+      1. data catalogue: create
       #. relation attributes: register, one for each
-         connected data catalog
+         connected data catalogue
       #. relation attributes: create
 
       .. seealso::
 
          - :term:`Attribute: Create [conv. 696]`
-         - :term:`Data Catalog: Create [conv. 696]`
+         - :term:`Data Catalogue: Create [conv. 696]`
 
 
    Attribute Code: Construct [conv. 696]
@@ -1118,9 +1118,9 @@ Methods
    Record: Read [conv. 696]
 
       1. attributes: read every attribute of the data
-         catalog
+         catalogue
       #. attribute names: look up in the attribute
-         catalog by attribute code
+         catalogue by attribute code
       #. values: take, for each attribute, the one that
          carries the signature of the record
       #. record: assemble from the signature, the
@@ -1136,7 +1136,7 @@ Methods
    Record Set: Read [conv. 696]
 
       1. attributes: read every attribute of the data
-         catalog
+         catalogue
       #. signatures: collect from all their attribute
          instances
       #. records: read one for each signature
